@@ -1,7 +1,6 @@
 import { useMemo, useState } from 'react';
 import {
   ArrowRight,
-  ExternalLink,
   Info,
   MapPin,
   Search,
@@ -23,12 +22,14 @@ import {
   type IslandGroup,
   formatPhpSpoken,
   getIslandGroup,
+  t,
 } from '../../utils/i18n';
 
 interface SimpleImpeachmentViewProps {
   bundle: BudgetBundle;
   language: Language;
   onOpenDetailed: () => void;
+  onOpenDistrict: (districtId: string) => void;
 }
 
 const impeachmentDataset = impeachmentVotesRaw as ImpeachmentDataset;
@@ -97,6 +98,7 @@ export function SimpleImpeachmentView({
   bundle,
   language,
   onOpenDetailed,
+  onOpenDistrict,
 }: SimpleImpeachmentViewProps) {
   const fil = language !== 'en';
   const [query, setQuery] = useState('');
@@ -557,20 +559,22 @@ export function SimpleImpeachmentView({
                       </div>
                     </div>
 
-                    {hasDeoNumbers && row.senateDistrictUrl && (
-                      <a
-                        href={row.senateDistrictUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="mt-4 inline-flex min-h-9 items-center gap-1.5 border-t border-slate-100 pt-3 text-xs font-semibold text-blue-700 hover:underline"
+                    {hasDeoNumbers && row.districtId && (
+                      <button
+                        type="button"
+                        onClick={() => onOpenDistrict(row.districtId!)}
+                        className="mt-4 inline-flex min-h-9 items-center gap-1.5 border-t border-slate-100 pt-3 text-left text-xs font-semibold text-blue-700 hover:underline"
                       >
                         <span>
-                          {fil
-                            ? 'Tingnan ang listahan ng proyekto sa BetterGov'
-                            : 'See exact local projects on BetterGov'}
+                          {t(language, {
+                            fil: 'Tingnan ang mga proyekto sa distrito mo',
+                            ceb: 'Tan-awa ang mga proyekto sa imong distrito',
+                            ilo: 'Kitaen dagiti proyekto iti distritom',
+                            en: "View your District's Projects",
+                          })}
                         </span>
-                        <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-                      </a>
+                        <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                      </button>
                     )}
                   </article>
                 );

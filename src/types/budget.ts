@@ -260,3 +260,200 @@ export interface BudgetBundle {
   hgabDistricts: HgabDistrictsResponse;
   fetchedAt: string;
 }
+
+export type DistrictBridgeGroupKey =
+  | 'house_only'
+  | 'nep_only'
+  | 'unchanged'
+  | 'increased'
+  | 'decreased'
+  | 'scope_review';
+
+export interface DistrictDetailYear {
+  fy: number;
+  stage: string;
+  stage_label: string;
+  scope?: string;
+  php: number | null;
+  matched_label?: string;
+}
+
+export interface DistrictDetailBridgeGroup {
+  group: string;
+  label: string;
+  sub?: string;
+  rows: number;
+  php: number;
+  nep_php: number;
+  house_php: number;
+}
+
+export interface DistrictDetailOffice {
+  id: string;
+  name: string;
+  kind: string;
+  kind_label: string;
+  region: string;
+  tier: 'A' | 'B' | string;
+  tier_text: string;
+  district_ids: string[];
+  co_served_districts?: Array<{ id: string; label: string }>;
+  years: DistrictDetailYear[];
+  fy2027?: {
+    nep_php: number | null;
+    hgab2_php: number | null;
+    hgab3_php: number | null;
+    nep_records?: number;
+    hgab3_records?: number;
+    bridge?: {
+      house_stage?: string;
+      net_php?: number | null;
+      groups?: Partial<Record<DistrictBridgeGroupKey, DistrictDetailBridgeGroup>>;
+    };
+  };
+  projects_url?: string;
+  projects_api?: string;
+}
+
+export interface DistrictDetailResponse {
+  meta?: Record<string, unknown>;
+  disclaimers?: Record<string, string>;
+  data: {
+    id: string;
+    label: string;
+    jurisdiction: string;
+    district_label: string;
+    region: string;
+    region_key: string;
+    attribution: {
+      code: 'A' | 'B' | 'none' | string;
+      label: string;
+      meaning: string;
+    };
+    representative?: {
+      name: string;
+      seat: string;
+      member_code?: string;
+      profile_url?: string;
+      bills_url?: string;
+      bill_count?: number;
+      leadership_roles?: string[];
+    };
+    offices: DistrictDetailOffice[];
+    headline?: {
+      fy2026_gaa_php: number | null;
+      fy2027_nep_php: number | null;
+      fy2027_hgab3_php: number | null;
+      shared_office_total?: boolean;
+      co_served_district_ids?: string[];
+      note?: string;
+    };
+    fy2027_vs_proposal?: {
+      nep_php: number | null;
+      hgab3_php: number | null;
+      delta_php: number | null;
+      offices?: number;
+      note?: string;
+    };
+    co_served_districts?: Array<{ id: string; label: string }>;
+  };
+}
+
+export interface DistrictProjectRow {
+  id: string;
+  dataset?: string;
+  title: string;
+  program?: string;
+  pap?: string;
+  region?: string;
+  region_key?: string;
+  office?: string;
+  office_kind?: string;
+  zone?: string;
+  trace?: string;
+  status_label?: string;
+  bridge_group?: DistrictBridgeGroupKey | string;
+  group_label?: string;
+  held?: boolean;
+  reading_status?: string;
+  nep_php: number | null;
+  hgab2_php: number | null;
+  hgab3_php: number | null;
+  house_php: number | null;
+  delta_php: number | null;
+  nep_page?: number | null;
+  hgab3_page?: number | null;
+  pdf_url?: {
+    nep?: string | null;
+    hgab2?: string | null;
+    hgab3?: string | null;
+  };
+  flags?: string[];
+  lon?: number | null;
+  lat?: number | null;
+  url?: string;
+}
+
+export interface DistrictProjectsResponse {
+  meta?: Record<string, unknown>;
+  disclaimers?: Record<string, string>;
+  data: {
+    total: number;
+    sums?: {
+      nep_php: number | null;
+      hgab2_php: number | null;
+      hgab3_php: number | null;
+      api_php?: number | null;
+      rows_with_amount?: number;
+      unconfirmed_rows?: number;
+    };
+    office_lens?: Record<string, unknown> | null;
+    rows: DistrictProjectRow[];
+    next_offset: number | null;
+  };
+}
+
+export type DistrictProjectsSortKey = 'house' | 'nep' | 'delta' | 'abs_delta' | 'title';
+
+export interface DistrictProjectsQuery {
+  q?: string;
+  group?: DistrictBridgeGroupKey | 'all';
+  sort?: DistrictProjectsSortKey;
+  order?: 'asc' | 'desc';
+  limit?: number;
+  offset?: number;
+}
+
+export type SenateProjectStatus =
+  | 'cut'
+  | 'reduced'
+  | 'raised'
+  | 'added'
+  | 'restored'
+  | 'renamed'
+  | 'unchanged'
+  | 'nep_only';
+
+export interface SenateDpwhProjectRow {
+  id: string;
+  status: SenateProjectStatus;
+  listed: boolean;
+  title: string;
+  hbTitle: string | null;
+  renamed: boolean;
+  region: string;
+  office: string;
+  program: string;
+  pap: string;
+  nepPhp: number | null;
+  housePhp: number | null;
+  senatePhp: number | null;
+  changePhp: number | null;
+  isHouseInsertion: boolean;
+  senateDoc: string | null;
+  senatePage: number | null;
+  housePage: number | null;
+  nepPage: number | null;
+}
+
+

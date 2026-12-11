@@ -6,6 +6,7 @@ import { BudgetProgressionView } from './components/budget/BudgetProgressionView
 import { ImpactView } from './components/budget/ImpactView';
 import { SectorDetailView } from './components/budget/SectorDetailView';
 import { SimpleBudgetView } from './components/budget/SimpleBudgetView';
+import { DistrictProjectsView } from './components/impeachment/DistrictProjectsView';
 import { ImpeachmentDistrictsView } from './components/impeachment/ImpeachmentDistrictsView';
 import { SimpleImpeachmentView } from './components/impeachment/SimpleImpeachmentView';
 import { fetchAllBudgetData } from './services/bettergov';
@@ -21,11 +22,15 @@ import { getHtmlLang } from './utils/i18n';
 interface AppRoute {
   view: ActiveView;
   sector: SectorTopicId | null;
+  districtId: string | null;
 }
 
 function readInitialRoute(): AppRoute {
-  if (typeof window === 'undefined') return { view: 'budget', sector: null };
-  const path = window.location.pathname.toLowerCase();
+  if (typeof window === 'undefined') {
+    return { view: 'budget', sector: null, districtId: null };
+  }
+  const rawPath = window.location.pathname;
+  const path = rawPath.toLowerCase();
   const hash = window.location.hash.toLowerCase();
   const target = `${path} ${hash}`;
 
@@ -37,34 +42,46 @@ function readInitialRoute(): AppRoute {
     hash.includes('epekto') ||
     hash.includes('impact')
   ) {
-    return { view: 'impact', sector: null };
+    return { view: 'impact', sector: null, districtId: null };
+  }
+  if (path.startsWith('/districts/')) {
+    const rawId = rawPath.slice('/districts/'.length).replace(/\/+$/, '');
+    if (rawId) {
+      let decodedId = rawId;
+      try {
+        decodedId = decodeURIComponent(rawId);
+      } catch {
+        decodedId = rawId;
+      }
+      return { view: 'impeachment', sector: null, districtId: decodedId };
+    }
+    return { view: 'impeachment', sector: null, districtId: null };
   }
   if (
     path === '/districts' ||
-    path.startsWith('/districts/') ||
     target.includes('district-votes') ||
     target.includes('impeachment')
   ) {
-    return { view: 'impeachment', sector: null };
+    return { view: 'impeachment', sector: null, districtId: null };
   }
   if (path === '/doh' || path.startsWith('/doh/') || hash.includes('doh')) {
-    return { view: 'budget', sector: 'doh' };
+    return { view: 'budget', sector: 'doh', districtId: null };
   }
   if (
     path === '/agriculture' ||
     path.startsWith('/agriculture/') ||
     hash.includes('agriculture')
   ) {
-    return { view: 'budget', sector: 'agriculture' };
+    return { view: 'budget', sector: 'agriculture', districtId: null };
   }
   if (
     path === '/irrigation' ||
     path.startsWith('/irrigation/') ||
     hash.includes('irrigation')
   ) {
-    return { view: 'budget', sector: 'irrigation' };
+    return { view: 'budget', sector: 'irrigation', districtId: null };
   }
-  return { view: 'budget', sector: null };
+  return { view: 'budget', sector: null, districtId: null };
 }
 
 export default function App() {
@@ -102,7 +119,7 @@ export default function App() {
       setJumpTarget(null);
       const nextPath =
         view === 'impeachment' ? '/districts' : view === 'impact' ? '/epekto' : '/';
-      navigateTo({ view, sector: null }, nextPath);
+      navigateTo({ view, sector: null, districtId: null }, nextPath);
     },
     [navigateTo]
   );
@@ -110,7 +127,18 @@ export default function App() {
   const handleOpenSector = useCallback(
     (sector: SectorTopicId) => {
       setJumpTarget(null);
-      navigateTo({ view: 'budget', sector }, `/${sector}`);
+      navigateTo({ view: 'budget', sector, districtId: null }, `/${sector}`);
+    },
+    [navigateTo]
+  );
+
+  const handleOpenDistrict = useCallback(
+    (districtId: string) => {
+      setJumpTarget(null);
+      navigateTo(
+        { view: 'impeachment', sector: null, districtId },
+        `/districts/${encodeURIComponent(districtId)}`
+      );
     },
     [navigateTo]
   );
@@ -124,7 +152,7 @@ export default function App() {
     (target?: DetailedJumpTarget) => {
       setMode('detailed');
       setJumpTarget(target ? { ...target } : null);
-      setRoute({ view: 'budget', sector: null });
+      setRoute({ view: 'budget', sector: null, districtId: null });
       if (window.location.pathname !== '/') {
         window.history.pushState({}, '', '/');
       }
@@ -137,7 +165,7 @@ export default function App() {
 
   const handleOpenDetailedImpeachment = useCallback(() => {
     setMode('detailed');
-    navigateTo({ view: 'impeachment', sector: null }, '/districts');
+    navigateTo({ view: 'impeachment', sector: null, districtId: null }, '/districts');
   }, [navigateTo]);
 
   const handleOpenSimple = useCallback(() => {
@@ -230,17 +258,28 @@ export default function App() {
                 onOpenSimple={handleOpenSimple}
               />
             )
+          ) : route.districtId ? (
+            <DistrictProjectsView
+              districtId={route.districtId}
+              bundle={bundle}
+              language={language}
+              mode={mode}
+              onBack={() => handleSelectView('impeachment')}
+              onSelectDistrict={handleOpenDistrict}
+            />
           ) : mode === 'simple' ? (
             <SimpleImpeachmentView
               bundle={bundle}
               language={language}
               onOpenDetailed={handleOpenDetailedImpeachment}
+              onOpenDistrict={handleOpenDistrict}
             />
           ) : (
             <ImpeachmentDistrictsView
               bundle={bundle}
               language={language}
               onOpenSimple={handleOpenSimple}
+              onOpenDistrict={handleOpenDistrict}
             />
           )
         ) : null}

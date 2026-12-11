@@ -15,6 +15,7 @@ interface ImpeachmentDistrictsViewProps {
   bundle: BudgetBundle;
   language: Language;
   onOpenSimple: () => void;
+  onOpenDistrict: (districtId: string) => void;
 }
 
 const impeachmentDataset = impeachmentVotesRaw as ImpeachmentDataset;
@@ -23,6 +24,7 @@ export function ImpeachmentDistrictsView({
   bundle,
   language,
   onOpenSimple,
+  onOpenDistrict,
 }: ImpeachmentDistrictsViewProps) {
   const fil = language !== 'en';
 
@@ -391,7 +393,7 @@ export function ImpeachmentDistrictsView({
       <VoteGroupChart tierAStats={tierAStats} allDistrictStats={allDistrictStats} />
 
       {/* 4. Full Searchable, Sortable 318-Member Table */}
-      <MembersTable records={joinedRecords} />
+      <MembersTable records={joinedRecords} onOpenDistrict={onOpenDistrict} />
 
       {/* 5. Bottom Switch Back to Simple View Banner (mirrors BudgetProgressionView) */}
       <section className="flex flex-col items-start justify-between gap-5 rounded-2xl bg-slate-900 p-6 text-white sm:flex-row sm:items-center sm:p-8">

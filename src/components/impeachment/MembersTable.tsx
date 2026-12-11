@@ -1,9 +1,9 @@
 import { useMemo, useState } from 'react';
 import {
   ArrowDown,
+  ArrowRight,
   ArrowUp,
   ArrowUpDown,
-  ExternalLink,
   Search,
   X,
 } from 'lucide-react';
@@ -17,6 +17,7 @@ import { CurrencyValue } from '../CurrencyValue';
 
 interface MembersTableProps {
   records: JoinedMemberRecord[];
+  onOpenDistrict: (districtId: string) => void;
 }
 
 type VoteTab = 'all' | VoteGroupKey;
@@ -48,7 +49,7 @@ function getVoteBadgeStyle(vote: ImpeachmentVoteValue): string {
   }
 }
 
-export function MembersTable({ records }: MembersTableProps) {
+export function MembersTable({ records, onOpenDistrict }: MembersTableProps) {
   const [voteTab, setVoteTab] = useState<VoteTab>('all');
   const [seatFilter, setSeatFilter] = useState<SeatTypeFilter>('all');
   const [regionFilter, setRegionFilter] = useState<string>('all');
@@ -215,7 +216,7 @@ export function MembersTable({ records }: MembersTableProps) {
             </h2>
             <p className="mt-1 text-sm text-slate-600">
               Showing {filteredAndSorted.length} of {records.length} House seats. Click any district
-              link to inspect project-level line items on BetterGov.ph.
+              to view its exact local projects right here.
             </p>
           </div>
 
@@ -391,16 +392,15 @@ export function MembersTable({ records }: MembersTableProps) {
 
               <div className="mt-2 flex flex-wrap items-center justify-between gap-2 text-xs">
                 <div className="min-w-0">
-                  {row.senateDistrictUrl ? (
-                    <a
-                      href={row.senateDistrictUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 font-medium text-blue-700 hover:underline"
+                  {row.districtId && (row.deoTier === 'A' || row.deoTier === 'B') ? (
+                    <button
+                      type="button"
+                      onClick={() => onOpenDistrict(row.districtId!)}
+                      className="inline-flex items-center gap-1 text-left font-medium text-blue-700 hover:underline"
                     >
                       <span>{row.seatLabel}</span>
-                      <ExternalLink className="h-3 w-3 shrink-0" aria-hidden="true" />
-                    </a>
+                      <ArrowRight className="h-3 w-3 shrink-0" aria-hidden="true" />
+                    </button>
                   ) : (
                     <span className="font-medium text-slate-700">{row.seatLabel}</span>
                   )}
@@ -622,19 +622,18 @@ export function MembersTable({ records }: MembersTableProps) {
                     </td>
 
                     <td className="px-3 py-2.5">
-                      {row.senateDistrictUrl ? (
-                        <a
-                          href={row.senateDistrictUrl}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="group inline-flex items-center gap-1.5 font-medium text-blue-700 hover:underline"
+                      {row.districtId && (row.deoTier === 'A' || row.deoTier === 'B') ? (
+                        <button
+                          type="button"
+                          onClick={() => onOpenDistrict(row.districtId!)}
+                          className="group inline-flex items-center gap-1.5 text-left font-medium text-blue-700 hover:underline"
                         >
                           <span>{row.seatLabel}</span>
-                          <ExternalLink
+                          <ArrowRight
                             className="h-3 w-3 shrink-0 opacity-60 transition-opacity group-hover:opacity-100"
                             aria-hidden="true"
                           />
-                        </a>
+                        </button>
                       ) : (
                         <span className="text-slate-700">{row.seatLabel}</span>
                       )}
