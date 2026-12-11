@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { DataFooter } from './components/DataFooter';
 import { ErrorPanel, LoadingSkeleton } from './components/DataStateView';
 import { type ActiveView, LayoutHeader } from './components/LayoutHeader';
@@ -96,6 +96,13 @@ function readInitialRoute(): AppRoute {
   return { scope: 'pangasinan', view: 'pangasinan', sector: null, districtId: null };
 }
 
+function scrollToTopInstant() {
+  if (typeof window === 'undefined') return;
+  window.scrollTo({ top: 0, left: 0, behavior: 'instant' as ScrollBehavior });
+  document.documentElement.scrollTop = 0;
+  document.body.scrollTop = 0;
+}
+
 export default function App() {
   const [route, setRoute] = useState<AppRoute>(readInitialRoute);
   const [language, setLanguage] = useState<Language>('fil');
@@ -105,13 +112,13 @@ export default function App() {
   const [loading, setLoading] = useState<boolean>(true);
   const [error, setError] = useState<string | null>(null);
   const [reloadToken, setReloadToken] = useState<number>(0);
+  const isInitialRenderRef = useRef<boolean>(true);
 
   const navigateTo = useCallback((nextRoute: AppRoute, path: string) => {
     setRoute(nextRoute);
     if (window.location.pathname !== path) {
       window.history.pushState({}, '', path);
     }
-    window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
   useEffect(() => {
@@ -120,11 +127,29 @@ export default function App() {
 
   useEffect(() => {
     const handlePopState = () => {
+      setJumpTarget(null);
       setRoute(readInitialRoute());
     };
     window.addEventListener('popstate', handlePopState);
     return () => window.removeEventListener('popstate', handlePopState);
   }, []);
+
+  useLayoutEffect(() => {
+    if (isInitialRenderRef.current) {
+      isInitialRenderRef.current = false;
+      return;
+    }
+    if (jumpTarget) return;
+    scrollToTopInstant();
+  }, [route.scope, route.view, route.sector, route.districtId, mode, jumpTarget]);
+
+  useEffect(() => {
+    if (jumpTarget) return;
+    const rafId = window.requestAnimationFrame(() => {
+      scrollToTopInstant();
+    });
+    return () => window.cancelAnimationFrame(rafId);
+  }, [route.scope, route.view, route.sector, route.districtId, mode, jumpTarget]);
 
   const handleChangeScope = useCallback(
     (nextScope: AppScope) => {
@@ -212,9 +237,6 @@ export default function App() {
       if (window.location.pathname !== '/national') {
         window.history.pushState({}, '', '/national');
       }
-      if (!target) {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      }
     },
     []
   );
@@ -230,7 +252,6 @@ export default function App() {
   const handleOpenSimple = useCallback(() => {
     setJumpTarget(null);
     setMode('simple');
-    window.scrollTo({ top: 0, behavior: 'smooth' });
   }, []);
 
   useEffect(() => {

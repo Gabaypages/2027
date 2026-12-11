@@ -52,6 +52,7 @@ export function SimpleBudgetView({
   onOpenSector,
 }: SimpleBudgetViewProps) {
   const [selectedSliceId, setSelectedSliceId] = useState<string | null>(null);
+  const [hoveredSliceId, setHoveredSliceId] = useState<string | null>(null);
   const [glossaryOpen, setGlossaryOpen] = useState(false);
 
   const recon = useMemo(() => buildNationalReconciliation(bundle), [bundle]);
@@ -341,9 +342,10 @@ export function SimpleBudgetView({
     return computed;
   }, [bundle.departments.departments, recon.automaticTotal, recon.obligationTotal]);
 
+  const activeSliceId = hoveredSliceId ?? selectedSliceId;
   const activeSlice = useMemo(
-    () => thousandSlices.find((s) => s.id === selectedSliceId) ?? null,
-    [thousandSlices, selectedSliceId]
+    () => thousandSlices.find((s) => s.id === activeSliceId) ?? null,
+    [thousandSlices, activeSliceId]
   );
 
   // Top 5 Senate additions & Top 3 Senate cuts (live from departments.json)
@@ -822,20 +824,26 @@ export function SimpleBudgetView({
           >
             {thousandSlices.map((slice) => {
               const widthPct = (slice.pesosPerThousand / 1000) * 100;
-              const isSelected = selectedSliceId === slice.id;
-              const isDimmed = selectedSliceId !== null && !isSelected;
+              const isSelected = activeSliceId === slice.id;
+              const isDimmed = activeSliceId !== null && !isSelected;
               const label = t(language, slice.label);
               return (
                 <button
                   key={slice.id}
                   type="button"
-                  onClick={() =>
-                    setSelectedSliceId((curr) => (curr === slice.id ? null : slice.id))
-                  }
-                  onMouseEnter={() => setSelectedSliceId(slice.id)}
-                  onMouseLeave={() => setSelectedSliceId(null)}
+                  onClick={() => {
+                    setHoveredSliceId(null);
+                    setSelectedSliceId((curr) => (curr === slice.id ? null : slice.id));
+                  }}
+                  onPointerEnter={(e) => {
+                    if (e.pointerType === 'mouse') setHoveredSliceId(slice.id);
+                  }}
+                  onPointerLeave={(e) => {
+                    if (e.pointerType === 'mouse') setHoveredSliceId(null);
+                  }}
                   title={`${label}: ₱${slice.pesosPerThousand} (${formatPhpExact(slice.php)})`}
                   aria-label={`${label}: ₱${slice.pesosPerThousand} / ₱1,000`}
+                  aria-pressed={selectedSliceId === slice.id}
                   className={`h-full transition-opacity focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-slate-950 ${slice.colorClass} ${
                     isDimmed ? 'opacity-35' : 'opacity-100'
                   }`}
@@ -878,14 +886,16 @@ export function SimpleBudgetView({
           {/* Stacked plain name + acronym underneath legend */}
           <div className="mt-5 grid grid-cols-1 gap-x-6 gap-y-2.5 sm:grid-cols-2 lg:grid-cols-3">
             {thousandSlices.map((slice) => {
-              const isSelected = selectedSliceId === slice.id;
+              const isSelected = activeSliceId === slice.id;
               return (
                 <button
                   key={slice.id}
                   type="button"
-                  onClick={() =>
-                    setSelectedSliceId((curr) => (curr === slice.id ? null : slice.id))
-                  }
+                  onClick={() => {
+                    setHoveredSliceId(null);
+                    setSelectedSliceId((curr) => (curr === slice.id ? null : slice.id));
+                  }}
+                  aria-pressed={selectedSliceId === slice.id}
                   className={`flex items-start justify-between gap-3 rounded-lg px-2.5 py-2 text-left transition-colors ${
                     isSelected ? 'bg-slate-100' : 'hover:bg-slate-50'
                   }`}

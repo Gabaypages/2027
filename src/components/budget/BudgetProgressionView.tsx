@@ -40,6 +40,7 @@ export function BudgetProgressionView({
 }: BudgetProgressionViewProps) {
   const fil = language !== 'en';
   const [selectedSliceId, setSelectedSliceId] = useState<string | null>(null);
+  const [hoveredSliceId, setHoveredSliceId] = useState<string | null>(null);
   const recon = useMemo(() => buildNationalReconciliation(bundle), [bundle]);
 
   const dpwhProgram = useMemo(
@@ -145,9 +146,10 @@ export function BudgetProgressionView({
     }));
   }, [bundle.departments.departments, fil, recon.automaticTotal, recon.obligationTotal]);
 
+  const activeSliceId = hoveredSliceId ?? selectedSliceId;
   const activeSlice = useMemo(
-    () => budgetSlices.find((s) => s.id === selectedSliceId) ?? null,
-    [budgetSlices, selectedSliceId]
+    () => budgetSlices.find((s) => s.id === activeSliceId) ?? null,
+    [budgetSlices, activeSliceId]
   );
 
   // Top 5 Senate additions & Top 3 Senate cuts (exact figures)
@@ -377,18 +379,25 @@ export function BudgetProgressionView({
             className="flex h-10 w-full overflow-hidden rounded-lg bg-slate-100"
           >
             {budgetSlices.map((slice) => {
-              const isSelected = selectedSliceId === slice.id;
-              const isDimmed = selectedSliceId !== null && !isSelected;
+              const isSelected = activeSliceId === slice.id;
+              const isDimmed = activeSliceId !== null && !isSelected;
               return (
                 <button
                   key={slice.id}
                   type="button"
-                  onClick={() =>
-                    setSelectedSliceId((curr) => (curr === slice.id ? null : slice.id))
-                  }
-                  onMouseEnter={() => setSelectedSliceId(slice.id)}
-                  onMouseLeave={() => setSelectedSliceId(null)}
+                  onClick={() => {
+                    setHoveredSliceId(null);
+                    setSelectedSliceId((curr) => (curr === slice.id ? null : slice.id));
+                  }}
+                  onPointerEnter={(e) => {
+                    if (e.pointerType === 'mouse') setHoveredSliceId(slice.id);
+                  }}
+                  onPointerLeave={(e) => {
+                    if (e.pointerType === 'mouse') setHoveredSliceId(null);
+                  }}
                   title={`${slice.label}: ${formatPhpExact(slice.php)} (${slice.pct.toFixed(2)}%)`}
+                  aria-label={`${slice.label}: ${slice.pct.toFixed(2)}%`}
+                  aria-pressed={selectedSliceId === slice.id}
                   className={`h-full transition-opacity ${slice.colorClass} ${
                     isDimmed ? 'opacity-35' : 'opacity-100'
                   }`}
@@ -414,11 +423,13 @@ export function BudgetProgressionView({
               <button
                 key={slice.id}
                 type="button"
-                onClick={() =>
-                  setSelectedSliceId((curr) => (curr === slice.id ? null : slice.id))
-                }
+                onClick={() => {
+                  setHoveredSliceId(null);
+                  setSelectedSliceId((curr) => (curr === slice.id ? null : slice.id));
+                }}
+                aria-pressed={selectedSliceId === slice.id}
                 className={`flex items-center justify-between gap-2 rounded-lg px-2 py-1.5 text-left text-xs transition-colors ${
-                  selectedSliceId === slice.id
+                  activeSliceId === slice.id
                     ? 'bg-slate-100'
                     : 'hover:bg-slate-50'
                 }`}

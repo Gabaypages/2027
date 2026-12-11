@@ -308,11 +308,11 @@ export function SectorDetailView({
   return (
     <div className="space-y-9">
       {/* Top Back Bar + Dedicated Sector Switcher */}
-      <div className="flex items-center justify-center border-b border-slate-200 pb-4 lg:justify-between">
+      <div className="flex flex-col items-start gap-3 border-b border-slate-200 pb-4 lg:flex-row lg:items-center lg:justify-between">
         <button
           type="button"
           onClick={onBackToBudget}
-          className="hidden min-h-10 items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-50 lg:inline-flex"
+          className="inline-flex min-h-10 items-center gap-2 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-sm font-semibold text-slate-800 transition-colors hover:bg-slate-50"
         >
           <ArrowLeft className="h-4 w-4" aria-hidden="true" />
           <span>{fil ? 'Bumalik sa Badyet 2027' : 'Back to Budget 2027'}</span>
