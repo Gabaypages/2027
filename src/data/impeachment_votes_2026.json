@@ -1,0 +1,3201 @@
+{
+  "meta": {
+    "event": "House of Representatives Impeachment Plenary Vote on Vice President Sara Duterte",
+    "measure": "House Resolution No. 989 (Committee Report No. 261)",
+    "date": "2026-05-11",
+    "congress": "20th Congress of the Philippines",
+    "total_members": 318,
+    "tallies": {
+      "yes": 257,
+      "no": 25,
+      "abstain": 9,
+      "absent": 13,
+      "did_not_vote": 13,
+      "presiding": 1
+    },
+    "geographic_seats": 254,
+    "partylist_seats": 64
+  },
+  "members": [
+    {
+      "representative": "Joseph Bernos",
+      "constituency": "Abra, Lone District",
+      "seat_label": "Abra, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:abra:lone"
+    },
+    {
+      "representative": "Dale Corvera",
+      "constituency": "Agusan del Norte, Lone District",
+      "seat_label": "Agusan del Norte, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:agusan-del-norte:lone"
+    },
+    {
+      "representative": "Alfel Bascug",
+      "constituency": "Agusan del Sur, 1st District",
+      "seat_label": "Agusan del Sur, 1st District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Absent",
+      "is_partylist": false,
+      "district_id": "leg:agusan-del-sur:1st"
+    },
+    {
+      "representative": "Eddiebong Plaza",
+      "constituency": "Agusan del Sur, 2nd District",
+      "seat_label": "Agusan del Sur, 2nd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Did not vote",
+      "is_partylist": false,
+      "district_id": "leg:agusan-del-sur:2nd"
+    },
+    {
+      "representative": "Jess Marquez",
+      "constituency": "Aklan, 1st District",
+      "seat_label": "Aklan, 1st District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:aklan:1st"
+    },
+    {
+      "representative": "Florencio Miraflores",
+      "constituency": "Aklan, 2nd District",
+      "seat_label": "Aklan, 2nd District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:aklan:2nd"
+    },
+    {
+      "representative": "Krisel Lagman",
+      "constituency": "Albay, 1st District",
+      "seat_label": "Albay, 1st District",
+      "party": "Liberal",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:albay:1st"
+    },
+    {
+      "representative": "Caloy Loria",
+      "constituency": "Albay, 2nd District",
+      "seat_label": "Albay, 2nd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:albay:2nd"
+    },
+    {
+      "representative": "Adrian Salceda",
+      "constituency": "Albay, 3rd District",
+      "seat_label": "Albay, 3rd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:albay:3rd"
+    },
+    {
+      "representative": "Ronaldo Puno",
+      "constituency": "Antipolo City, 1st District",
+      "seat_label": "Antipolo City, 1st District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:antipolo-city:1st"
+    },
+    {
+      "representative": "Bong Acop",
+      "constituency": "Antipolo City, 2nd District",
+      "seat_label": "Antipolo City, 2nd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:antipolo-city:2nd"
+    },
+    {
+      "representative": "Antonio Legarda Jr.",
+      "constituency": "Antique, Lone District",
+      "seat_label": "Antique, Lone District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:antique:lone"
+    },
+    {
+      "representative": "Eleanor Begtang",
+      "constituency": "Apayao, Lone District",
+      "seat_label": "Apayao, Lone District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:apayao:lone"
+    },
+    {
+      "representative": "Rommel T. Angara",
+      "constituency": "Aurora, Lone District",
+      "seat_label": "Aurora, Lone District",
+      "party": "LDP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:aurora:lone"
+    },
+    {
+      "representative": "Albee Benitez",
+      "constituency": "Bacolod City, Lone District",
+      "seat_label": "Bacolod City, Lone District",
+      "party": "Independent",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:bacolod-city:lone"
+    },
+    {
+      "representative": "Mauricio Domogan",
+      "constituency": "Baguio City, Lone District",
+      "seat_label": "Baguio City, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:baguio-city:lone"
+    },
+    {
+      "representative": "Yusop Alano",
+      "constituency": "Basilan, Lone District",
+      "seat_label": "Basilan, Lone District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Did not vote",
+      "is_partylist": false,
+      "district_id": "leg:basilan:lone"
+    },
+    {
+      "representative": "Antonino Roman III",
+      "constituency": "Bataan, 1st District",
+      "seat_label": "Bataan, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:bataan:1st"
+    },
+    {
+      "representative": "Albert Garcia",
+      "constituency": "Bataan, 2nd District",
+      "seat_label": "Bataan, 2nd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:bataan:2nd"
+    },
+    {
+      "representative": "Maria Angela Garcia",
+      "constituency": "Bataan, 3rd District",
+      "seat_label": "Bataan, 3rd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:bataan:3rd"
+    },
+    {
+      "representative": "Jun Gato",
+      "constituency": "Batanes, Lone District",
+      "seat_label": "Batanes, Lone District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:batanes:lone"
+    },
+    {
+      "representative": "Leandro Leviste",
+      "constituency": "Batangas, 1st District",
+      "seat_label": "Batangas, 1st District",
+      "party": "Lakas",
+      "bloc": "Independent",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:batangas:1st"
+    },
+    {
+      "representative": "Gerville Luistro",
+      "constituency": "Batangas, 2nd District",
+      "seat_label": "Batangas, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:batangas:2nd"
+    },
+    {
+      "representative": "King Collantes",
+      "constituency": "Batangas, 3rd District",
+      "seat_label": "Batangas, 3rd District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:batangas:3rd"
+    },
+    {
+      "representative": "Caloy Bolilia",
+      "constituency": "Batangas, 4th District",
+      "seat_label": "Batangas, 4th District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:batangas:4th"
+    },
+    {
+      "representative": "Beverley Dimacuha",
+      "constituency": "Batangas, 5th District",
+      "seat_label": "Batangas, 5th District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:batangas:5th"
+    },
+    {
+      "representative": "Ryan Recto",
+      "constituency": "Batangas, 6th District",
+      "seat_label": "Batangas, 6th District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:batangas:6th"
+    },
+    {
+      "representative": "Eric Yap",
+      "constituency": "Benguet, Lone District",
+      "seat_label": "Benguet, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:benguet:lone"
+    },
+    {
+      "representative": "Gerardo Espina Jr.",
+      "constituency": "Biliran, Lone District",
+      "seat_label": "Biliran, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:biliran:lone"
+    },
+    {
+      "representative": "Arman Dimaguila",
+      "constituency": "City of Biñan, Lone District",
+      "seat_label": "City of Biñan, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:binan-city:lone"
+    },
+    {
+      "representative": "John Geesnell Yap",
+      "constituency": "Bohol, 1st District",
+      "seat_label": "Bohol, 1st District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:bohol:1st"
+    },
+    {
+      "representative": "Vanvan Aumentado",
+      "constituency": "Bohol, 2nd District",
+      "seat_label": "Bohol, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:bohol:2nd"
+    },
+    {
+      "representative": "Alexie Tutor",
+      "constituency": "Bohol, 3rd District",
+      "seat_label": "Bohol, 3rd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:bohol:3rd"
+    },
+    {
+      "representative": "Jose Manuel Alba",
+      "constituency": "Bukidnon, 1st District",
+      "seat_label": "Bukidnon, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Absent",
+      "is_partylist": false,
+      "district_id": "leg:bukidnon:1st"
+    },
+    {
+      "representative": "Jonathan Keith Flores",
+      "constituency": "Bukidnon, 2nd District",
+      "seat_label": "Bukidnon, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Abstain",
+      "is_partylist": false,
+      "district_id": "leg:bukidnon:2nd"
+    },
+    {
+      "representative": "Audrey Zubiri",
+      "constituency": "Bukidnon, 3rd District",
+      "seat_label": "Bukidnon, 3rd District",
+      "party": "PFP",
+      "bloc": "Minority",
+      "vote": "Abstain",
+      "is_partylist": false,
+      "district_id": "leg:bukidnon:3rd"
+    },
+    {
+      "representative": "Laarni Roque",
+      "constituency": "Bukidnon, 4th District",
+      "seat_label": "Bukidnon, 4th District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:bukidnon:4th"
+    },
+    {
+      "representative": "Danny Domingo",
+      "constituency": "Bulacan, 1st District",
+      "seat_label": "Bulacan, 1st District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:bulacan:1st"
+    },
+    {
+      "representative": "Tina Pancho",
+      "constituency": "Bulacan, 2nd District",
+      "seat_label": "Bulacan, 2nd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:bulacan:2nd"
+    },
+    {
+      "representative": "Cholo Violago",
+      "constituency": "Bulacan, 3rd District",
+      "seat_label": "Bulacan, 3rd District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:bulacan:3rd"
+    },
+    {
+      "representative": "Linabelle Villarica",
+      "constituency": "Bulacan, 4th District",
+      "seat_label": "Bulacan, 4th District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:bulacan:4th"
+    },
+    {
+      "representative": "Agay Cruz",
+      "constituency": "Bulacan, 5th District",
+      "seat_label": "Bulacan, 5th District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:bulacan:5th"
+    },
+    {
+      "representative": "Salvador Pleyto",
+      "constituency": "Bulacan, 6th District",
+      "seat_label": "Bulacan, 6th District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:bulacan:6th"
+    },
+    {
+      "representative": "Jose Aquino II",
+      "constituency": "Butuan City, Lone District",
+      "seat_label": "Butuan City, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:butuan:lone"
+    },
+    {
+      "representative": "Ramon Nolasco",
+      "constituency": "Cagayan, 1st District",
+      "seat_label": "Cagayan, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cagayan:1st"
+    },
+    {
+      "representative": "Baby Alfonso",
+      "constituency": "Cagayan, 2nd District",
+      "seat_label": "Cagayan, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cagayan:2nd"
+    },
+    {
+      "representative": "Joseph Lara",
+      "constituency": "Cagayan, 3rd District",
+      "seat_label": "Cagayan, 3rd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cagayan:3rd"
+    },
+    {
+      "representative": "Lordan Suan",
+      "constituency": "Cagayan de Oro City, 1st District",
+      "seat_label": "Cagayan de Oro City, 1st District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cagayan-de-oro-city:1st"
+    },
+    {
+      "representative": "Rufus Rodriguez",
+      "constituency": "Cagayan de Oro City, 2nd District",
+      "seat_label": "Cagayan de Oro City, 2nd District",
+      "party": "CDP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cagayan-de-oro-city:2nd"
+    },
+    {
+      "representative": "Cha Hernandez",
+      "constituency": "City of Calamba, Lone District",
+      "seat_label": "City of Calamba, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:calamba-city:lone"
+    },
+    {
+      "representative": "Oscar Malapitan",
+      "constituency": "Caloocan City, 1st District",
+      "seat_label": "Caloocan City, 1st District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:caloocan-city:1st"
+    },
+    {
+      "representative": "Edgar Erice",
+      "constituency": "Caloocan City, 2nd District",
+      "seat_label": "Caloocan City, 2nd District",
+      "party": "Liberal",
+      "bloc": "Minority",
+      "vote": "Abstain",
+      "is_partylist": false,
+      "district_id": "leg:caloocan-city:2nd"
+    },
+    {
+      "representative": "Dean Asistio",
+      "constituency": "Caloocan City, 3rd District",
+      "seat_label": "Caloocan City, 3rd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:caloocan-city:3rd"
+    },
+    {
+      "representative": "Josefina Tallado",
+      "constituency": "Camarines Norte, 1st District",
+      "seat_label": "Camarines Norte, 1st District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:camarines-norte:1st"
+    },
+    {
+      "representative": "Rosemarie Panotes",
+      "constituency": "Camarines Norte, 2nd District",
+      "seat_label": "Camarines Norte, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:camarines-norte:2nd"
+    },
+    {
+      "representative": "Hori Horibata",
+      "constituency": "Camarines Sur, 1st District",
+      "seat_label": "Camarines Sur, 1st District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:camarines-sur:1st"
+    },
+    {
+      "representative": "Luigi Villafuerte",
+      "constituency": "Camarines Sur, 2nd District",
+      "seat_label": "Camarines Sur, 2nd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:camarines-sur:2nd"
+    },
+    {
+      "representative": "Nelson Legacion",
+      "constituency": "Camarines Sur, 3rd District",
+      "seat_label": "Camarines Sur, 3rd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:camarines-sur:3rd"
+    },
+    {
+      "representative": "Arnulf Bryan Fuentebella",
+      "constituency": "Camarines Sur, 4th District",
+      "seat_label": "Camarines Sur, 4th District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:camarines-sur:4th"
+    },
+    {
+      "representative": "Miguel Luis Villafuerte",
+      "constituency": "Camarines Sur, 5th District",
+      "seat_label": "Camarines Sur, 5th District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:camarines-sur:5th"
+    },
+    {
+      "representative": "Jurdin Jesus Romualdo",
+      "constituency": "Camiguin, Lone District",
+      "seat_label": "Camiguin, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:camiguin:lone"
+    },
+    {
+      "representative": "Howard Guintu",
+      "constituency": "Capiz, 1st District",
+      "seat_label": "Capiz, 1st District",
+      "party": "Independent",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:capiz:1st"
+    },
+    {
+      "representative": "Jane Castro",
+      "constituency": "Capiz, 2nd District",
+      "seat_label": "Capiz, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:capiz:2nd"
+    },
+    {
+      "representative": "Eulogio Rodriguez",
+      "constituency": "Catanduanes, Lone District",
+      "seat_label": "Catanduanes, Lone District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:catanduanes:lone"
+    },
+    {
+      "representative": "Jolo Revilla",
+      "constituency": "Cavite, 1st District",
+      "seat_label": "Cavite, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cavite:1st"
+    },
+    {
+      "representative": "Lani Mercado",
+      "constituency": "Cavite, 2nd District",
+      "seat_label": "Cavite, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cavite:2nd"
+    },
+    {
+      "representative": "Adrian Jay Advincula",
+      "constituency": "Cavite, 3rd District",
+      "seat_label": "Cavite, 3rd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cavite:3rd"
+    },
+    {
+      "representative": "Kiko Barzaga",
+      "constituency": "Cavite, 4th District",
+      "seat_label": "Cavite, 4th District",
+      "party": "PDP",
+      "bloc": "Minority",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:cavite:4th"
+    },
+    {
+      "representative": "Roy Loyola",
+      "constituency": "Cavite, 5th District",
+      "seat_label": "Cavite, 5th District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cavite:5th"
+    },
+    {
+      "representative": "Antonio Ferrer",
+      "constituency": "Cavite, 6th District",
+      "seat_label": "Cavite, 6th District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cavite:6th"
+    },
+    {
+      "representative": "Crispin Diego Remulla",
+      "constituency": "Cavite, 7th District",
+      "seat_label": "Cavite, 7th District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cavite:7th"
+    },
+    {
+      "representative": "Aniela Tolentino",
+      "constituency": "Cavite, 8th District",
+      "seat_label": "Cavite, 8th District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cavite:8th"
+    },
+    {
+      "representative": "Rhea Gullas",
+      "constituency": "Cebu, 1st District",
+      "seat_label": "Cebu, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cebu:1st"
+    },
+    {
+      "representative": "Edsel Galeos",
+      "constituency": "Cebu, 2nd District",
+      "seat_label": "Cebu, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cebu:2nd"
+    },
+    {
+      "representative": "Karen Flores-Garcia",
+      "constituency": "Cebu, 3rd District",
+      "seat_label": "Cebu, 3rd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:cebu:3rd"
+    },
+    {
+      "representative": "Sun Shimura",
+      "constituency": "Cebu, 4th District",
+      "seat_label": "Cebu, 4th District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:cebu:4th"
+    },
+    {
+      "representative": "Duke Frasco",
+      "constituency": "Cebu, 5th District",
+      "seat_label": "Cebu, 5th District",
+      "party": "1Cebu",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cebu:5th"
+    },
+    {
+      "representative": "Daphne Lagon",
+      "constituency": "Cebu, 6th District",
+      "seat_label": "Cebu, 6th District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cebu:6th"
+    },
+    {
+      "representative": "Patricia Calderon",
+      "constituency": "Cebu, 7th District",
+      "seat_label": "Cebu, 7th District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cebu:7th"
+    },
+    {
+      "representative": "Rachel del Mar",
+      "constituency": "Cebu City, 1st District",
+      "seat_label": "Cebu City, 1st District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:cebu-city:1st"
+    },
+    {
+      "representative": "Eduardo Rama Jr.",
+      "constituency": "Cebu City, 2nd District",
+      "seat_label": "Cebu City, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cebu-city:2nd"
+    },
+    {
+      "representative": "Edwin Cruzado",
+      "constituency": "North Cotabato, 1st District",
+      "seat_label": "North Cotabato, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cotabato:1st"
+    },
+    {
+      "representative": "Rudy Caoagdan",
+      "constituency": "North Cotabato, 2nd District",
+      "seat_label": "North Cotabato, 2nd District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cotabato:2nd"
+    },
+    {
+      "representative": "Samantha Santos",
+      "constituency": "North Cotabato, 3rd District",
+      "seat_label": "North Cotabato, 3rd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:cotabato:3rd"
+    },
+    {
+      "representative": "Paolo Duterte",
+      "constituency": "Davao City, 1st District",
+      "seat_label": "Davao City, 1st District",
+      "party": "HTL",
+      "bloc": "Independent",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:davao-city:1st"
+    },
+    {
+      "representative": "Omar Duterte",
+      "constituency": "Davao City, 2nd District",
+      "seat_label": "Davao City, 2nd District",
+      "party": "HTL",
+      "bloc": "Independent",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:davao-city:2nd"
+    },
+    {
+      "representative": "Isidro Ungab",
+      "constituency": "Davao City, 3rd District",
+      "seat_label": "Davao City, 3rd District",
+      "party": "HTL",
+      "bloc": "Independent",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:davao-city:3rd"
+    },
+    {
+      "representative": "Maricar Zamora",
+      "constituency": "Davao de Oro, 1st District",
+      "seat_label": "Davao de Oro, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:davao-de-oro:1st"
+    },
+    {
+      "representative": "Jhong Ceniza",
+      "constituency": "Davao de Oro, 2nd District",
+      "seat_label": "Davao de Oro, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:davao-de-oro:2nd"
+    },
+    {
+      "representative": "De Carlo Uy",
+      "constituency": "Davao del Norte, 1st District",
+      "seat_label": "Davao del Norte, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:davao-del-norte:1st"
+    },
+    {
+      "representative": "Jose Manuel Lagdameo",
+      "constituency": "Davao del Norte, 2nd District",
+      "seat_label": "Davao del Norte, 2nd District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:davao-del-norte:2nd"
+    },
+    {
+      "representative": "John Tracy Cagas",
+      "constituency": "Davao del Sur, Lone District",
+      "seat_label": "Davao del Sur, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:davao-del-sur:lone"
+    },
+    {
+      "representative": "Claude Bautista",
+      "constituency": "Davao Occidental, Lone District",
+      "seat_label": "Davao Occidental, Lone District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Absent",
+      "is_partylist": false,
+      "district_id": "leg:davao-occidental:lone"
+    },
+    {
+      "representative": "Nelson Dayanghirang Jr.",
+      "constituency": "Davao Oriental, 1st District",
+      "seat_label": "Davao Oriental, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:davao-oriental:1st"
+    },
+    {
+      "representative": "Cheeno Almario",
+      "constituency": "Davao Oriental, 2nd District",
+      "seat_label": "Davao Oriental, 2nd District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Absent",
+      "is_partylist": false,
+      "district_id": "leg:davao-oriental:2nd"
+    },
+    {
+      "representative": "Kaka Bag-ao",
+      "constituency": "Dinagat Islands, Lone District",
+      "seat_label": "Dinagat Islands, Lone District",
+      "party": "Liberal",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:dinagat-islands:lone"
+    },
+    {
+      "representative": "Sheen Gonzales",
+      "constituency": "Eastern Samar, Lone District",
+      "seat_label": "Eastern Samar, Lone District",
+      "party": "NUP",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:eastern-samar:lone"
+    },
+    {
+      "representative": "Shirlyn Bañas-Nograles",
+      "constituency": "General Santos City, Lone District",
+      "seat_label": "General Santos City, Lone District",
+      "party": "PDP",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:general-santos-city:lone"
+    },
+    {
+      "representative": "JC Rahman Nava",
+      "constituency": "Guimaras, Lone District",
+      "seat_label": "Guimaras, Lone District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:guimaras:lone"
+    },
+    {
+      "representative": "Solomon Chungalao",
+      "constituency": "Ifugao, Lone District",
+      "seat_label": "Ifugao, Lone District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:ifugao:lone"
+    },
+    {
+      "representative": "Celso Regencia",
+      "constituency": "Iligan City, Lone District",
+      "seat_label": "Iligan City, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:iligan-city:lone"
+    },
+    {
+      "representative": "Sandro Marcos",
+      "constituency": "Ilocos Norte, 1st District",
+      "seat_label": "Ilocos Norte, 1st District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:ilocos-norte:1st"
+    },
+    {
+      "representative": "Eugenio Angelo Barba",
+      "constituency": "Ilocos Norte, 2nd District",
+      "seat_label": "Ilocos Norte, 2nd District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:ilocos-norte:2nd"
+    },
+    {
+      "representative": "Ronald Singson",
+      "constituency": "Ilocos Sur, 1st District",
+      "seat_label": "Ilocos Sur, 1st District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Absent",
+      "is_partylist": false,
+      "district_id": "leg:ilocos-sur:1st"
+    },
+    {
+      "representative": "Kristine Singson-Meehan",
+      "constituency": "Ilocos Sur, 2nd District",
+      "seat_label": "Ilocos Sur, 2nd District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Did not vote",
+      "is_partylist": false,
+      "district_id": "leg:ilocos-sur:2nd"
+    },
+    {
+      "representative": "Janette Garin",
+      "constituency": "Iloilo, 1st District",
+      "seat_label": "Iloilo, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:iloilo:1st"
+    },
+    {
+      "representative": "Kathryn Joyce Gorriceta",
+      "constituency": "Iloilo, 2nd District",
+      "seat_label": "Iloilo, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:iloilo:2nd"
+    },
+    {
+      "representative": "Lorenz Defensor",
+      "constituency": "Iloilo, 3rd District",
+      "seat_label": "Iloilo, 3rd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:iloilo:3rd"
+    },
+    {
+      "representative": "Ferjenel Biron",
+      "constituency": "Iloilo, 4th District",
+      "seat_label": "Iloilo, 4th District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:iloilo:4th"
+    },
+    {
+      "representative": "Binky April Tupas",
+      "constituency": "Iloilo, 5th District",
+      "seat_label": "Iloilo, 5th District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:iloilo:5th"
+    },
+    {
+      "representative": "Julienne Baronda",
+      "constituency": "Iloilo City, Lone District",
+      "seat_label": "Iloilo City, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:iloilo-city:lone"
+    },
+    {
+      "representative": "Tonypet Albano",
+      "constituency": "Isabela, 1st District",
+      "seat_label": "Isabela, 1st District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:isabela:1st"
+    },
+    {
+      "representative": "Ed Christopher Go",
+      "constituency": "Isabela, 2nd District",
+      "seat_label": "Isabela, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:isabela:2nd"
+    },
+    {
+      "representative": "Ian Paul Dy",
+      "constituency": "Isabela, 3rd District",
+      "seat_label": "Isabela, 3rd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:isabela:3rd"
+    },
+    {
+      "representative": "Joseph Tan",
+      "constituency": "Isabela, 4th District",
+      "seat_label": "Isabela, 4th District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:isabela:4th"
+    },
+    {
+      "representative": "Mike Dy III",
+      "constituency": "Isabela, 5th District",
+      "seat_label": "Isabela, 5th District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:isabela:5th"
+    },
+    {
+      "representative": "Bojie Dy",
+      "constituency": "Isabela, 6th District",
+      "seat_label": "Isabela, 6th District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:isabela:6th"
+    },
+    {
+      "representative": "Caroline Agyao",
+      "constituency": "Kalinga, Lone District",
+      "seat_label": "Kalinga, Lone District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:kalinga:lone"
+    },
+    {
+      "representative": "Paolo Ortega",
+      "constituency": "La Union, 1st District",
+      "seat_label": "La Union, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:la-union:1st"
+    },
+    {
+      "representative": "Dante Garcia",
+      "constituency": "La Union, 2nd District",
+      "seat_label": "La Union, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:la-union:2nd"
+    },
+    {
+      "representative": "Ann Matibag",
+      "constituency": "Laguna, 1st District",
+      "seat_label": "Laguna, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:laguna:1st"
+    },
+    {
+      "representative": "Ramil Hernandez",
+      "constituency": "Laguna, 2nd District",
+      "seat_label": "Laguna, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:laguna:2nd"
+    },
+    {
+      "representative": "Loreto Amante",
+      "constituency": "Laguna, 3rd District",
+      "seat_label": "Laguna, 3rd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:laguna:3rd"
+    },
+    {
+      "representative": "Benjamin Agarao Jr.",
+      "constituency": "Laguna, 4th District",
+      "seat_label": "Laguna, 4th District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:laguna:4th"
+    },
+    {
+      "representative": "Imelda Dimaporo",
+      "constituency": "Lanao del Norte, 1st District",
+      "seat_label": "Lanao del Norte, 1st District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:lanao-del-norte:1st"
+    },
+    {
+      "representative": "Aminah Dimaporo",
+      "constituency": "Lanao del Norte, 2nd District",
+      "seat_label": "Lanao del Norte, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:lanao-del-norte:2nd"
+    },
+    {
+      "representative": "Zia Alonto Adiong",
+      "constituency": "Lanao del Sur, 1st District",
+      "seat_label": "Lanao del Sur, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:lanao-del-sur:1st"
+    },
+    {
+      "representative": "Yasser Balindong",
+      "constituency": "Lanao del Sur, 2nd District",
+      "seat_label": "Lanao del Sur, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:lanao-del-sur:2nd"
+    },
+    {
+      "representative": "Junard Chan",
+      "constituency": "Lapu-Lapu City, Lone District",
+      "seat_label": "Lapu-Lapu City, Lone District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:lapu-lapu-city:lone"
+    },
+    {
+      "representative": "Mark Anthony Santos",
+      "constituency": "City of Las Piñas, Lone District",
+      "seat_label": "City of Las Piñas, Lone District",
+      "party": "Independent",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:las-pinas-city:lone"
+    },
+    {
+      "representative": "Martin Romualdez",
+      "constituency": "Leyte, 1st District",
+      "seat_label": "Leyte, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:leyte:1st"
+    },
+    {
+      "representative": "Lolita Javier",
+      "constituency": "Leyte, 2nd District",
+      "seat_label": "Leyte, 2nd District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:leyte:2nd"
+    },
+    {
+      "representative": "Anna Veloso-Tuazon",
+      "constituency": "Leyte, 3rd District",
+      "seat_label": "Leyte, 3rd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:leyte:3rd"
+    },
+    {
+      "representative": "Richard Gomez",
+      "constituency": "Leyte, 4th District",
+      "seat_label": "Leyte, 4th District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:leyte:4th"
+    },
+    {
+      "representative": "Carl Cari",
+      "constituency": "Leyte, 5th District",
+      "seat_label": "Leyte, 5th District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:leyte:5th"
+    },
+    {
+      "representative": "Dimple Mastura",
+      "constituency": "Maguindanao del Norte, Lone District",
+      "seat_label": "Maguindanao del Norte, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Abstain",
+      "is_partylist": false,
+      "district_id": "leg:maguindanao-del-norte:lone"
+    },
+    {
+      "representative": "Esmael Mangudadatu",
+      "constituency": "Maguindanao del Sur, Lone District",
+      "seat_label": "Maguindanao del Sur, Lone District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:maguindanao-del-sur:lone"
+    },
+    {
+      "representative": "Monique Lagdameo",
+      "constituency": "City of Makati, 1st District",
+      "seat_label": "City of Makati, 1st District",
+      "party": "MKTZNU",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:makati-city:1st"
+    },
+    {
+      "representative": "Alden Almario",
+      "constituency": "City of Makati, 2nd District",
+      "seat_label": "City of Makati, 2nd District",
+      "party": "MKTZNU",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:makati-city:2nd"
+    },
+    {
+      "representative": "Antolin Oreta III",
+      "constituency": "Malabon City, Lone District",
+      "seat_label": "Malabon City, Lone District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:malabon-city:lone"
+    },
+    {
+      "representative": "Alexandria Gonzales",
+      "constituency": "City of Mandaluyong, Lone District",
+      "seat_label": "City of Mandaluyong, Lone District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:mandaluyong-city:lone"
+    },
+    {
+      "representative": "Emmarie Dizon",
+      "constituency": "Mandaue City, Lone District",
+      "seat_label": "Mandaue City, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:mandaue-city:lone"
+    },
+    {
+      "representative": "Ernix Dionisio",
+      "constituency": "Manila City, 1st District",
+      "seat_label": "Manila City, 1st District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:manila:1st"
+    },
+    {
+      "representative": "Rolan Valeriano",
+      "constituency": "Manila City, 2nd District",
+      "seat_label": "Manila City, 2nd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:manila:2nd"
+    },
+    {
+      "representative": "Joel Chua",
+      "constituency": "Manila City, 3rd District",
+      "seat_label": "Manila City, 3rd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:manila:3rd"
+    },
+    {
+      "representative": "Giselle Lazaro-Maceda",
+      "constituency": "Manila City, 4th District",
+      "seat_label": "Manila City, 4th District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:manila:4th"
+    },
+    {
+      "representative": "Irwin Tieng",
+      "constituency": "Manila City, 5th District",
+      "seat_label": "Manila City, 5th District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:manila:5th"
+    },
+    {
+      "representative": "Benny Abante",
+      "constituency": "Manila City, 6th District",
+      "seat_label": "Manila City, 6th District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:manila:6th"
+    },
+    {
+      "representative": "Marcelino Teodoro",
+      "constituency": "City of Marikina, 1st District",
+      "seat_label": "City of Marikina, 1st District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:marikina-city:1st"
+    },
+    {
+      "representative": "Miro Quimbo",
+      "constituency": "City of Marikina, 2nd District",
+      "seat_label": "City of Marikina, 2nd District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:marikina-city:2nd"
+    },
+    {
+      "representative": "Reynaldo Salvacion",
+      "constituency": "Marinduque, Lone District",
+      "seat_label": "Marinduque, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:marinduque:lone"
+    },
+    {
+      "representative": "Antonio Kho",
+      "constituency": "Masbate, 1st District",
+      "seat_label": "Masbate, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:masbate:1st"
+    },
+    {
+      "representative": "Olga Kho",
+      "constituency": "Masbate, 2nd District",
+      "seat_label": "Masbate, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:masbate:2nd"
+    },
+    {
+      "representative": "Wilton Kho",
+      "constituency": "Masbate, 3rd District",
+      "seat_label": "Masbate, 3rd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:masbate:3rd"
+    },
+    {
+      "representative": "Jason Almonte",
+      "constituency": "Misamis Occidental, 1st District",
+      "seat_label": "Misamis Occidental, 1st District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:misamis-occidental:1st"
+    },
+    {
+      "representative": "Ando Oaminal",
+      "constituency": "Misamis Occidental, 2nd District",
+      "seat_label": "Misamis Occidental, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:misamis-occidental:2nd"
+    },
+    {
+      "representative": "Karen Lagbas",
+      "constituency": "Misamis Oriental, 1st District",
+      "seat_label": "Misamis Oriental, 1st District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:misamis-oriental:1st"
+    },
+    {
+      "representative": "Yevgeny Emano",
+      "constituency": "Misamis Oriental, 2nd District",
+      "seat_label": "Misamis Oriental, 2nd District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:misamis-oriental:2nd"
+    },
+    {
+      "representative": "Maximo Dalog Jr.",
+      "constituency": "Mountain Province, Lone District",
+      "seat_label": "Mountain Province, Lone District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:mountain-province:lone"
+    },
+    {
+      "representative": "Jaime Fresnedi",
+      "constituency": "City of Muntinlupa, Lone District",
+      "seat_label": "City of Muntinlupa, Lone District",
+      "party": "Liberal",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:muntinlupa-city:lone"
+    },
+    {
+      "representative": "Toby Tiangco",
+      "constituency": "Navotas City, Lone District",
+      "seat_label": "Navotas City, Lone District",
+      "party": "Navoteño",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:navotas-city:lone"
+    },
+    {
+      "representative": "Jules Ledesma",
+      "constituency": "Negros Occidental, 1st District",
+      "seat_label": "Negros Occidental, 1st District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:negros-occidental:1st"
+    },
+    {
+      "representative": "Alfredo Marañon III",
+      "constituency": "Negros Occidental, 2nd District",
+      "seat_label": "Negros Occidental, 2nd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:negros-occidental:2nd"
+    },
+    {
+      "representative": "Javi Benitez",
+      "constituency": "Negros Occidental, 3rd District",
+      "seat_label": "Negros Occidental, 3rd District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:negros-occidental:3rd"
+    },
+    {
+      "representative": "Jeffrey Ferrer",
+      "constituency": "Negros Occidental, 4th District",
+      "seat_label": "Negros Occidental, 4th District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:negros-occidental:4th"
+    },
+    {
+      "representative": "Dino Yulo",
+      "constituency": "Negros Occidental, 5th District",
+      "seat_label": "Negros Occidental, 5th District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:negros-occidental:5th"
+    },
+    {
+      "representative": "Mercedes Alvarez-Lansang",
+      "constituency": "Negros Occidental, 6th District",
+      "seat_label": "Negros Occidental, 6th District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:negros-occidental:6th"
+    },
+    {
+      "representative": "Emmanuel Iway",
+      "constituency": "Negros Oriental, 1st District",
+      "seat_label": "Negros Oriental, 1st District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:negros-oriental:1st"
+    },
+    {
+      "representative": "Maisa Sagarbarria",
+      "constituency": "Negros Oriental, 2nd District",
+      "seat_label": "Negros Oriental, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:negros-oriental:2nd"
+    },
+    {
+      "representative": "Janice Degamo",
+      "constituency": "Negros Oriental, 3rd District",
+      "seat_label": "Negros Oriental, 3rd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:negros-oriental:3rd"
+    },
+    {
+      "representative": "Niko Raul Daza",
+      "constituency": "Northern Samar, 1st District",
+      "seat_label": "Northern Samar, 1st District",
+      "party": "NUP",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:northern-samar:1st"
+    },
+    {
+      "representative": "Edwin Ongchuan",
+      "constituency": "Northern Samar, 2nd District",
+      "seat_label": "Northern Samar, 2nd District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:northern-samar:2nd"
+    },
+    {
+      "representative": "Mika Suansing",
+      "constituency": "Nueva Ecija, 1st District",
+      "seat_label": "Nueva Ecija, 1st District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:nueva-ecija:1st"
+    },
+    {
+      "representative": "Kokoy Salvador",
+      "constituency": "Nueva Ecija, 2nd District",
+      "seat_label": "Nueva Ecija, 2nd District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:nueva-ecija:2nd"
+    },
+    {
+      "representative": "Jay Vergara",
+      "constituency": "Nueva Ecija, 3rd District",
+      "seat_label": "Nueva Ecija, 3rd District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:nueva-ecija:3rd"
+    },
+    {
+      "representative": "Emeng Pascual",
+      "constituency": "Nueva Ecija, 4th District",
+      "seat_label": "Nueva Ecija, 4th District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:nueva-ecija:4th"
+    },
+    {
+      "representative": "Tim Cayton",
+      "constituency": "Nueva Vizcaya, Lone District",
+      "seat_label": "Nueva Vizcaya, Lone District",
+      "party": "Aksyon",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:nueva-vizcaya:lone"
+    },
+    {
+      "representative": "Odie Tarriela",
+      "constituency": "Occidental Mindoro, Lone District",
+      "seat_label": "Occidental Mindoro, Lone District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:occidental-mindoro:lone"
+    },
+    {
+      "representative": "Arnan Panaligan",
+      "constituency": "Oriental Mindoro, 1st District",
+      "seat_label": "Oriental Mindoro, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:oriental-mindoro:1st"
+    },
+    {
+      "representative": "Alfonso Umali Jr.",
+      "constituency": "Oriental Mindoro, 2nd District",
+      "seat_label": "Oriental Mindoro, 2nd District",
+      "party": "Liberal",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:oriental-mindoro:2nd"
+    },
+    {
+      "representative": "Rose Salvame",
+      "constituency": "Palawan, 1st District",
+      "seat_label": "Palawan, 1st District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:palawan:1st"
+    },
+    {
+      "representative": "Jose Alvarez",
+      "constituency": "Palawan, 2nd District",
+      "seat_label": "Palawan, 2nd District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Abstain",
+      "is_partylist": false,
+      "district_id": "leg:palawan:2nd"
+    },
+    {
+      "representative": "Gil Acosta Jr.",
+      "constituency": "Palawan, 3rd District",
+      "seat_label": "Palawan, 3rd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:palawan:3rd"
+    },
+    {
+      "representative": "Carmelo Lazatin Jr.",
+      "constituency": "Pampanga, 1st District",
+      "seat_label": "Pampanga, 1st District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:pampanga:1st"
+    },
+    {
+      "representative": "Gloria Macapagal Arroyo",
+      "constituency": "Pampanga, 2nd District",
+      "seat_label": "Pampanga, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Did not vote",
+      "is_partylist": false,
+      "district_id": "leg:pampanga:2nd"
+    },
+    {
+      "representative": "Mica Gonzales",
+      "constituency": "Pampanga, 3rd District",
+      "seat_label": "Pampanga, 3rd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:pampanga:3rd"
+    },
+    {
+      "representative": "Anna York Bondoc",
+      "constituency": "Pampanga, 4th District",
+      "seat_label": "Pampanga, 4th District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:pampanga:4th"
+    },
+    {
+      "representative": "Arthur Celeste",
+      "constituency": "Pangasinan, 1st District",
+      "seat_label": "Pangasinan, 1st District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:pangasinan:1st"
+    },
+    {
+      "representative": "Mark Cojuangco",
+      "constituency": "Pangasinan, 2nd District",
+      "seat_label": "Pangasinan, 2nd District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:pangasinan:2nd"
+    },
+    {
+      "representative": "Maria Rachel Arenas",
+      "constituency": "Pangasinan, 3rd District",
+      "seat_label": "Pangasinan, 3rd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:pangasinan:3rd"
+    },
+    {
+      "representative": "Gina de Venecia",
+      "constituency": "Pangasinan, 4th District",
+      "seat_label": "Pangasinan, 4th District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:pangasinan:4th"
+    },
+    {
+      "representative": "Ramon Guico Jr.",
+      "constituency": "Pangasinan, 5th District",
+      "seat_label": "Pangasinan, 5th District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:pangasinan:5th"
+    },
+    {
+      "representative": "Marlyn Primicias-Agabas",
+      "constituency": "Pangasinan, 6th District",
+      "seat_label": "Pangasinan, 6th District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:pangasinan:6th"
+    },
+    {
+      "representative": "Eric Olivarez",
+      "constituency": "City of Parañaque, 1st District",
+      "seat_label": "City of Parañaque, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:paranaque-city:1st"
+    },
+    {
+      "representative": "Brian Yamsuan",
+      "constituency": "City of Parañaque, 2nd District",
+      "seat_label": "City of Parañaque, 2nd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:paranaque-city:2nd"
+    },
+    {
+      "representative": "Antonino Calixto",
+      "constituency": "Pasay City, Lone District",
+      "seat_label": "Pasay City, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:pasay-city:lone"
+    },
+    {
+      "representative": "Roman Romulo",
+      "constituency": "Pasig City, Lone District",
+      "seat_label": "Pasig City, Lone District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:pasig-city:lone"
+    },
+    {
+      "representative": "Mark Enverga",
+      "constituency": "Quezon, 1st District",
+      "seat_label": "Quezon, 1st District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:quezon:1st"
+    },
+    {
+      "representative": "David Suarez",
+      "constituency": "Quezon, 2nd District",
+      "seat_label": "Quezon, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:quezon:2nd"
+    },
+    {
+      "representative": "Reynante Arrogancia",
+      "constituency": "Quezon, 3rd District",
+      "seat_label": "Quezon, 3rd District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:quezon:3rd"
+    },
+    {
+      "representative": "Keith Micah Tan",
+      "constituency": "Quezon, 4th District",
+      "seat_label": "Quezon, 4th District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:quezon:4th"
+    },
+    {
+      "representative": "Arjo Atayde",
+      "constituency": "Quezon City, 1st District",
+      "seat_label": "Quezon City, 1st District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:quezon-city:1st"
+    },
+    {
+      "representative": "Ralph Tulfo",
+      "constituency": "Quezon City, 2nd District",
+      "seat_label": "Quezon City, 2nd District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:quezon-city:2nd"
+    },
+    {
+      "representative": "Franz Pumaren",
+      "constituency": "Quezon City, 3rd District",
+      "seat_label": "Quezon City, 3rd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:quezon-city:3rd"
+    },
+    {
+      "representative": "Bong Suntay",
+      "constituency": "Quezon City, 4th District",
+      "seat_label": "Quezon City, 4th District",
+      "party": "UNA",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:quezon-city:4th"
+    },
+    {
+      "representative": "Patrick Michael Vargas",
+      "constituency": "Quezon City, 5th District",
+      "seat_label": "Quezon City, 5th District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:quezon-city:5th"
+    },
+    {
+      "representative": "Marivic Co-Pilar",
+      "constituency": "Quezon City, 6th District",
+      "seat_label": "Quezon City, 6th District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:quezon-city:6th"
+    },
+    {
+      "representative": "Midy Cua",
+      "constituency": "Quirino, Lone District",
+      "seat_label": "Quirino, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Did not vote",
+      "is_partylist": false,
+      "district_id": "leg:quirino:lone"
+    },
+    {
+      "representative": "Mia Ynares",
+      "constituency": "Rizal, 1st District",
+      "seat_label": "Rizal, 1st District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Absent",
+      "is_partylist": false,
+      "district_id": "leg:rizal:1st"
+    },
+    {
+      "representative": "Dino Tanjuatco",
+      "constituency": "Rizal, 2nd District",
+      "seat_label": "Rizal, 2nd District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Absent",
+      "is_partylist": false,
+      "district_id": "leg:rizal:2nd"
+    },
+    {
+      "representative": "Jose Arturo Garcia Jr.",
+      "constituency": "Rizal, 3rd District",
+      "seat_label": "Rizal, 3rd District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Absent",
+      "is_partylist": false,
+      "district_id": "leg:rizal:3rd"
+    },
+    {
+      "representative": "Dennis Hernandez",
+      "constituency": "Rizal, 4th District",
+      "seat_label": "Rizal, 4th District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Did not vote",
+      "is_partylist": false,
+      "district_id": "leg:rizal:4th"
+    },
+    {
+      "representative": "Eleandro Jesus Madrona",
+      "constituency": "Romblon, Lone District",
+      "seat_label": "Romblon, Lone District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:romblon:lone"
+    },
+    {
+      "representative": "Stephen James Tan",
+      "constituency": "Samar, 1st District",
+      "seat_label": "Samar, 1st District",
+      "party": "Nacionalista",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:samar:1st"
+    },
+    {
+      "representative": "Reynolds Michael Tan",
+      "constituency": "Samar, 2nd District",
+      "seat_label": "Samar, 2nd District",
+      "party": "Lakas",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:samar:2nd"
+    },
+    {
+      "representative": "Arthur Robes",
+      "constituency": "City of San Jose del Monte, Lone District",
+      "seat_label": "City of San Jose del Monte, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:san-jose-del-monte-city:lone"
+    },
+    {
+      "representative": "Bel Zamora",
+      "constituency": "San Juan City, Lone District",
+      "seat_label": "San Juan City, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:san-juan-city:lone"
+    },
+    {
+      "representative": "Roy Gonzales",
+      "constituency": "City of Sta. Rosa, Lone District",
+      "seat_label": "City of Sta. Rosa, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:santa-rosa-city:lone"
+    },
+    {
+      "representative": "Steve Solon",
+      "constituency": "Sarangani, Lone District",
+      "seat_label": "Sarangani, Lone District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Abstain",
+      "is_partylist": false,
+      "district_id": "leg:sarangani:lone"
+    },
+    {
+      "representative": "Zaldy Villa",
+      "constituency": "Siquijor, Lone District",
+      "seat_label": "Siquijor, Lone District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:siquijor:lone"
+    },
+    {
+      "representative": "Dette Escudero",
+      "constituency": "Sorsogon, 1st District",
+      "seat_label": "Sorsogon, 1st District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Did not vote",
+      "is_partylist": false,
+      "district_id": "leg:sorsogon:1st"
+    },
+    {
+      "representative": "Wowo Fortes",
+      "constituency": "Sorsogon, 2nd District",
+      "seat_label": "Sorsogon, 2nd District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:sorsogon:2nd"
+    },
+    {
+      "representative": "Ed Lumayag",
+      "constituency": "South Cotabato, 1st District",
+      "seat_label": "South Cotabato, 1st District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:south-cotabato:1st"
+    },
+    {
+      "representative": "Dinand Hernandez",
+      "constituency": "South Cotabato, 2nd District",
+      "seat_label": "South Cotabato, 2nd District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Presiding",
+      "is_partylist": false,
+      "district_id": "leg:south-cotabato:2nd"
+    },
+    {
+      "representative": "Dibu Tuan",
+      "constituency": "South Cotabato, 3rd District",
+      "seat_label": "South Cotabato, 3rd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:south-cotabato:3rd"
+    },
+    {
+      "representative": "Roger Mercado",
+      "constituency": "Southern Leyte, 1st District",
+      "seat_label": "Southern Leyte, 1st District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": false,
+      "district_id": "leg:southern-leyte:1st"
+    },
+    {
+      "representative": "Christopherson Yap",
+      "constituency": "Southern Leyte, 2nd District",
+      "seat_label": "Southern Leyte, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Did not vote",
+      "is_partylist": false,
+      "district_id": "leg:southern-leyte:2nd"
+    },
+    {
+      "representative": "Ruth Sakaluran",
+      "constituency": "Sultan Kudarat, 1st District",
+      "seat_label": "Sultan Kudarat, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:sultan-kudarat:1st"
+    },
+    {
+      "representative": "Bella Suansing",
+      "constituency": "Sultan Kudarat, 2nd District",
+      "seat_label": "Sultan Kudarat, 2nd District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:sultan-kudarat:2nd"
+    },
+    {
+      "representative": "Samier Tan",
+      "constituency": "Sulu, 1st District",
+      "seat_label": "Sulu, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:sulu:1st"
+    },
+    {
+      "representative": "Abdulmunir Arbison",
+      "constituency": "Sulu, 2nd District",
+      "seat_label": "Sulu, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:sulu:2nd"
+    },
+    {
+      "representative": "Francisco Matugas",
+      "constituency": "Surigao del Norte, 1st District",
+      "seat_label": "Surigao del Norte, 1st District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:surigao-del-norte:1st"
+    },
+    {
+      "representative": "Bernadette Barbers",
+      "constituency": "Surigao del Norte, 2nd District",
+      "seat_label": "Surigao del Norte, 2nd District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:surigao-del-norte:2nd"
+    },
+    {
+      "representative": "Romeo Momo",
+      "constituency": "Surigao del Sur, 1st District",
+      "seat_label": "Surigao del Sur, 1st District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:surigao-del-sur:1st"
+    },
+    {
+      "representative": "Alexander Pimentel",
+      "constituency": "Surigao del Sur, 2nd District",
+      "seat_label": "Surigao del Sur, 2nd District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:surigao-del-sur:2nd"
+    },
+    {
+      "representative": "Ading Cruz",
+      "constituency": "Taguig City, Lone District",
+      "seat_label": "Taguig City, Lone District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Abstain",
+      "is_partylist": false,
+      "district_id": "leg:taguig-city-pateros:lone"
+    },
+    {
+      "representative": "Daniel Bocobo",
+      "constituency": "Taguig City, 2nd District",
+      "seat_label": "Taguig City, 2nd District",
+      "party": "Nacionalista",
+      "bloc": "Majority",
+      "vote": "Abstain",
+      "is_partylist": false,
+      "district_id": "leg:taguig-city:2nd"
+    },
+    {
+      "representative": "Jaime Cojuangco",
+      "constituency": "Tarlac, 1st District",
+      "seat_label": "Tarlac, 1st District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:tarlac:1st"
+    },
+    {
+      "representative": "Cristy Angeles",
+      "constituency": "Tarlac, 2nd District",
+      "seat_label": "Tarlac, 2nd District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:tarlac:2nd"
+    },
+    {
+      "representative": "Bong Rivera",
+      "constituency": "Tarlac, 3rd District",
+      "seat_label": "Tarlac, 3rd District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:tarlac:3rd"
+    },
+    {
+      "representative": "Dimszar Sali",
+      "constituency": "Tawi-Tawi, Lone District",
+      "seat_label": "Tawi-Tawi, Lone District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:tawi-tawi:lone"
+    },
+    {
+      "representative": "Kenneth Gatchalian",
+      "constituency": "Valenzuela City, 1st District",
+      "seat_label": "Valenzuela City, 1st District",
+      "party": "NPC",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:valenzuela-city:1st"
+    },
+    {
+      "representative": "Gerald Galang",
+      "constituency": "Valenzuela City, 2nd District",
+      "seat_label": "Valenzuela City, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:valenzuela-city:2nd"
+    },
+    {
+      "representative": "Jay Khonghun",
+      "constituency": "Zambales, 1st District",
+      "seat_label": "Zambales, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:zambales:1st"
+    },
+    {
+      "representative": "Bing Maniquiz",
+      "constituency": "Zambales, 2nd District",
+      "seat_label": "Zambales, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:zambales:2nd"
+    },
+    {
+      "representative": "Katrina Reiko Chua-Tai",
+      "constituency": "Zamboanga City, 1st District",
+      "seat_label": "Zamboanga City, 1st District",
+      "party": "Independent",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:zamboanga-city:1st"
+    },
+    {
+      "representative": "Jerry Perez",
+      "constituency": "Zamboanga City, 2nd District",
+      "seat_label": "Zamboanga City, 2nd District",
+      "party": "NUP",
+      "bloc": "Majority",
+      "vote": "Did not vote",
+      "is_partylist": false,
+      "district_id": "leg:zamboanga-city:2nd"
+    },
+    {
+      "representative": "Pinpin Uy",
+      "constituency": "Zamboanga del Norte, 1st District",
+      "seat_label": "Zamboanga del Norte, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:zamboanga-del-norte:1st"
+    },
+    {
+      "representative": "Irene Labadlabad",
+      "constituency": "Zamboanga del Norte, 2nd District",
+      "seat_label": "Zamboanga del Norte, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:zamboanga-del-norte:2nd"
+    },
+    {
+      "representative": "Ian Amatong",
+      "constituency": "Zamboanga del Norte, 3rd District",
+      "seat_label": "Zamboanga del Norte, 3rd District",
+      "party": "Liberal",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:zamboanga-del-norte:3rd"
+    },
+    {
+      "representative": "Joseph Yu",
+      "constituency": "Zamboanga del Sur, 1st District",
+      "seat_label": "Zamboanga del Sur, 1st District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:zamboanga-del-sur:1st"
+    },
+    {
+      "representative": "Victoria Yu",
+      "constituency": "Zamboanga del Sur, 2nd District",
+      "seat_label": "Zamboanga del Sur, 2nd District",
+      "party": "Lakas",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:zamboanga-del-sur:2nd"
+    },
+    {
+      "representative": "Marlo Bancoro",
+      "constituency": "Zamboanga Sibugay, 1st District",
+      "seat_label": "Zamboanga Sibugay, 1st District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:zamboanga-sibugay:1st"
+    },
+    {
+      "representative": "Marly Hofer–Hasim",
+      "constituency": "Zamboanga Sibugay, 2nd District",
+      "seat_label": "Zamboanga Sibugay, 2nd District",
+      "party": "PFP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": false,
+      "district_id": "leg:zamboanga-sibugay:2nd"
+    },
+    {
+      "representative": "Rodge Gutierrez",
+      "constituency": "Party-list",
+      "seat_label": "1-Rider (Party-list)",
+      "party": "1-Rider",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Nathaniel Oducado",
+      "constituency": "Party-list",
+      "seat_label": "1Tahanan (Party-list)",
+      "party": "1Tahanan",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Iris Marie Montes",
+      "constituency": "Party-list",
+      "seat_label": "4K (Party-list)",
+      "party": "4K",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Marcelino Libanan",
+      "constituency": "Party-list",
+      "seat_label": "4Ps (Party-list)",
+      "party": "4Ps",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Jonathan Clement Abalos",
+      "constituency": "Party-list",
+      "seat_label": "4Ps (Party-list)",
+      "party": "4Ps",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Maximo Rodriguez Jr.",
+      "constituency": "Party-list",
+      "seat_label": "Abamin (Party-list)",
+      "party": "Abamin",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Manuel Frederick Ko",
+      "constituency": "Party-list",
+      "seat_label": "Abang Lingkod (Party-list)",
+      "party": "Abang Lingkod",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Robert Raymond Estrella",
+      "constituency": "Party-list",
+      "seat_label": "Abono (Party-list)",
+      "party": "Abono",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Antonio Tinio",
+      "constituency": "Party-list",
+      "seat_label": "ACT Teachers (Party-list)",
+      "party": "ACT Teachers",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Jocelyn Tulfo",
+      "constituency": "Party-list",
+      "seat_label": "ACT-CIS (Party-list)",
+      "party": "ACT-CIS",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Jeffrey Soriano",
+      "constituency": "Party-list",
+      "seat_label": "ACT-CIS (Party-list)",
+      "party": "ACT-CIS",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Nicanor Briones",
+      "constituency": "Party-list",
+      "seat_label": "Agap (Party-list)",
+      "party": "Agap",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Bryan Revilla",
+      "constituency": "Party-list",
+      "seat_label": "Agimat (Party-list)",
+      "party": "Agimat",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Chel Diokno",
+      "constituency": "Party-list",
+      "seat_label": "Akbayan (Party-list)",
+      "party": "Akbayan",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Perci Cendaña",
+      "constituency": "Party-list",
+      "seat_label": "Akbayan (Party-list)",
+      "party": "Akbayan",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Dadah Kiram Ismula",
+      "constituency": "Party-list",
+      "seat_label": "Akbayan (Party-list)",
+      "party": "Akbayan",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Alfredo Garbin",
+      "constituency": "Party-list",
+      "seat_label": "Ako Bicol (Party-list)",
+      "party": "Ako Bicol",
+      "bloc": "Majority",
+      "vote": "Absent",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Jan Franz Chan",
+      "constituency": "Party-list",
+      "seat_label": "Ako Bicol (Party-list)",
+      "party": "Ako Bicol",
+      "bloc": "Majority",
+      "vote": "Absent",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Sonny Lagon",
+      "constituency": "Party-list",
+      "seat_label": "Ako Bisaya (Party-list)",
+      "party": "Ako Bisaya",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Richelle Singson-Michael",
+      "constituency": "Party-list",
+      "seat_label": "Ako Ilocano Ako (Party-list)",
+      "party": "Ako Ilocano Ako",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Maria Cristina Lopez",
+      "constituency": "Party-list",
+      "seat_label": "Alona (Party-list)",
+      "party": "Alona",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Alfred delos Santos",
+      "constituency": "Party-list",
+      "seat_label": "Ang Probinsyano (Party-list)",
+      "party": "Ang Probinsyano",
+      "bloc": "Majority",
+      "vote": "Absent",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Sergio Dagooc",
+      "constituency": "Party-list",
+      "seat_label": "Apec (Party-list)",
+      "party": "Apec",
+      "bloc": "Minority",
+      "vote": "Abstain",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Henry Oaminal Jr.",
+      "constituency": "Party-list",
+      "seat_label": "Asenso Pinoy (Party-list)",
+      "party": "Asenso Pinoy",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Roberto Nazal Jr.",
+      "constituency": "Party-list",
+      "seat_label": "BH (Party-list)",
+      "party": "BH",
+      "bloc": "Minority",
+      "vote": "No",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Terry Ridon",
+      "constituency": "Party-list",
+      "seat_label": "Bicol Saro (Party-list)",
+      "party": "Bicol Saro",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Eddie Villanueva",
+      "constituency": "Party-list",
+      "seat_label": "Cibac (Party-list)",
+      "party": "Cibac",
+      "bloc": "Majority",
+      "vote": "Did not vote",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Felimon Espares",
+      "constituency": "Party-list",
+      "seat_label": "Coop-NATCCO (Party-list)",
+      "party": "Coop-NATCCO",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Edwin Gardiola",
+      "constituency": "Party-list",
+      "seat_label": "CWS (Party-list)",
+      "party": "CWS",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Claudine Bautista-Lim",
+      "constituency": "Party-list",
+      "seat_label": "Dumper PTDA (Party-list)",
+      "party": "Dumper PTDA",
+      "bloc": "Majority",
+      "vote": "Absent",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Brian Poe",
+      "constituency": "Party-list",
+      "seat_label": "FPJ Panday Bayanihan (Party-list)",
+      "party": "FPJ Panday Bayanihan",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Sarah Elago",
+      "constituency": "Party-list",
+      "seat_label": "Gabriela (Party-list)",
+      "party": "Gabriela",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Jan Rurik Padiernos",
+      "constituency": "Party-list",
+      "seat_label": "GP (Party-list)",
+      "party": "GP",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Renee Co",
+      "constituency": "Party-list",
+      "seat_label": "Kabataan (Party-list)",
+      "party": "Kabataan",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Caroline Tanchay",
+      "constituency": "Party-list",
+      "seat_label": "Kamalayan (Party-list)",
+      "party": "Kamalayan",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Eli San Fernando",
+      "constituency": "Party-list",
+      "seat_label": "Kamanggagawa (Party-list)",
+      "party": "Kamanggagawa",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Munir Arbison Jr.",
+      "constituency": "Party-list",
+      "seat_label": "Kapuso PM (Party-list)",
+      "party": "Kapuso PM",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Kenneth Paolo Tereng",
+      "constituency": "Party-list",
+      "seat_label": "KM Ngayon Na (Party-list)",
+      "party": "KM Ngayon Na",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Aiman Tan",
+      "constituency": "Party-list",
+      "seat_label": "Kusug Tausug (Party-list)",
+      "party": "Kusug Tausug",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Allan Ty",
+      "constituency": "Party-list",
+      "seat_label": "LPGMA (Party-list)",
+      "party": "LPGMA",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Ferdinand Beltran",
+      "constituency": "Party-list",
+      "seat_label": "Magbubukid (Party-list)",
+      "party": "Magbubukid",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Girlie Veloso",
+      "constituency": "Party-list",
+      "seat_label": "Malasakit@Bayanihan (Party-list)",
+      "party": "Malasakit@Bayanihan",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Leila de Lima",
+      "constituency": "Party-list",
+      "seat_label": "ML (Party-list)",
+      "party": "ML",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Maria Nina Francesca Lacson",
+      "constituency": "Party-list",
+      "seat_label": "Manila Teachers (Party-list)",
+      "party": "Manila Teachers",
+      "bloc": "Majority",
+      "vote": "Did not vote",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Arthur C. Yap",
+      "constituency": "Party-list",
+      "seat_label": "Murang Kuryente (Party-list)",
+      "party": "Murang Kuryente",
+      "bloc": "Majority",
+      "vote": "Did not vote",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Florabel Yatco",
+      "constituency": "Party-list",
+      "seat_label": "Nanay (Party-list)",
+      "party": "Nanay",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Maria Kristina Jihan Glepa",
+      "constituency": "Party-list",
+      "seat_label": "One Coop (Party-list)",
+      "party": "One Coop",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Presley de Jesus",
+      "constituency": "Party-list",
+      "seat_label": "Philreca (Party-list)",
+      "party": "Philreca",
+      "bloc": "Minority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Franz Vincent Legazpi",
+      "constituency": "Party-list",
+      "seat_label": "Pinoy Workers (Party-list)",
+      "party": "Pinoy Workers",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Harold Duterte",
+      "constituency": "Party-list",
+      "seat_label": "PPP (Party-list)",
+      "party": "PPP",
+      "bloc": "Independent",
+      "vote": "No",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Jernie Jett Nisay",
+      "constituency": "Party-list",
+      "seat_label": "Pusong Pinoy (Party-list)",
+      "party": "Pusong Pinoy",
+      "bloc": "Minority",
+      "vote": "Did not vote",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Paolo Marcoleta",
+      "constituency": "Party-list",
+      "seat_label": "Sagip (Party-list)",
+      "party": "Sagip",
+      "bloc": "Minority",
+      "vote": "No",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Rodolfo Ordanes",
+      "constituency": "Party-list",
+      "seat_label": "Senior Citizens (Party-list)",
+      "party": "Senior Citizens",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Ching Bernos",
+      "constituency": "Party-list",
+      "seat_label": "Solid North (Party-list)",
+      "party": "Solid North",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Rolando Macasaet",
+      "constituency": "Party-list",
+      "seat_label": "SSS-GSIS Pensyonado (Party-list)",
+      "party": "SSS-GSIS Pensyonado",
+      "bloc": "Majority",
+      "vote": "No",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Arlyn Ayon",
+      "constituency": "Party-list",
+      "seat_label": "Swerte (Party-list)",
+      "party": "Swerte",
+      "bloc": "Minority",
+      "vote": "Absent",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Jose Teves Jr.",
+      "constituency": "Party-list",
+      "seat_label": "TGP (Party-list)",
+      "party": "TGP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Andrew Julian Romualdez",
+      "constituency": "Party-list",
+      "seat_label": "Tingog (Party-list)",
+      "party": "Tingog",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Jude Acidre",
+      "constituency": "Party-list",
+      "seat_label": "Tingog (Party-list)",
+      "party": "Tingog",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Yedda Romualdez",
+      "constituency": "Party-list",
+      "seat_label": "Tingog (Party-list)",
+      "party": "Tingog",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Johanne Monich Bautista",
+      "constituency": "Party-list",
+      "seat_label": "Trabaho (Party-list)",
+      "party": "Trabaho",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Raymond Mendoza",
+      "constituency": "Party-list",
+      "seat_label": "TUCP (Party-list)",
+      "party": "TUCP",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Milagros Magsaysay",
+      "constituency": "Party-list",
+      "seat_label": "United Senior Citizens (Party-list)",
+      "party": "United Senior Citizens",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    },
+    {
+      "representative": "Jojo Ang",
+      "constituency": "Party-list",
+      "seat_label": "Uswag Ilonggo (Party-list)",
+      "party": "Uswag Ilonggo",
+      "bloc": "Majority",
+      "vote": "Yes",
+      "is_partylist": true,
+      "district_id": null
+    }
+  ]
+}

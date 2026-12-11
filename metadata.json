@@ -1,0 +1,6 @@
+{
+  "name": "PH Budget Tracker",
+  "description": "FY2027 Philippine National Budget Progression and House Impeachment Vote & District Infrastructure Data powered by BetterGov.ph public datasets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
