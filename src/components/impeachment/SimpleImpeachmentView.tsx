@@ -215,7 +215,7 @@ export function SimpleImpeachmentView({
       {/* 2. Effortless Location Finder (Zero-Typing Island Buttons + Big Search Box) */}
       <section
         aria-labelledby="area-finder-heading"
-        className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6"
+        className="rounded-2xl border border-slate-200 bg-white p-5 shadow-[0_8px_24px_rgba(1,64,127,0.06)] sm:p-6"
       >
         <h2
           id="area-finder-heading"
@@ -599,14 +599,14 @@ export function SimpleImpeachmentView({
       </section>
 
       {/* 4. Bottom CTA to Detailed 318-Member Analytical Table & Charts */}
-      <section className="flex flex-col items-start justify-between gap-5 rounded-2xl bg-slate-900 p-6 text-white sm:flex-row sm:items-center sm:p-8">
+      <section className="flex flex-col items-start justify-between gap-5 rounded-2xl bg-[#01407f] p-6 text-white shadow-[0_12px_28px_rgba(1,64,127,0.14)] sm:flex-row sm:items-center sm:p-8">
         <div>
-          <h2 className="font-display text-xl font-bold tracking-tight">
+          <h2 className="font-display text-xl font-bold tracking-tight text-white">
             {fil
               ? 'Gusto mo ng buong talahanayan at tsart ng lahat ng 318 Kongresista?'
               : 'Want the full 318-member comparison table and charts?'}
           </h2>
-          <p className="mt-1.5 text-sm text-slate-300 sm:text-base">
+          <p className="mt-1.5 text-sm text-[#e3ecf8] sm:text-base">
             {fil
               ? 'Buksan ang detalyadong view para ihambing ang average na pondo bawat grupo ng boto at suriin ang lahat ng 318 na upuan.'
               : 'Open the detailed view to compare vote-group averages, Tier A vs. All Districts charts, and sort all 318 seats.'}
@@ -616,7 +616,7 @@ export function SimpleImpeachmentView({
         <button
           type="button"
           onClick={onOpenDetailed}
-          className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-white px-5 py-2.5 text-sm font-semibold text-slate-950 whitespace-nowrap shrink-0 transition-colors hover:bg-slate-100"
+          className="bp-btn-gold inline-flex min-h-11 items-center gap-2 rounded-full px-6 py-2.5 text-sm whitespace-nowrap shrink-0"
         >
           <span>{fil ? 'Detalyadong view' : 'Detailed view'}</span>
           <ArrowRight className="h-4 w-4" aria-hidden="true" />

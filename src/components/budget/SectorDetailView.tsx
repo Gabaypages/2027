@@ -797,14 +797,14 @@ export function SectorDetailView({
       </section>
 
       {/* 4. Bottom Navigation Banner */}
-      <section className="flex flex-col items-start justify-between gap-4 rounded-2xl bg-slate-900 p-6 text-white sm:flex-row sm:items-center sm:p-7">
+      <section className="flex flex-col items-start justify-between gap-4 rounded-2xl bg-[#01407f] p-6 text-white shadow-[0_12px_28px_rgba(1,64,127,0.14)] sm:flex-row sm:items-center sm:p-7">
         <div>
-          <h2 className="font-display text-lg font-bold tracking-tight sm:text-xl">
+          <h2 className="font-display text-lg font-extrabold tracking-tight sm:text-xl">
             {fil
               ? 'Gusto mo bang ikumpara ito sa buong ₱7.20T pambansang badyet?'
               : 'Want to compare this against the full ₱7.20T national budget?'}
           </h2>
-          <p className="mt-1 text-sm text-slate-300">
+          <p className="mt-1 text-sm text-[#e3ecf8]">
             {fil
               ? 'Bumalik sa buod ng Badyet 2027 o buksan ang buong listahan ng lahat ng 44 na kagawaran.'
               : 'Head back to the Budget 2027 overview or open the complete 44-department comparison table.'}
@@ -815,7 +815,7 @@ export function SectorDetailView({
           <button
             type="button"
             onClick={onBackToBudget}
-            className="inline-flex min-h-10 items-center gap-1.5 rounded-xl border border-slate-700 bg-slate-800 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-slate-700"
+            className="inline-flex min-h-10 items-center gap-1.5 rounded-full border border-white/25 bg-white/10 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-white/20"
           >
             <ArrowLeft className="h-4 w-4" aria-hidden="true" />
             <span>{fil ? 'Buod ng Badyet' : 'Budget overview'}</span>
@@ -823,7 +823,7 @@ export function SectorDetailView({
           <button
             type="button"
             onClick={onOpenFullDetailedBudget}
-            className="inline-flex min-h-10 items-center gap-1.5 rounded-xl bg-white px-4 py-2 text-sm font-semibold text-slate-950 transition-colors hover:bg-slate-100"
+            className="bp-btn-gold inline-flex min-h-10 items-center gap-1.5 px-5 py-2 text-sm"
           >
             <span>{fil ? 'Lahat ng 44 kagawaran' : 'All 44 departments'}</span>
             <ArrowRight className="h-4 w-4" aria-hidden="true" />

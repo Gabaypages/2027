@@ -76,6 +76,7 @@ function getVoteBadge(vote: ImpeachmentVoteValue, lang: Language): {
       return {
         label: t(lang, {
           fil: 'Bumoto ng OO',
+          pag: 'Bimmotos na ON',
           ceb: 'Mibotar og OO',
           ilo: 'Bimmoto ti WEN',
           en: 'Voted YES',
@@ -86,6 +87,7 @@ function getVoteBadge(vote: ImpeachmentVoteValue, lang: Language): {
       return {
         label: t(lang, {
           fil: 'Bumoto ng HINDI',
+          pag: 'Bimmotos na ANDI',
           ceb: 'Mibotar og DILI',
           ilo: 'Bimmoto ti SAAN',
           en: 'Voted NO',
@@ -96,6 +98,7 @@ function getVoteBadge(vote: ImpeachmentVoteValue, lang: Language): {
       return {
         label: t(lang, {
           fil: 'Walang pinili (Abstain)',
+          pag: 'Anggapoy pinili (Abstain)',
           ceb: 'Nag-abstain',
           ilo: 'Nag-abstain',
           en: 'Abstained',
@@ -106,6 +109,7 @@ function getVoteBadge(vote: ImpeachmentVoteValue, lang: Language): {
       return {
         label: t(lang, {
           fil: 'Namuno sa sesyon',
+          pag: 'Nangulo ed sesyon',
           ceb: 'Nangulo sa sesyon',
           ilo: 'Nangidaulo iti sesion',
           en: 'Presided',
@@ -116,6 +120,7 @@ function getVoteBadge(vote: ImpeachmentVoteValue, lang: Language): {
       return {
         label: t(lang, {
           fil: 'Wala sa sesyon',
+          pag: 'Anggapod sesyon',
           ceb: 'Wala sa sesyon',
           ilo: 'Awan iti sesion',
           en: 'Absent',
@@ -126,6 +131,7 @@ function getVoteBadge(vote: ImpeachmentVoteValue, lang: Language): {
       return {
         label: t(lang, {
           fil: 'Hindi bumoto',
+          pag: 'Agyo bimmotos',
           ceb: 'Wala mibotar',
           ilo: 'Saan a bimmoto',
           en: 'Did not vote',
@@ -140,6 +146,7 @@ function getStatusTabLabel(tab: StatusFilterTab, lang: Language): string {
     case 'all':
       return t(lang, {
         fil: 'Lahat ng proyekto',
+        pag: 'Amin ya proyekto',
         ceb: 'Tanang proyekto',
         ilo: 'Amin a proyekto',
         en: 'All projects',
@@ -147,6 +154,7 @@ function getStatusTabLabel(tab: StatusFilterTab, lang: Language): string {
     case 'cut':
       return t(lang, {
         fil: 'Tinanggal ng Senado (₱0)',
+        pag: 'Inikkat na Senado (₱0)',
         ceb: 'Gikuha sa Senado (₱0)',
         ilo: 'Inikkat ti Senado (₱0)',
         en: 'Cut to ₱0 by Senate',
@@ -154,6 +162,7 @@ function getStatusTabLabel(tab: StatusFilterTab, lang: Language): string {
     case 'reduced':
       return t(lang, {
         fil: 'Binawasan ng Senado',
+        pag: 'Inbawasan na Senado',
         ceb: 'Gikunhoran sa Senado',
         ilo: 'Kinissayan ti Senado',
         en: 'Reduced by Senate',
@@ -161,6 +170,7 @@ function getStatusTabLabel(tab: StatusFilterTab, lang: Language): string {
     case 'raised':
       return t(lang, {
         fil: 'Dinagdagan ng Senado',
+        pag: 'Inaruman na Senado',
         ceb: 'Gidugangan sa Senado',
         ilo: 'Innayonan ti Senado',
         en: 'Raised by Senate',
@@ -168,6 +178,7 @@ function getStatusTabLabel(tab: StatusFilterTab, lang: Language): string {
     case 'added':
       return t(lang, {
         fil: 'Idinagdag ng Senado',
+        pag: 'Inyarum na Senado',
         ceb: 'Gidugang sa Senado',
         ilo: 'Innayon ti Senado',
         en: 'Inserted by Senate',
@@ -175,20 +186,23 @@ function getStatusTabLabel(tab: StatusFilterTab, lang: Language): string {
     case 'restored':
       return t(lang, {
         fil: 'Ibinalik mula sa NEP',
+        pag: 'Impasubli manlapud NEP',
         ceb: 'Gibanhaw gikan sa NEP',
         ilo: 'Insubli manipud NEP',
         en: 'Restored from NEP',
       });
     case 'renamed':
       return t(lang, {
-        fil: 'Binago ang pangalan',
-        ceb: 'Giilisan ang ngalan',
-        ilo: 'Nasukatan ti nagan',
+        fil: 'Bagong pangalan',
+        pag: 'Balon ngaran',
+        ceb: 'Bag-ong ngalan',
+        ilo: 'Baro a nagan',
         en: 'Renamed',
       });
     case 'unchanged':
       return t(lang, {
         fil: 'Walang binago',
+        pag: 'Anggapoy nauman',
         ceb: 'Walay giusab',
         ilo: 'Awan binaliwan',
         en: 'Unchanged',
@@ -196,6 +210,7 @@ function getStatusTabLabel(tab: StatusFilterTab, lang: Language): string {
     case 'nep_only':
       return t(lang, {
         fil: 'Tinanggal ng Kongreso',
+        pag: 'Inikkat na Kongreso',
         ceb: 'Gikuha sa Kongreso',
         ilo: 'Inikkat ti Kongreso',
         en: 'Dropped in House (NEP only)',
@@ -203,6 +218,7 @@ function getStatusTabLabel(tab: StatusFilterTab, lang: Language): string {
     case 'house_insertions':
       return t(lang, {
         fil: 'Idinagdag ng Kongreso',
+        pag: 'Inyarum na Kongreso',
         ceb: 'Gidugang sa Kongreso',
         ilo: 'Innayon ti Kongreso',
         en: 'House insertions',
@@ -219,6 +235,7 @@ function getSenateStatusBadge(
       return {
         label: t(lang, {
           fil: 'Tinanggal ng Senado (₱0)',
+          pag: 'Inikkat na Senado (₱0)',
           ceb: 'Gikuha sa Senado (₱0)',
           ilo: 'Inikkat ti Senado (₱0)',
           en: 'Cut to ₱0',
@@ -229,6 +246,7 @@ function getSenateStatusBadge(
       return {
         label: t(lang, {
           fil: 'Binawasan ng Senado',
+          pag: 'Inbawasan na Senado',
           ceb: 'Gikunhoran sa Senado',
           ilo: 'Kinissayan ti Senado',
           en: 'Reduced',
@@ -239,6 +257,7 @@ function getSenateStatusBadge(
       return {
         label: t(lang, {
           fil: 'Dinagdagan ng Senado',
+          pag: 'Inaruman na Senado',
           ceb: 'Gidugangan sa Senado',
           ilo: 'Innayonan ti Senado',
           en: 'Raised',
@@ -249,6 +268,7 @@ function getSenateStatusBadge(
       return {
         label: t(lang, {
           fil: 'Idinagdag ng Senado',
+          pag: 'Inyarum na Senado',
           ceb: 'Gidugang sa Senado',
           ilo: 'Innayon ti Senado',
           en: 'Senate insertion',
@@ -259,6 +279,7 @@ function getSenateStatusBadge(
       return {
         label: t(lang, {
           fil: 'Ibinalik mula sa NEP',
+          pag: 'Impasubli manlapud NEP',
           ceb: 'Gibanhaw gikan sa NEP',
           ilo: 'Insubli manipud NEP',
           en: 'Restored',
@@ -268,9 +289,10 @@ function getSenateStatusBadge(
     case 'renamed':
       return {
         label: t(lang, {
-          fil: 'Binago ang pangalan',
-          ceb: 'Giilisan ang ngalan',
-          ilo: 'Nasukatan ti nagan',
+          fil: 'Bagong pangalan',
+          pag: 'Balon ngaran',
+          ceb: 'Bag-ong ngalan',
+          ilo: 'Baro a nagan',
           en: 'Renamed',
         }),
         className: 'border-amber-200 bg-amber-50 text-amber-800',
@@ -279,6 +301,7 @@ function getSenateStatusBadge(
       return {
         label: t(lang, {
           fil: 'Tinanggal ng Kongreso',
+          pag: 'Inikkat na Kongreso',
           ceb: 'Gikuha sa Kongreso',
           ilo: 'Inikkat ti Kongreso',
           en: 'Dropped in House',
@@ -289,6 +312,7 @@ function getSenateStatusBadge(
       return {
         label: t(lang, {
           fil: 'Walang binago',
+          pag: 'Anggapoy nauman',
           ceb: 'Walay giusab',
           ilo: 'Awan binaliwan',
           en: 'Unchanged',
@@ -711,12 +735,21 @@ export function DistrictProjectsView({
         >
           <ArrowLeft className="h-4 w-4 shrink-0" aria-hidden="true" />
           <span>
-            {t(language, {
-              fil: 'Bumalik sa Ang Lugar Mo',
-              ceb: 'Balik sa Imong Lugar',
-              ilo: 'Agsubli iti Lugarmo',
-              en: 'Back to Your Area',
-            })}
+            {districtId.toLowerCase().startsWith('leg:pangasinan:')
+              ? t(language, {
+                  fil: 'Bumalik sa Pangasinan',
+                  pag: 'Ompawil ed Pangasinan',
+                  ceb: 'Balik sa Pangasinan',
+                  ilo: 'Agsubli iti Pangasinan',
+                  en: 'Back to Pangasinan',
+                })
+              : t(language, {
+                  fil: 'Bumalik sa Ang Lugar Mo',
+                  pag: 'Ompawil ed Lugar Mo',
+                  ceb: 'Balik sa Imong Lugar',
+                  ilo: 'Agsubli iti Lugarmo',
+                  en: 'Back to Your Area',
+                })}
           </span>
         </button>
       </div>
@@ -767,7 +800,7 @@ export function DistrictProjectsView({
           )}
         </div>
 
-        <h1 className="font-display text-3xl font-bold leading-tight tracking-tight text-slate-950 sm:text-4xl">
+        <h1 className="font-display text-2xl font-bold leading-tight tracking-tight text-slate-950 sm:text-4xl">
           {displayLabel}
         </h1>
 
@@ -1061,7 +1094,8 @@ export function DistrictProjectsView({
                       en: 'FY2027 Senate CR',
                     }),
                     value: fy27Senate,
-                    accent: 'border-slate-900 bg-slate-900 text-white',
+                    accent:
+                      'border-[#01407f] bg-[#01407f] text-white shadow-[0_8px_24px_rgba(1,64,127,0.14)]',
                     darkCard: true,
                     sub: activeSenateOffice?.inserted
                       ? t(language, {
@@ -1084,7 +1118,7 @@ export function DistrictProjectsView({
                   >
                     <div
                       className={`text-xs font-semibold ${
-                        card.darkCard ? 'text-slate-300' : 'text-slate-500'
+                        card.darkCard ? 'text-[#fbc711]' : 'text-slate-500'
                       }`}
                     >
                       {card.label}
@@ -1100,7 +1134,7 @@ export function DistrictProjectsView({
                     {card.sub && (
                       <div
                         className={`mt-1 text-xs ${
-                          card.darkCard ? 'text-slate-300' : 'text-slate-500'
+                          card.darkCard ? 'text-[#e3ecf8]' : 'text-slate-500'
                         }`}
                       >
                         {card.sub}
@@ -1112,7 +1146,7 @@ export function DistrictProjectsView({
 
               {/* Multi-Year Office History (FY2020–FY2027) */}
               {yearsOrdered.length > 1 && (
-                <div className="rounded-2xl border border-slate-200 bg-white p-5">
+                <div className="rounded-2xl border border-slate-200 bg-white p-5 shadow-[0_8px_24px_rgba(1,64,127,0.06)]">
                   <div className="flex flex-wrap items-baseline justify-between gap-2">
                     <h3 className="font-display text-base font-bold text-slate-950">
                       {t(language, {
@@ -1560,17 +1594,17 @@ export function DistrictProjectsView({
                             )}
                           </div>
 
-                          <div>
-                            <h3 className="text-sm font-semibold leading-snug text-slate-950">
+                          <div className="min-w-0">
+                            <h3 className="break-words text-sm font-semibold leading-snug text-slate-950">
                               {row.title}
                             </h3>
                             {row.renamed && row.hbTitle && row.hbTitle !== row.title && (
-                              <p className="mt-1 text-[11px] text-slate-500">
+                              <p className="mt-1 break-words text-[11px] text-slate-500">
                                 HB 10858: {row.hbTitle}
                               </p>
                             )}
                             {row.program && (
-                              <p className="mt-1 text-[11px] text-slate-500">
+                              <p className="mt-1 break-words text-[11px] text-slate-500">
                                 {row.program}
                                 {row.pap ? ` · ${row.pap}` : ''}
                               </p>
@@ -1649,9 +1683,9 @@ export function DistrictProjectsView({
                                 href={senatePdf}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="inline-flex items-center gap-1 text-[11px] font-medium text-blue-700 hover:underline"
+                                className="inline-flex min-h-9 items-center gap-1.5 text-xs font-medium text-blue-700 hover:underline"
                               >
-                                <FileText className="h-3 w-3 shrink-0" aria-hidden="true" />
+                                <FileText className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
                                 <span>
                                   {t(language, {
                                     fil: 'Opisyal na Senate Annex A-4 PDF',
@@ -1825,6 +1859,7 @@ export function DistrictProjectsView({
                     <div className="font-mono tabular-nums text-slate-600">
                       {t(language, {
                         fil: `Ipinapakita ang ${pageStart}–${pageEnd} sa ${totalProjects} proyekto`,
+                        pag: `Ipapanengneng iray ${pageStart}–${pageEnd} ed ${totalProjects} proyekto`,
                         ceb: `Gipakita ang ${pageStart}–${pageEnd} sa ${totalProjects} ka proyekto`,
                         ilo: `Maipakpakita ti ${pageStart}–${pageEnd} kadagiti ${totalProjects} a proyekto`,
                         en: `Showing ${pageStart}–${pageEnd} of ${totalProjects} projects`,
@@ -1832,15 +1867,16 @@ export function DistrictProjectsView({
                     </div>
 
                     {totalPages > 1 && (
-                      <div className="flex items-center gap-2">
+                      <div className="flex items-center justify-between gap-2 sm:justify-end">
                         <button
                           type="button"
                           disabled={safePage <= 1}
                           onClick={() => setPage((p) => Math.max(1, p - 1))}
-                          className="min-h-9 rounded-lg border border-slate-200 bg-white px-3.5 py-1.5 font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
+                          className="min-h-10 rounded-lg border border-slate-200 bg-white px-3.5 py-1.5 font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
                         >
                           {t(language, {
                             fil: 'Nakaraan',
+                            pag: 'Imuna',
                             ceb: 'Miagi',
                             ilo: 'Napalabas',
                             en: 'Previous',
@@ -1853,10 +1889,11 @@ export function DistrictProjectsView({
                           type="button"
                           disabled={safePage >= totalPages}
                           onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-                          className="min-h-9 rounded-lg border border-slate-200 bg-white px-3.5 py-1.5 font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
+                          className="min-h-10 rounded-lg border border-slate-200 bg-white px-3.5 py-1.5 font-medium text-slate-700 hover:bg-slate-50 disabled:cursor-not-allowed disabled:opacity-40"
                         >
                           {t(language, {
                             fil: 'Susunod',
+                            pag: 'Ontumbok',
                             ceb: 'Sunod',
                             ilo: 'Sumaruno',
                             en: 'Next',

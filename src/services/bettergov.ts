@@ -41,6 +41,7 @@ let senateDpwhIndexPromise: Promise<Map<string, SenateDpwhProjectRow[]>> | null 
 export function normalizeDpwhOfficeKey(name: string): string {
   return name
     .toLowerCase()
+    .replace(/^office:/, '')
     .replace(/\bdistrict engineering office\b/g, 'deo')
     .replace(/[^a-z0-9]+/g, ' ')
     .trim();
@@ -190,6 +191,34 @@ export async function fetchSenateDpwhProjectsForOffice(
     if (hit) return hit;
   }
   return [];
+}
+
+export interface PangasinanSenateProjectsBundle {
+  deoProjects: SenateDpwhProjectRow[];
+  centralProjects: SenateDpwhProjectRow[];
+  allProjects: SenateDpwhProjectRow[];
+}
+
+export async function fetchAllPangasinanSenateProjects(
+  deoOfficeKeys: readonly string[],
+  isCentralMatch: (row: SenateDpwhProjectRow) => boolean
+): Promise<PangasinanSenateProjectsBundle> {
+  const index = await loadSenateDpwhProjectsIndex();
+  const deoProjects: SenateDpwhProjectRow[] = [];
+
+  for (const key of deoOfficeKeys) {
+    const rows = index.get(key);
+    if (rows) deoProjects.push(...rows);
+  }
+
+  const centralAll = index.get('central office') ?? [];
+  const centralProjects = centralAll.filter(isCentralMatch);
+
+  return {
+    deoProjects,
+    centralProjects,
+    allProjects: [...deoProjects, ...centralProjects],
+  };
 }
 
 async function fetchJson<T>(url: string, signal?: AbortSignal): Promise<T> {

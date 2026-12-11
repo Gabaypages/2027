@@ -568,13 +568,13 @@ export function ImpactView({
 
       {/* 2. Featured Card: Every Taxpayer (VAT) */}
       <section aria-labelledby="taxpayer-card-heading">
-        <article className="flex flex-col gap-5 rounded-2xl border border-slate-900 bg-slate-900 p-6 text-white sm:flex-row sm:items-center sm:justify-between sm:p-7">
+        <article className="flex flex-col gap-5 rounded-2xl border border-[#01407f] bg-[#01407f] p-6 text-white shadow-[0_12px_28px_rgba(1,64,127,0.14)] sm:flex-row sm:items-center sm:justify-between sm:p-7">
           <div className="flex items-start gap-4">
-            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/10 text-amber-300">
+            <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-white/12 text-[#fbc711]">
               <Receipt className="h-6 w-6" aria-hidden="true" />
             </div>
             <div>
-              <p className="text-xs font-semibold tracking-wide text-amber-300 uppercase">
+              <p className="font-display text-xs font-bold tracking-wide text-[#fbc711]">
                 {t(language, {
                   fil: 'Para sa bawat Pilipino',
                   ceb: 'Para sa matag Pilipino',
@@ -584,7 +584,7 @@ export function ImpactView({
               </p>
               <h2
                 id="taxpayer-card-heading"
-                className="mt-1 font-display text-xl font-bold tracking-tight sm:text-2xl"
+                className="mt-1 font-display text-xl font-extrabold tracking-tight sm:text-2xl"
               >
                 {t(language, {
                   fil: 'Lahat ng nagbabayad ng buwis',
@@ -593,7 +593,7 @@ export function ImpactView({
                   en: 'Every single taxpayer',
                 })}
               </h2>
-              <p className="mt-2 max-w-3xl text-sm leading-relaxed text-slate-200 sm:text-base">
+              <p className="mt-2 max-w-3xl text-sm leading-relaxed text-[#e3ecf8] sm:text-base">
                 {t(language, {
                   fil: `Kahit hindi ka nagbabayad ng income tax, nagbabayad ka ng VAT sa bawat bili mo — sa groceries, kuryente, load, at gamit sa bahay. Pera mo rin ang ${formatPhpSpoken(recon.obligationTotal, 'fil')} na badyet na ito.`,
                   ceb: `Bisan wala ka nagbayad og income tax, nagbayad ka og VAT sa matag palit nimo — sa groceries, kuryente, load, ug gamit sa balay. Kwarta usab nimo kining ${formatPhpSpoken(recon.obligationTotal, 'ceb')} nga badyet.`,
@@ -607,7 +607,7 @@ export function ImpactView({
           <button
             type="button"
             onClick={onBackToBudget}
-            className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-xl bg-white px-4 py-2.5 text-sm font-semibold text-slate-950 transition-colors hover:bg-slate-100"
+            className="bp-btn-gold inline-flex min-h-11 shrink-0 items-center justify-center gap-2 px-5 py-2.5 text-sm whitespace-nowrap"
           >
             <span>
               {t(language, {

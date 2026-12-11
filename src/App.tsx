@@ -9,9 +9,12 @@ import { SimpleBudgetView } from './components/budget/SimpleBudgetView';
 import { DistrictProjectsView } from './components/impeachment/DistrictProjectsView';
 import { ImpeachmentDistrictsView } from './components/impeachment/ImpeachmentDistrictsView';
 import { SimpleImpeachmentView } from './components/impeachment/SimpleImpeachmentView';
+import { PangasinanHubView } from './components/pangasinan/PangasinanHubView';
+import { isPangasinanDistrictId } from './data/pangasinan';
 import { fetchAllBudgetData } from './services/bettergov';
 import type { BudgetBundle } from './types/budget';
 import type {
+  AppScope,
   ComplexityMode,
   DetailedJumpTarget,
   Language,
@@ -20,6 +23,7 @@ import type {
 import { getHtmlLang } from './utils/i18n';
 
 interface AppRoute {
+  scope: AppScope;
   view: ActiveView;
   sector: SectorTopicId | null;
   districtId: string | null;
@@ -27,13 +31,16 @@ interface AppRoute {
 
 function readInitialRoute(): AppRoute {
   if (typeof window === 'undefined') {
-    return { view: 'budget', sector: null, districtId: null };
+    return { scope: 'pangasinan', view: 'pangasinan', sector: null, districtId: null };
   }
   const rawPath = window.location.pathname;
   const path = rawPath.toLowerCase();
   const hash = window.location.hash.toLowerCase();
   const target = `${path} ${hash}`;
 
+  if (path === '/national' || path.startsWith('/national/')) {
+    return { scope: 'national', view: 'budget', sector: null, districtId: null };
+  }
   if (
     path === '/epekto' ||
     path.startsWith('/epekto/') ||
@@ -42,7 +49,7 @@ function readInitialRoute(): AppRoute {
     hash.includes('epekto') ||
     hash.includes('impact')
   ) {
-    return { view: 'impact', sector: null, districtId: null };
+    return { scope: 'national', view: 'impact', sector: null, districtId: null };
   }
   if (path.startsWith('/districts/')) {
     const rawId = rawPath.slice('/districts/'.length).replace(/\/+$/, '');
@@ -53,35 +60,40 @@ function readInitialRoute(): AppRoute {
       } catch {
         decodedId = rawId;
       }
-      return { view: 'impeachment', sector: null, districtId: decodedId };
+      return {
+        scope: isPangasinanDistrictId(decodedId) ? 'pangasinan' : 'national',
+        view: 'impeachment',
+        sector: null,
+        districtId: decodedId,
+      };
     }
-    return { view: 'impeachment', sector: null, districtId: null };
+    return { scope: 'national', view: 'impeachment', sector: null, districtId: null };
   }
   if (
     path === '/districts' ||
     target.includes('district-votes') ||
     target.includes('impeachment')
   ) {
-    return { view: 'impeachment', sector: null, districtId: null };
+    return { scope: 'national', view: 'impeachment', sector: null, districtId: null };
   }
   if (path === '/doh' || path.startsWith('/doh/') || hash.includes('doh')) {
-    return { view: 'budget', sector: 'doh', districtId: null };
+    return { scope: 'national', view: 'budget', sector: 'doh', districtId: null };
   }
   if (
     path === '/agriculture' ||
     path.startsWith('/agriculture/') ||
     hash.includes('agriculture')
   ) {
-    return { view: 'budget', sector: 'agriculture', districtId: null };
+    return { scope: 'national', view: 'budget', sector: 'agriculture', districtId: null };
   }
   if (
     path === '/irrigation' ||
     path.startsWith('/irrigation/') ||
     hash.includes('irrigation')
   ) {
-    return { view: 'budget', sector: 'irrigation', districtId: null };
+    return { scope: 'national', view: 'budget', sector: 'irrigation', districtId: null };
   }
-  return { view: 'budget', sector: null, districtId: null };
+  return { scope: 'pangasinan', view: 'pangasinan', sector: null, districtId: null };
 }
 
 export default function App() {
@@ -114,12 +126,44 @@ export default function App() {
     return () => window.removeEventListener('popstate', handlePopState);
   }, []);
 
+  const handleChangeScope = useCallback(
+    (nextScope: AppScope) => {
+      setJumpTarget(null);
+      if (nextScope === 'pangasinan') {
+        navigateTo(
+          { scope: 'pangasinan', view: 'pangasinan', sector: null, districtId: null },
+          '/'
+        );
+      } else {
+        navigateTo(
+          { scope: 'national', view: 'budget', sector: null, districtId: null },
+          '/national'
+        );
+      }
+    },
+    [navigateTo]
+  );
+
   const handleSelectView = useCallback(
     (view: ActiveView) => {
       setJumpTarget(null);
+      if (view === 'pangasinan') {
+        navigateTo(
+          { scope: 'pangasinan', view: 'pangasinan', sector: null, districtId: null },
+          '/'
+        );
+        return;
+      }
       const nextPath =
-        view === 'impeachment' ? '/districts' : view === 'impact' ? '/epekto' : '/';
-      navigateTo({ view, sector: null, districtId: null }, nextPath);
+        view === 'impeachment'
+          ? '/districts'
+          : view === 'impact'
+            ? '/epekto'
+            : '/national';
+      navigateTo(
+        { scope: 'national', view, sector: null, districtId: null },
+        nextPath
+      );
     },
     [navigateTo]
   );
@@ -127,7 +171,10 @@ export default function App() {
   const handleOpenSector = useCallback(
     (sector: SectorTopicId) => {
       setJumpTarget(null);
-      navigateTo({ view: 'budget', sector, districtId: null }, `/${sector}`);
+      navigateTo(
+        { scope: 'national', view: 'budget', sector, districtId: null },
+        `/${sector}`
+      );
     },
     [navigateTo]
   );
@@ -135,12 +182,16 @@ export default function App() {
   const handleOpenDistrict = useCallback(
     (districtId: string) => {
       setJumpTarget(null);
+      const nextScope: AppScope =
+        route.scope === 'pangasinan' && isPangasinanDistrictId(districtId)
+          ? 'pangasinan'
+          : 'national';
       navigateTo(
-        { view: 'impeachment', sector: null, districtId },
+        { scope: nextScope, view: 'impeachment', sector: null, districtId },
         `/districts/${encodeURIComponent(districtId)}`
       );
     },
-    [navigateTo]
+    [navigateTo, route.scope]
   );
 
   const handleChangeMode = useCallback((nextMode: ComplexityMode) => {
@@ -152,9 +203,14 @@ export default function App() {
     (target?: DetailedJumpTarget) => {
       setMode('detailed');
       setJumpTarget(target ? { ...target } : null);
-      setRoute({ view: 'budget', sector: null, districtId: null });
-      if (window.location.pathname !== '/') {
-        window.history.pushState({}, '', '/');
+      setRoute({
+        scope: 'national',
+        view: 'budget',
+        sector: null,
+        districtId: null,
+      });
+      if (window.location.pathname !== '/national') {
+        window.history.pushState({}, '', '/national');
       }
       if (!target) {
         window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -165,7 +221,10 @@ export default function App() {
 
   const handleOpenDetailedImpeachment = useCallback(() => {
     setMode('detailed');
-    navigateTo({ view: 'impeachment', sector: null, districtId: null }, '/districts');
+    navigateTo(
+      { scope: 'national', view: 'impeachment', sector: null, districtId: null },
+      '/districts'
+    );
   }, [navigateTo]);
 
   const handleOpenSimple = useCallback(() => {
@@ -198,8 +257,10 @@ export default function App() {
   }, [reloadToken]);
 
   return (
-    <div className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
+    <div className="flex min-h-screen flex-col bg-[#f3f6fa] text-[#13202c]">
       <LayoutHeader
+        scope={route.scope}
+        onChangeScope={handleChangeScope}
         activeView={route.view}
         activeSector={route.sector}
         onSelectView={handleSelectView}
@@ -210,7 +271,7 @@ export default function App() {
         onChangeMode={handleChangeMode}
       />
 
-      <main className="mx-auto w-full max-w-[1600px] flex-1 px-4 pt-8 pb-4 sm:px-6 lg:px-10">
+      <main className="mx-auto w-full max-w-[1600px] flex-1 px-3.5 pt-5 pb-4 sm:px-6 sm:pt-8 lg:px-10">
         {loading && !bundle ? (
           <LoadingSkeleton />
         ) : error && !bundle ? (
@@ -221,7 +282,16 @@ export default function App() {
             />
           </div>
         ) : bundle ? (
-          route.view === 'impact' ? (
+          route.view === 'pangasinan' ? (
+            <PangasinanHubView
+              bundle={bundle}
+              language={language}
+              onOpenDistrict={handleOpenDistrict}
+              onOpenNational={() => handleSelectView('budget')}
+              onOpenNationalImpact={() => handleSelectView('impact')}
+              onOpenNationalSector={handleOpenSector}
+            />
+          ) : route.view === 'impact' ? (
             <ImpactView
               bundle={bundle}
               language={language}
@@ -264,7 +334,11 @@ export default function App() {
               bundle={bundle}
               language={language}
               mode={mode}
-              onBack={() => handleSelectView('impeachment')}
+              onBack={() =>
+                handleSelectView(
+                  route.scope === 'pangasinan' ? 'pangasinan' : 'impeachment'
+                )
+              }
               onSelectDistrict={handleOpenDistrict}
             />
           ) : mode === 'simple' ? (

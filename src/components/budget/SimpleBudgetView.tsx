@@ -619,88 +619,116 @@ export function SimpleBudgetView({
 
   return (
     <div className="space-y-12">
-      {/* 1. Plain-Language Hero */}
-      <section className="w-full">
-        <p className="text-xs font-semibold tracking-wide text-slate-500">
-          {t(language, {
-            fil: 'Ang badyet ng bansa para sa 2027',
-            ceb: 'Ang badyet sa nasud para sa 2027',
-            ilo: 'Ti badyet ti pagilian para iti 2027',
-            en: 'The 2027 Philippine national budget',
-          })}
-        </p>
-
-        <h1 className="mt-2.5 w-full font-display text-3xl font-bold leading-tight tracking-tight text-slate-950 sm:text-4xl lg:text-[2.75rem]">
-          {language === 'fil' && (
-            <>
-              Halos walang nagbago sa kabuuan. Pero{' '}
-              <span className="text-orange-700">
-                binawasan ng {formatPhpSpoken(Math.abs(dpwhCutVsNep), 'fil', { decimals: 0 })}
-              </span>{' '}
-              ang mga proyekto ng DPWH kumpara sa unang plano ng Pangulo.
-            </>
-          )}
-          {language === 'ceb' && (
-            <>
-              Halos walay nausab sa kinatibuk-ang badyet. Pero{' '}
-              <span className="text-orange-700">
-                gikunhoran og {formatPhpSpoken(Math.abs(dpwhCutVsNep), 'ceb', { decimals: 0 })}
-              </span>{' '}
-              ang mga proyekto sa DPWH kumpara sa unang plano sa Presidente.
-            </>
-          )}
-          {language === 'ilo' && (
-            <>
-              Dandani awan ti nagbaliw iti dagup a badyet. Ngem{' '}
-              <span className="text-orange-700">
-                nakissayan ti {formatPhpSpoken(Math.abs(dpwhCutVsNep), 'ilo', { decimals: 0 })}
-              </span>{' '}
-              dagiti proyekto ti DPWH no idilig iti umuna a plano ti Presidente.
-            </>
-          )}
-          {language === 'en' && (
-            <>
-              The total budget barely changed. But DPWH projects were{' '}
-              <span className="text-orange-700">
-                cut by {formatPhpSpoken(Math.abs(dpwhCutVsNep), 'en', { decimals: 0 })}
-              </span>{' '}
-              compared to the President’s original plan.
-            </>
-          )}
-        </h1>
-
-        <p className="mt-4 w-full text-base leading-relaxed text-slate-700 sm:text-lg">
-          {t(language, {
-            fil: 'Tatlo ang humawak sa badyet: ang Pangulo ang gumawa ng plano, binago ito ng Kongreso, at binago ulit ng Senado. Ito ang mga pinakamalaking pagbabago.',
-            ceb: 'Tulo ang nagkupot sa badyet: ang Presidente ang naghimo sa plano, giusab kini sa Kongreso, ug giusab pag-usab sa Senado. Mao kini ang pinakadakong kausaban.',
-            ilo: 'Tallo ti nagtaming iti badyet: ti Presidente ti nagaramid iti plano, binaliwan ti Kongreso, ket binaliwan manen ti Senado. Dagitoy dagiti kadakkelan a panagbaliw.',
-            en: 'Three groups shaped this budget: the President wrote the first plan, the House changed it, and the Senate changed it again. Here are the biggest shifts.',
-          })}
-        </p>
-
-        {/* Not-yet-final notice */}
-        <div className="mt-5 flex w-full items-start gap-3 rounded-xl border border-amber-200 bg-amber-50/80 px-4 py-3 text-sm leading-relaxed text-amber-950">
-          <AlertTriangle
-            className="mt-0.5 h-4 w-4 shrink-0 text-amber-700"
-            aria-hidden="true"
-          />
-          <p>
-            <strong className="font-semibold">
-              {t(language, {
-                fil: 'Hindi pa ito final.',
-                ceb: 'Dili pa kini pinal.',
-                ilo: 'Saan pay a pinal daytoy.',
-                en: 'Not final yet.',
-              })}
-            </strong>{' '}
+      {/* 1. Institutional Deep-Navy Civic Hero */}
+      <section className="relative w-full overflow-hidden rounded-2xl bg-[#01407f] px-4 pt-6 pb-11 text-white shadow-[0_12px_28px_rgba(1,64,127,0.16)] sm:px-8 sm:pt-9 sm:pb-14 lg:px-10">
+        <div className="relative z-10">
+          <p className="font-display text-xs font-bold tracking-wide text-[#fbc711]">
             {t(language, {
-              fil: 'Pag-uusapan pa ito ng Kongreso at Senado (bicam) bago pirmahan ng Pangulo.',
-              ceb: 'Hisgutan pa kini sa Kongreso ug Senado (bicam) sa dili pa pirmahan sa Presidente.',
-              ilo: 'Pagsaritaan pay daytoy ti Kongreso ken Senado (bicam) sakbay a pirmaan ti Presidente.',
-              en: 'The House and Senate still have to agree on one final version (bicam) before the President signs it.',
+              fil: 'Ang badyet ng bansa para sa 2027',
+              pag: 'Say badyet na bansa parad 2027',
+              ceb: 'Ang badyet sa nasud para sa 2027',
+              ilo: 'Ti badyet ti pagilian para iti 2027',
+              en: 'The 2027 Philippine national budget',
             })}
           </p>
+
+          <h1 className="mt-2.5 w-full font-display text-[26px] font-extrabold leading-tight tracking-tight text-white sm:text-4xl lg:text-[2.75rem]">
+            {language === 'fil' && (
+              <>
+                Halos walang nagbago sa kabuuan. Pero{' '}
+                <span className="text-[#fbc711]">
+                  binawasan ng {formatPhpSpoken(Math.abs(dpwhCutVsNep), 'fil', { decimals: 0 })}
+                </span>{' '}
+                ang mga proyekto ng DPWH kumpara sa unang plano ng Pangulo.
+              </>
+            )}
+            {language === 'pag' && (
+              <>
+                Dandani anggapoy nauman ed pakabuklan. Balet{' '}
+                <span className="text-[#fbc711]">
+                  inbawasan na {formatPhpSpoken(Math.abs(dpwhCutVsNep), 'pag', { decimals: 0 })}
+                </span>{' '}
+                iray proyekto na DPWH no ikompara ed unonan plano na Presidente.
+              </>
+            )}
+            {language === 'ceb' && (
+              <>
+                Halos walay nausab sa kinatibuk-ang badyet. Pero{' '}
+                <span className="text-[#fbc711]">
+                  gikunhoran og {formatPhpSpoken(Math.abs(dpwhCutVsNep), 'ceb', { decimals: 0 })}
+                </span>{' '}
+                ang mga proyekto sa DPWH kumpara sa unang plano sa Presidente.
+              </>
+            )}
+            {language === 'ilo' && (
+              <>
+                Dandani awan ti nagbaliw iti dagup a badyet. Ngem{' '}
+                <span className="text-[#fbc711]">
+                  nakissayan ti {formatPhpSpoken(Math.abs(dpwhCutVsNep), 'ilo', { decimals: 0 })}
+                </span>{' '}
+                dagiti proyekto ti DPWH no idilig iti umuna a plano ti Presidente.
+              </>
+            )}
+            {language === 'en' && (
+              <>
+                The total budget barely changed. But DPWH projects were{' '}
+                <span className="text-[#fbc711]">
+                  cut by {formatPhpSpoken(Math.abs(dpwhCutVsNep), 'en', { decimals: 0 })}
+                </span>{' '}
+                compared to the President’s original plan.
+              </>
+            )}
+          </h1>
+
+          <p className="mt-4 w-full text-base leading-relaxed text-[#e3ecf8] sm:text-lg">
+            {t(language, {
+              fil: 'Tatlo ang humawak sa badyet: ang Pangulo ang gumawa ng plano, binago ito ng Kongreso, at binago ulit ng Senado. Ito ang mga pinakamalaking pagbabago.',
+              pag: 'Talora so nambengben ed badyet: say Presidente so nanggaway plano, sinalatan na Kongreso, tan sinalatan lamet na Senado. Saraya iray sankabalgan ya panag-uman.',
+              ceb: 'Tulo ang nagkupot sa badyet: ang Presidente ang naghimo sa plano, giusab kini sa Kongreso, ug giusab pag-usab sa Senado. Mao kini ang pinakadakong kausaban.',
+              ilo: 'Tallo ti nagtaming iti badyet: ti Presidente ti nagaramid iti plano, binaliwan ti Kongreso, ket binaliwan manen ti Senado. Dagitoy dagiti kadakkelan a panagbaliw.',
+              en: 'Three groups shaped this budget: the President wrote the first plan, the House changed it, and the Senate changed it again. Here are the biggest shifts.',
+            })}
+          </p>
+
+          {/* Not-yet-final notice on deep navy */}
+          <div className="mt-5 flex w-full items-start gap-3 rounded-xl border border-[#fbc711]/35 bg-white/10 px-4 py-3 text-sm leading-relaxed text-[#fdf1cd]">
+            <AlertTriangle
+              className="mt-0.5 h-4 w-4 shrink-0 text-[#fbc711]"
+              aria-hidden="true"
+            />
+            <p>
+              <strong className="font-semibold text-white">
+                {t(language, {
+                  fil: 'Hindi pa ito final.',
+                  pag: 'Agni iya final.',
+                  ceb: 'Dili pa kini pinal.',
+                  ilo: 'Saan pay a pinal daytoy.',
+                  en: 'Not final yet.',
+                })}
+              </strong>{' '}
+              {t(language, {
+                fil: 'Pag-uusapan pa ito ng Kongreso at Senado (bicam) bago pirmahan ng Pangulo.',
+                pag: 'Pantongtongan ni ya na Kongreso tan Senado (bicam) antis ya pirmaan na Presidente.',
+                ceb: 'Hisgutan pa kini sa Kongreso ug Senado (bicam) sa dili pa pirmahan sa Presidente.',
+                ilo: 'Pagsaritaan pay daytoy ti Kongreso ken Senado (bicam) sakbay a pirmaan ti Presidente.',
+                en: 'The House and Senate still have to agree on one final version (bicam) before the President signs it.',
+              })}
+            </p>
+          </div>
         </div>
+
+        {/* Signature organic wave bottom accent */}
+        <svg
+          aria-hidden="true"
+          viewBox="0 0 1440 56"
+          preserveAspectRatio="none"
+          className="pointer-events-none absolute inset-x-0 bottom-0 h-6 w-full text-[#f3f6fa] sm:h-8"
+        >
+          <path
+            fill="currentColor"
+            d="M0,32 C240,60 480,4 720,28 C960,52 1200,12 1440,30 L1440,56 L0,56 Z"
+          />
+        </svg>
       </section>
 
       {/* 2. The ₱1,000 Analogy */}
@@ -1125,9 +1153,9 @@ export function SimpleBudgetView({
 
       {/* 5. Dedicated "Epekto ng Budget" Gateway */}
       <section aria-labelledby="impact-gateway-heading">
-        <div className="flex flex-col items-start justify-between gap-5 rounded-2xl border border-blue-200 bg-blue-50/70 p-6 sm:flex-row sm:items-center sm:p-7">
+        <div className="flex flex-col items-start justify-between gap-5 rounded-2xl border border-[#b7cff0] bg-[#e9eff7] p-6 shadow-[0_8px_24px_rgba(1,64,127,0.06)] sm:flex-row sm:items-center sm:p-7">
           <div>
-            <p className="text-xs font-semibold tracking-wide text-blue-700 uppercase">
+            <p className="font-display text-xs font-bold tracking-wide text-[#01407f]">
               {t(language, {
                 fil: 'Bagong pahina · Epekto ng Badyet',
                 ceb: 'Bag-ong pahina · Epekto sa Badyet',
@@ -1137,7 +1165,7 @@ export function SimpleBudgetView({
             </p>
             <h2
               id="impact-gateway-heading"
-              className="mt-1 font-display text-xl font-bold tracking-tight text-slate-950 sm:text-2xl"
+              className="mt-1 font-display text-xl font-extrabold tracking-tight text-[#01407f] sm:text-2xl"
             >
               {t(language, {
                 fil: 'Paano ito nakakaapekto sa pang-araw-araw mo?',
@@ -1146,7 +1174,7 @@ export function SimpleBudgetView({
                 en: 'How does this affect your daily life?',
               })}
             </h2>
-            <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-slate-700 sm:text-base">
+            <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-[#334556] sm:text-base">
               {t(language, {
                 fil: 'Basahin ang epekto para sa mga nagko-commute, magulang, estudyante ng SUC, tumatanggap ng ayuda, miyembro ng PhilHealth, magsasaka, at bawat nagbabayad ng VAT.',
                 ceb: 'Basaha ang epekto para sa mga tig-commute, ginikanan, estudyante sa SUC, nakadawat og ayuda, miyembro sa PhilHealth, mag-uuma, ug tanang nagbayad og VAT.',
@@ -1159,7 +1187,7 @@ export function SimpleBudgetView({
           <button
             type="button"
             onClick={onOpenImpact}
-            className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 self-center rounded-xl bg-blue-600 px-5 py-2.5 text-sm font-semibold text-white whitespace-nowrap transition-colors hover:bg-blue-700 sm:self-auto"
+            className="bp-btn-gold inline-flex min-h-11 shrink-0 items-center justify-center gap-2 self-center px-6 py-2.5 text-sm whitespace-nowrap sm:self-auto"
           >
             <span>
               {t(language, {
@@ -1286,9 +1314,9 @@ export function SimpleBudgetView({
       </section>
 
       {/* 7. Bottom Civic CTA Banner */}
-      <section className="flex flex-col items-start justify-between gap-5 rounded-2xl bg-slate-900 p-6 text-white sm:flex-row sm:items-center sm:p-8">
+      <section className="flex flex-col items-start justify-between gap-5 rounded-2xl bg-[#01407f] p-6 text-white shadow-[0_12px_28px_rgba(1,64,127,0.14)] sm:flex-row sm:items-center sm:p-8">
         <div>
-          <h2 className="font-display text-xl font-bold tracking-tight">
+          <h2 className="font-display text-xl font-extrabold tracking-tight">
             {t(language, {
               fil: "Pera natin 'yan, galing sa buwis natin.",
               ceb: 'Kwarta nato ni, gikan sa atong buhis.',
@@ -1296,7 +1324,7 @@ export function SimpleBudgetView({
               en: 'This is our money — paid by our taxes.',
             })}
           </h2>
-          <p className="mt-1.5 text-sm text-slate-300 sm:text-base">
+          <p className="mt-1.5 text-sm text-[#e3ecf8] sm:text-base">
             {t(language, {
               fil: 'Gusto mo ng buong numero para sa lahat ng 44 na ahensya? Buksan ang detalyadong view.',
               ceb: 'Gusto ka makakita sa tibuok numero sa tanang 44 ka ahensya? Ablihi ang detalyadong view.',
@@ -1309,7 +1337,7 @@ export function SimpleBudgetView({
         <button
           type="button"
           onClick={() => onOpenDetailed()}
-          className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-white px-5 py-2.5 text-sm font-semibold text-slate-950 whitespace-nowrap shrink-0 transition-colors hover:bg-slate-100"
+          className="bp-btn-gold inline-flex min-h-11 items-center gap-2 px-6 py-2.5 text-sm whitespace-nowrap shrink-0"
         >
           <span>
             {t(language, {

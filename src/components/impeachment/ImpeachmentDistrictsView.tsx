@@ -396,14 +396,14 @@ export function ImpeachmentDistrictsView({
       <MembersTable records={joinedRecords} onOpenDistrict={onOpenDistrict} />
 
       {/* 5. Bottom Switch Back to Simple View Banner (mirrors BudgetProgressionView) */}
-      <section className="flex flex-col items-start justify-between gap-5 rounded-2xl bg-slate-900 p-6 text-white sm:flex-row sm:items-center sm:p-8">
+      <section className="flex flex-col items-start justify-between gap-5 rounded-2xl bg-[#01407f] p-6 text-white shadow-[0_12px_28px_rgba(1,64,127,0.14)] sm:flex-row sm:items-center sm:p-8">
         <div>
-          <h2 className="font-display text-xl font-bold tracking-tight">
+          <h2 className="font-display text-xl font-bold tracking-tight text-white">
             {fil
               ? 'Gusto mo ng mas madaling hanapan para sa lugar mo?'
               : 'Prefer a quick, plain-language lookup for your area?'}
           </h2>
-          <p className="mt-1.5 text-sm text-slate-300">
+          <p className="mt-1.5 text-sm text-[#e3ecf8]">
             {fil
               ? 'Bumalik sa Simple view para sa isang-pindot na paghahanap ng probinsya o lungsod at madaling basahin na ulat.'
               : 'Switch back to Simple mode for one-tap region filters and plain-language 3-question district cards.'}
@@ -413,7 +413,7 @@ export function ImpeachmentDistrictsView({
         <button
           type="button"
           onClick={onOpenSimple}
-          className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-white px-5 py-2.5 text-sm font-semibold text-slate-950 whitespace-nowrap shrink-0 transition-colors hover:bg-slate-100"
+          className="bp-btn-gold inline-flex min-h-11 items-center gap-2 rounded-full px-6 py-2.5 text-sm whitespace-nowrap shrink-0"
         >
           <ArrowLeft className="h-4 w-4" aria-hidden="true" />
           <span>{fil ? 'Bumalik sa Simple view' : 'Back to Simple view'}</span>

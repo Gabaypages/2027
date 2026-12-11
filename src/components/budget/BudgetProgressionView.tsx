@@ -960,14 +960,14 @@ export function BudgetProgressionView({
       </section>
 
       {/* 7. Bottom Switch Back to Simple View Banner */}
-      <section className="flex flex-col items-start justify-between gap-5 rounded-2xl bg-slate-900 p-6 text-white sm:flex-row sm:items-center sm:p-8">
+      <section className="flex flex-col items-start justify-between gap-5 rounded-2xl bg-[#01407f] p-6 text-white shadow-[0_12px_28px_rgba(1,64,127,0.14)] sm:flex-row sm:items-center sm:p-8">
         <div>
-          <h2 className="font-display text-xl font-bold tracking-tight">
+          <h2 className="font-display text-xl font-extrabold tracking-tight">
             {fil
               ? 'Gusto mo ng mas madali at mabilis basahin na paliwanag?'
               : 'Prefer a plain-language summary with the ₱1,000 analogy?'}
           </h2>
-          <p className="mt-1.5 text-sm text-slate-300">
+          <p className="mt-1.5 text-sm text-[#e3ecf8]">
             {fil
               ? 'Bumalik sa Simple view para sa madaling Filipino/English na paliwanag gamit ang ₱1,000 na halimbawa.'
               : 'Switch back to Simple mode for everyday Filipino/English explanations and the ₱1,000 analogy.'}
@@ -977,7 +977,7 @@ export function BudgetProgressionView({
         <button
           type="button"
           onClick={onOpenSimple}
-          className="inline-flex min-h-11 items-center gap-2 rounded-xl bg-white px-5 py-2.5 text-sm font-semibold text-slate-950 whitespace-nowrap shrink-0 transition-colors hover:bg-slate-100"
+          className="bp-btn-gold inline-flex min-h-11 items-center gap-2 px-6 py-2.5 text-sm whitespace-nowrap shrink-0"
         >
           <ArrowLeft className="h-4 w-4" aria-hidden="true" />
           <span>{fil ? 'Bumalik sa Simple view' : 'Back to Simple view'}</span>
