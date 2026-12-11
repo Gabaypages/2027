@@ -204,7 +204,7 @@ function getStatusTabLabel(tab: StatusFilterTab, lang: Language): string {
         fil: 'Walang binago',
         pag: 'Anggapoy nauman',
         ceb: 'Walay giusab',
-        ilo: 'Awan binaliwan',
+        ilo: 'Awan nagbaliw',
         en: 'Unchanged',
       });
     case 'nep_only':
@@ -314,7 +314,7 @@ function getSenateStatusBadge(
           fil: 'Walang binago',
           pag: 'Anggapoy nauman',
           ceb: 'Walay giusab',
-          ilo: 'Awan binaliwan',
+          ilo: 'Awan nagbaliw',
           en: 'Unchanged',
         }),
         className: 'border-slate-200 bg-slate-100 text-slate-700',
@@ -650,6 +650,7 @@ export function DistrictProjectsView({
         stage: 'senate_cr',
         stage_label: t(language, {
           fil: 'Senado (Committee Report)',
+          pag: 'Senado (Committee Report)',
           ceb: 'Senado (Committee Report)',
           ilo: 'Senado (Committee Report)',
           en: 'Senate (Committee Report)',
@@ -677,6 +678,7 @@ export function DistrictProjectsView({
         <span className="text-xs text-slate-500">
           {t(language, {
             fil: 'Wala sa House at Senado',
+            pag: 'Anggapod House tan Senado',
             ceb: 'Wala sa House ug Senado',
             ilo: 'Awan iti House ken Senado',
             en: 'Not in House or Senate',
@@ -693,8 +695,9 @@ export function DistrictProjectsView({
           <span>
             {t(language, {
               fil: 'Walang binago',
+              pag: 'Anggapoy nauman',
               ceb: 'Walay giusab',
-              ilo: 'Awan binaliwan',
+              ilo: 'Awan nagbaliw',
               en: 'No change',
             })}
           </span>
@@ -778,6 +781,7 @@ export function DistrictProjectsView({
                 {attributionCode === 'A'
                   ? t(language, {
                       fil: 'Sariling opisina ng DPWH (Tier A)',
+                      pag: 'Bukor ya opisina na DPWH (Tier A)',
                       ceb: 'Kaugalingong opisina sa DPWH (Tier A)',
                       ilo: 'Bukod nga opisina ti DPWH (Tier A)',
                       en: 'Lone DPWH Office (Tier A)',
@@ -785,12 +789,14 @@ export function DistrictProjectsView({
                   : attributionCode === 'B'
                     ? t(language, {
                         fil: 'Magkahating opisina ng DPWH (Tier B)',
-                        ceb: 'Gipaambitan nga opisina sa DPWH (Tier B)',
+                        pag: 'Mankabingay ya opisina na DPWH (Tier B)',
+                        ceb: 'Nagbahin nga opisina sa DPWH (Tier B)',
                         ilo: 'Pagbibingayan nga opisina ti DPWH (Tier B)',
                         en: 'Shared DPWH Office (Tier B)',
                       })
                     : t(language, {
                         fil: 'Walang nakalistang DPWH DEO',
+                        pag: 'Anggapoy akalista ya DPWH DEO',
                         ceb: 'Walay nakalistang DPWH DEO',
                         ilo: 'Awan nakalista a DPWH DEO',
                         en: 'No mapped DPWH DEO',
@@ -812,6 +818,7 @@ export function DistrictProjectsView({
                 <div className="text-[11px] font-medium text-slate-500">
                   {t(language, {
                     fil: 'Kongresista ng Distrito',
+                    pag: 'Kongresista na Distrito',
                     ceb: 'Kongresista sa Distrito',
                     ilo: 'Kongresista ti Distrito',
                     en: 'District Representative',
@@ -833,6 +840,7 @@ export function DistrictProjectsView({
                 <span className="text-xs text-slate-500">
                   {t(language, {
                     fil: 'Boto sa impeachment (Mayo 11, 2026):',
+                    pag: 'Botos ed impeachment (Mayo 11, 2026):',
                     ceb: 'Boto sa impeachment (Mayo 11, 2026):',
                     ilo: 'Boto iti impeachment (Mayo 11, 2026):',
                     en: 'May 11, 2026 impeachment vote:',
@@ -856,6 +864,7 @@ export function DistrictProjectsView({
               <strong className="font-semibold">
                 {t(language, {
                   fil: 'Paalala sa datos:',
+                  pag: 'Panonot ed datos:',
                   ceb: 'Pahinumdom sa datos:',
                   ilo: 'Palagip iti datos:',
                   en: 'Data reminder:',
@@ -863,6 +872,7 @@ export function DistrictProjectsView({
               </strong>{' '}
               {t(language, {
                 fil: 'Ang mga proyektong ito ay nasa ilalim ng lokal na opisina ng DPWH (District Engineering Office) — hindi personal na pondo o hawak ng Kongresista. Ipinapakita rito ang bawat proyekto mula sa plano ng Pangulo (2027 NEP), binago ng Kongreso (HB 10858), hanggang sa bersyon ng Senate Committee Report (hindi pa final).',
+                pag: 'Saray proyekto dia et walad silong na lokal ya opisina na DPWH (District Engineering Office) — aliwan personal a pondo na Kongresista. Ipapanengneng dia so balang proyekto manlapud plano na Presidente (2027 NEP), bersion na Kongreso (HB 10858), anggad Senate Committee Report (agni final).',
                 ceb: 'Kini nga mga proyekto ubos sa lokal nga opisina sa DPWH (District Engineering Office) — dili personal nga pondo sa Kongresista. Gipakita dinhi ang matag proyekto gikan sa plano sa Presidente (2027 NEP), bersyon sa Kongreso (HB 10858), hangtod sa Senate Committee Report (dili pa final).',
                 ilo: 'Dagitoy a proyekto ket adda iti lokal nga opisina ti DPWH (District Engineering Office) — saan a personal a pondo ti Kongresista. Maipakpakita ditoy ti tunggal proyekto manipud iti plano ti Presidente (2027 NEP), bersion ti Kongreso (HB 10858), agingga iti Senate Committee Report (saan pay a final).',
                 en: 'These projects belong to the local DPWH District Engineering Office — not personal funds controlled by any Representative. Every project below tracks all three FY2027 stages: President’s NEP proposal, House Bill 10858, and the Senate Committee Report (not final yet).',
@@ -874,7 +884,8 @@ export function DistrictProjectsView({
                 <span className="font-semibold">
                   {t(language, {
                     fil: 'Magkahating opisina kasama ang:',
-                    ceb: 'Gipaambitan nga opisina uban sa:',
+                    pag: 'Mankabingay ya opisina kaiba so:',
+                    ceb: 'Nagbahin nga opisina uban sa:',
                     ilo: 'Kadua iti daytoy nga opisina:',
                     en: 'Shared office co-serving:',
                   })}
@@ -913,6 +924,7 @@ export function DistrictProjectsView({
           <p className="text-sm font-semibold text-slate-900">
             {t(language, {
               fil: 'Hindi ma-load ang detalye ng distrito sa ngayon.',
+              pag: 'Agyo na-load so detalye na distrito natan.',
               ceb: 'Dili ma-load ang detalye sa distrito karon.',
               ilo: 'Saan a ma-load ti detalye ti distrito ita.',
               en: 'Could not load district project details right now.',
@@ -928,6 +940,7 @@ export function DistrictProjectsView({
             <span>
               {t(language, {
                 fil: 'Subukan muli',
+                pag: 'Salien lamet',
                 ceb: 'Sulayi pag-usab',
                 ilo: 'Padasen manen',
                 en: 'Try again',
@@ -940,6 +953,7 @@ export function DistrictProjectsView({
           <h2 className="font-display text-lg font-bold text-slate-950">
             {t(language, {
               fil: 'Walang nakalistang DPWH District Engineering Office sa distritong ito',
+              pag: 'Anggapoy akalista ya DPWH District Engineering Office ed sayan distrito',
               ceb: 'Walay nakalistang DPWH District Engineering Office niining distritoha',
               ilo: 'Awan nakalista a DPWH District Engineering Office iti daytoy a distrito',
               en: 'No national DPWH District Engineering Office is mapped for this district',
@@ -948,6 +962,7 @@ export function DistrictProjectsView({
           <p className="mx-auto mt-2 max-w-2xl text-sm leading-relaxed text-slate-600">
             {t(language, {
               fil: 'Karaniwan itong nangyayari sa mga distrito sa BARMM kung saan ang sariling Ministry of Public Works ng rehiyon ang namamahala sa lokal na imprastraktura.',
+              pag: 'Kaslakan ya nagagawa iya ed saray distrito na BARMM no iner say bukod dan Ministry of Public Works so mangaasikaso ed lokal ya imprastraktura.',
               ceb: 'Kasagaran kini mahitabo sa mga distrito sa BARMM diin ang ilang kaugalingong Ministry of Public Works ang nagdumala sa lokal nga imprastraktura.',
               ilo: 'Kadawyan daytoy kadagiti distrito iti BARMM a ti bukodda a Ministry of Public Works ti mangimatmaton kadagiti lokal a proyekto.',
               en: 'This applies to BARMM districts where public works are administered regionally by the BARMM Ministry of Public Works rather than a national DPWH DEO.',
@@ -962,6 +977,7 @@ export function DistrictProjectsView({
               <div className="text-xs font-semibold text-slate-500">
                 {t(language, {
                   fil: `Piliin ang opisina ng DPWH (${offices.length} opisina sa distritong ito)`,
+                  pag: `Pilien so opisina na DPWH (${offices.length} opisina ed sayan distrito)`,
                   ceb: `Pilia ang opisina sa DPWH (${offices.length} ka opisina niining distritoha)`,
                   ilo: `Pilien ti opisina ti DPWH (${offices.length} nga opisina iti daytoy a distrito)`,
                   en: `Select DPWH Engineering Office (${offices.length} offices serve this district)`,
@@ -1023,6 +1039,7 @@ export function DistrictProjectsView({
                     <span>
                       {t(language, {
                         fil: `Senado vs Kongreso: ${formatChangePhrase(senateVsHouseDelta, 'fil')}`,
+                        pag: `Senado vs Kongreso: ${formatChangePhrase(senateVsHouseDelta, 'pag')}`,
                         ceb: `Senado vs Kongreso: ${formatChangePhrase(senateVsHouseDelta, 'ceb')}`,
                         ilo: `Senado vs Kongreso: ${formatChangePhrase(senateVsHouseDelta, 'ilo')}`,
                         en: `Senate vs House: ${formatChangePhrase(senateVsHouseDelta, 'en')}`,
@@ -1037,6 +1054,7 @@ export function DistrictProjectsView({
                   {
                     label: t(language, {
                       fil: 'Noong 2026 (GAA)',
+                      pag: 'Nen 2026 (GAA)',
                       ceb: 'Niadtong 2026 (GAA)',
                       ilo: 'Idi 2026 (GAA)',
                       en: 'FY2026 GAA',
@@ -1045,6 +1063,7 @@ export function DistrictProjectsView({
                     accent: 'border-slate-200 bg-white',
                     sub: t(language, {
                       fil: 'Badyet ng opisina noong 2026',
+                      pag: 'Badyet na opisina nen 2026',
                       ceb: 'Badyet sa opisina niadtong 2026',
                       ilo: 'Badyet ti opisina idi 2026',
                       en: 'Prior-year enacted office budget',
@@ -1053,6 +1072,7 @@ export function DistrictProjectsView({
                   {
                     label: t(language, {
                       fil: 'Plano ng Pangulo (2027 NEP)',
+                      pag: 'Plano na Presidente (2027 NEP)',
                       ceb: 'Plano sa Presidente (2027 NEP)',
                       ilo: 'Plano ti Presidente (2027 NEP)',
                       en: 'FY2027 NEP (Proposal)',
@@ -1062,6 +1082,7 @@ export function DistrictProjectsView({
                     sub: activeOffice.fy2027?.nep_records
                       ? `${activeOffice.fy2027.nep_records} ${t(language, {
                           fil: 'proyekto sa NEP',
+                          pag: 'proyekto ed NEP',
                           ceb: 'ka proyekto sa NEP',
                           ilo: 'a proyekto iti NEP',
                           en: 'NEP projects',
@@ -1071,6 +1092,7 @@ export function DistrictProjectsView({
                   {
                     label: t(language, {
                       fil: 'Binago ng Kongreso (HB 10858)',
+                      pag: 'Bersion na Kongreso (HB 10858)',
                       ceb: 'Bersyon sa Kongreso (HB 10858)',
                       ilo: 'Bersion ti Kongreso (HB 10858)',
                       en: 'FY2027 House Bill',
@@ -1080,6 +1102,7 @@ export function DistrictProjectsView({
                     sub: activeOffice.fy2027?.hgab3_records
                       ? `${activeOffice.fy2027.hgab3_records} ${t(language, {
                           fil: 'proyekto sa House bill',
+                          pag: 'proyekto ed House bill',
                           ceb: 'ka proyekto sa House bill',
                           ilo: 'a proyekto iti House bill',
                           en: 'House bill projects',
@@ -1089,6 +1112,7 @@ export function DistrictProjectsView({
                   {
                     label: t(language, {
                       fil: 'Binago ng Senado (CR)',
+                      pag: 'Bersion na Senado (CR)',
                       ceb: 'Bersyon sa Senado (CR)',
                       ilo: 'Bersion ti Senado (CR)',
                       en: 'FY2027 Senate CR',
@@ -1100,12 +1124,14 @@ export function DistrictProjectsView({
                     sub: activeSenateOffice?.inserted
                       ? t(language, {
                           fil: `${activeSenateOffice.inserted.cut_rows} sa ${activeSenateOffice.inserted.rows} idinagdag ng Kongreso ang tinanggal`,
+                          pag: `${activeSenateOffice.inserted.cut_rows} ed ${activeSenateOffice.inserted.rows} inyarum na Kongreso so inikkat`,
                           ceb: `${activeSenateOffice.inserted.cut_rows} sa ${activeSenateOffice.inserted.rows} nga gidugang sa Kongreso ang gikuha`,
                           ilo: `${activeSenateOffice.inserted.cut_rows} kadagiti ${activeSenateOffice.inserted.rows} nga innayon ti Kongreso ti inikkat`,
                           en: `${activeSenateOffice.inserted.cut_rows} of ${activeSenateOffice.inserted.rows} House insertions cut`,
                         })
                       : t(language, {
                           fil: 'Hindi pa final (Committee Report)',
+                          pag: 'Agni final (Committee Report)',
                           ceb: 'Dili pa final (Committee Report)',
                           ilo: 'Saan pay a final (Committee Report)',
                           en: 'Committee Report (not final yet)',
@@ -1151,6 +1177,7 @@ export function DistrictProjectsView({
                     <h3 className="font-display text-base font-bold text-slate-950">
                       {t(language, {
                         fil: 'Kasaysayan ng badyet ng opisina (2020–2027)',
+                        pag: 'Kasaysayan na badyet na opisina (2020–2027)',
                         ceb: 'Kasaysayan sa badyet sa opisina (2020–2027)',
                         ilo: 'Pakasaritaan ti badyet ti opisina (2020–2027)',
                         en: 'Multi-year office budget history (2020–2027)',
@@ -1159,6 +1186,7 @@ export function DistrictProjectsView({
                     <span className="text-xs text-slate-500">
                       {t(language, {
                         fil: 'Buong taunang alokasyon ng DPWH DEO',
+                        pag: 'Pakabuklan ya tinaon a pondo na DPWH DEO',
                         ceb: 'Kinatibuk-ang tinuig nga alokasyon sa DPWH DEO',
                         ilo: 'Pakabuklan a tinawen a pondo ti DPWH DEO',
                         en: 'Annual DPWH DEO totals',
@@ -1269,6 +1297,7 @@ export function DistrictProjectsView({
                     >
                       {t(language, {
                         fil: 'Mga eksaktong proyekto sa distrito mo (NEP → Kongreso → Senado)',
+                        pag: 'Saray eksakton proyekto ed distritom (NEP → Kongreso → Senado)',
                         ceb: 'Mga eksaktong proyekto sa imong distrito (NEP → Kongreso → Senado)',
                         ilo: 'Dagiti eksakto a proyekto iti distritom (NEP → Kongreso → Senado)',
                         en: 'Exact local projects in your district (NEP → House → Senate)',
@@ -1277,6 +1306,7 @@ export function DistrictProjectsView({
                     <p className="mt-1 text-sm text-slate-600">
                       {t(language, {
                         fil: `Maghanap ng barangay, kalsada, tulay, o flood control sa ${activeOffice.name} at makita kung alin ang tinanggal, binawasan, dinagdagan, o pinanatili ng Senado.`,
+                        pag: `Mananap na barangay, dalan, taytay, o flood control ed ${activeOffice.name} pian nanengneng no dinan so inikkat, inbawasan, inaruman, o tinilak na Senado.`,
                         ceb: `Pangitaa ang barangay, karsada, tulay, o flood control sa ${activeOffice.name} ug tan-awa kon hain ang gikuha, gikunhoran, gidugangan, o gipabilin sa Senado.`,
                         ilo: `Biroken ti barangay, kalsada, rangtay, wenno flood control iti ${activeOffice.name} tapno makita no ania ti inikkat, kinissayan, innayonan, wenno pinagtalinaed ti Senado.`,
                         en: `Search by road, bridge, barangay, or flood-control project under ${activeOffice.name} to see exact NEP, House Bill 10858, and Senate Committee Report figures.`,
@@ -1299,12 +1329,14 @@ export function DistrictProjectsView({
                       }}
                       placeholder={t(language, {
                         fil: 'Maghanap ng kalsada, tulay, barangay...',
+                        pag: 'Mananap na dalan, taytay, barangay...',
                         ceb: 'Pangitaa ang karsada, tulay, barangay...',
                         ilo: 'Biroken ti kalsada, rangtay, barangay...',
                         en: 'Search road, bridge, barangay, flood control...',
                       })}
                       aria-label={t(language, {
                         fil: 'Maghanap ng proyekto',
+                        pag: 'Mananap na proyekto',
                         ceb: 'Pangita og proyekto',
                         ilo: 'Biroken ti proyekto',
                         en: 'Search district projects',
@@ -1318,7 +1350,13 @@ export function DistrictProjectsView({
                           setSearchInput('');
                           setPage(1);
                         }}
-                        aria-label="Clear search"
+                        aria-label={t(language, {
+                          fil: 'Burahin ang paghahanap',
+                          pag: 'Buralen so anapen',
+                          ceb: 'Papason ang pagpangita',
+                          ilo: 'Ikkaten ti biroken',
+                          en: 'Clear search',
+                        })}
                         className="absolute top-1/2 right-2.5 -translate-y-1/2 rounded p-1 text-slate-400 hover:text-slate-700"
                       >
                         <X className="h-3.5 w-3.5" aria-hidden="true" />
@@ -1333,6 +1371,7 @@ export function DistrictProjectsView({
                     role="tablist"
                     aria-label={t(language, {
                       fil: 'Salain ayon sa aksyon ng Senado',
+                      pag: 'Pilien unong ed aramid na Senado',
                       ceb: 'Salaa sumala sa aksyon sa Senado',
                       ilo: 'Pilien sigun iti aramid ti Senado',
                       en: 'Filter projects by Senate action',
@@ -1374,6 +1413,7 @@ export function DistrictProjectsView({
                     <span className="w-16 shrink-0 font-medium whitespace-nowrap md:w-auto md:font-normal">
                       {t(language, {
                         fil: 'Ayusin',
+                        pag: 'Urnosen',
                         ceb: 'Han-ay',
                         ilo: 'Urnos',
                         en: 'Sort',
@@ -1390,6 +1430,7 @@ export function DistrictProjectsView({
                       <option value="senate">
                         {t(language, {
                           fil: 'Pinakamalaki sa Senado (CR)',
+                          pag: 'Sankabalgan ed Senado (CR)',
                           ceb: 'Labing dako sa Senado (CR)',
                           ilo: 'Kadakkelan iti Senado (CR)',
                           en: 'Largest in Senate CR',
@@ -1398,6 +1439,7 @@ export function DistrictProjectsView({
                       <option value="biggest_cut">
                         {t(language, {
                           fil: 'Pinakamalaking bawas ng Senado',
+                          pag: 'Sankabalgan ya inbawas na Senado',
                           ceb: 'Labing dakong kuha sa Senado',
                           ilo: 'Kadakkelan a kinissayan ti Senado',
                           en: 'Biggest Senate Cut',
@@ -1406,6 +1448,7 @@ export function DistrictProjectsView({
                       <option value="house">
                         {t(language, {
                           fil: 'Pinakamalaki sa House bill',
+                          pag: 'Sankabalgan ed House bill',
                           ceb: 'Labing dako sa House bill',
                           ilo: 'Kadakkelan iti House bill',
                           en: 'Largest in House Bill',
@@ -1414,6 +1457,7 @@ export function DistrictProjectsView({
                       <option value="abs_change">
                         {t(language, {
                           fil: 'Pinakamalaking binago ng Senado',
+                          pag: 'Sankabalgan ya inuman na Senado',
                           ceb: 'Labing dakong giusab sa Senado',
                           ilo: 'Kadakkelan a binaliwan ti Senado',
                           en: 'Biggest Senate Change',
@@ -1422,6 +1466,7 @@ export function DistrictProjectsView({
                       <option value="nep">
                         {t(language, {
                           fil: 'Pinakamalaki sa plano ng Pangulo (NEP)',
+                          pag: 'Sankabalgan ed plano na Presidente (NEP)',
                           ceb: 'Labing dako sa plano sa Presidente (NEP)',
                           ilo: 'Kadakkelan iti plano ti Presidente (NEP)',
                           en: 'Largest in NEP Proposal',
@@ -1430,6 +1475,7 @@ export function DistrictProjectsView({
                       <option value="title">
                         {t(language, {
                           fil: 'Pangalan (A–Z)',
+                          pag: 'Ngaran (A–Z)',
                           ceb: 'Ngalan (A–Z)',
                           ilo: 'Nagan (A–Z)',
                           en: 'Project Title (A–Z)',
@@ -1445,6 +1491,7 @@ export function DistrictProjectsView({
                     <span className="font-semibold text-slate-900">
                       {t(language, {
                         fil: `Kabuuan ng ${filteredProjects.length} proyekto:`,
+                        pag: `Pakabuklan na ${filteredProjects.length} proyekto:`,
                         ceb: `Total sa ${filteredProjects.length} ka proyekto:`,
                         ilo: `Pakabuklan ti ${filteredProjects.length} a proyekto:`,
                         en: `Filtered total (${filteredProjects.length} projects):`,
@@ -1462,6 +1509,7 @@ export function DistrictProjectsView({
                     <span>
                       {t(language, {
                         fil: 'Kongreso:',
+                        pag: 'Kongreso:',
                         ceb: 'Kongreso:',
                         ilo: 'Kongreso:',
                         en: 'House:',
@@ -1476,6 +1524,7 @@ export function DistrictProjectsView({
                     <span>
                       {t(language, {
                         fil: 'Senado:',
+                        pag: 'Senado:',
                         ceb: 'Senado:',
                         ilo: 'Senado:',
                         en: 'Senate:',
@@ -1497,6 +1546,7 @@ export function DistrictProjectsView({
                   <p className="text-xs font-medium text-slate-500">
                     {t(language, {
                       fil: 'Ikinakarga ang eksaktong listahan ng mga proyekto (NEP, Kongreso, at Senado)...',
+                      pag: 'Ilo-load so eksakton listaan na saray proyekto (NEP, Kongreso, tan Senado)...',
                       ceb: 'Gikarga ang eksaktong listahan sa mga proyekto (NEP, Kongreso, ug Senado)...',
                       ilo: 'Malkarga ti eksakto a listaan dagiti proyekto (NEP, Kongreso, ken Senado)...',
                       en: 'Loading per-project NEP, House, and Senate Committee Report records...',
@@ -1516,6 +1566,7 @@ export function DistrictProjectsView({
                   <p className="text-sm font-semibold text-slate-900">
                     {t(language, {
                       fil: 'Hindi ma-load ang listahan ng mga proyekto.',
+                      pag: 'Agyo na-load so listaan na saray proyekto.',
                       ceb: 'Dili ma-load ang listahan sa mga proyekto.',
                       ilo: 'Saan a ma-load ti listaan dagiti proyekto.',
                       en: 'Could not load the per-project Senate dataset.',
@@ -1531,6 +1582,7 @@ export function DistrictProjectsView({
                     <span>
                       {t(language, {
                         fil: 'Subukan muli',
+                        pag: 'Salien lamet',
                         ceb: 'Sulayi pag-usab',
                         ilo: 'Padasen manen',
                         en: 'Retry',
@@ -1543,6 +1595,7 @@ export function DistrictProjectsView({
                   <p className="text-sm font-medium text-slate-900">
                     {t(language, {
                       fil: 'Walang nahanap na proyekto sa piniling filter.',
+                      pag: 'Anggapoy nalmo ya proyekto ed pinilin filter.',
                       ceb: 'Walay nakit-an nga proyekto sa napiling filter.',
                       ilo: 'Awan nasarakan a proyekto iti napili a filter.',
                       en: 'No matching projects found for this filter.',
@@ -1560,6 +1613,7 @@ export function DistrictProjectsView({
                     >
                       {t(language, {
                         fil: 'Ipakita lahat ng proyekto',
+                        pag: 'Ipanengneng amin ya proyekto',
                         ceb: 'Ipakita ang tanang proyekto',
                         ilo: 'Ipakita amin a proyekto',
                         en: 'Show all projects',
@@ -1586,6 +1640,7 @@ export function DistrictProjectsView({
                               <span className="inline-flex items-center rounded border border-blue-200 bg-blue-50 px-2 py-0.5 text-[11px] font-medium text-blue-800">
                                 {t(language, {
                                   fil: 'Idinagdag ng Kongreso',
+                                  pag: 'Inyarum na Kongreso',
                                   ceb: 'Gidugang sa Kongreso',
                                   ilo: 'Innayon ti Kongreso',
                                   en: 'House insertion',
@@ -1621,6 +1676,7 @@ export function DistrictProjectsView({
                                 {row.isHouseInsertion
                                   ? t(language, {
                                       fil: 'Wala',
+                                      pag: 'Anggapo',
                                       ceb: 'Wala',
                                       ilo: 'Awan',
                                       en: 'Not in NEP',
@@ -1632,6 +1688,7 @@ export function DistrictProjectsView({
                               <dt className="text-[11px] text-slate-500">
                                 {t(language, {
                                   fil: 'Kongreso',
+                                  pag: 'Kongreso',
                                   ceb: 'Kongreso',
                                   ilo: 'Kongreso',
                                   en: 'House',
@@ -1648,6 +1705,7 @@ export function DistrictProjectsView({
                               <dt className="text-[11px] text-slate-500">
                                 {t(language, {
                                   fil: 'Senado CR',
+                                  pag: 'Senado CR',
                                   ceb: 'Senado CR',
                                   ilo: 'Senado CR',
                                   en: 'Senate CR',
@@ -1668,6 +1726,7 @@ export function DistrictProjectsView({
                               <dt className="text-[11px] text-slate-500">
                                 {t(language, {
                                   fil: 'Binago ng Senado vs Kongreso',
+                                  pag: 'Inuman na Senado vs Kongreso',
                                   ceb: 'Giusab sa Senado vs Kongreso',
                                   ilo: 'Binaliwan ti Senado vs Kongreso',
                                   en: 'Senate Change vs House',
@@ -1689,6 +1748,7 @@ export function DistrictProjectsView({
                                 <span>
                                   {t(language, {
                                     fil: 'Opisyal na Senate Annex A-4 PDF',
+                                    pag: 'Opisial ya Senate Annex A-4 PDF',
                                     ceb: 'Opisyal nga Senate Annex A-4 PDF',
                                     ilo: 'Opisial a Senate Annex A-4 PDF',
                                     en: 'Official Senate Annex A-4 PDF',
@@ -1711,6 +1771,7 @@ export function DistrictProjectsView({
                           <th className="py-3 pr-4 pl-5">
                             {t(language, {
                               fil: 'Proyekto',
+                              pag: 'Proyekto',
                               ceb: 'Proyekto',
                               ilo: 'Proyekto',
                               en: 'Project',
@@ -1719,6 +1780,7 @@ export function DistrictProjectsView({
                           <th className="px-3 py-3 whitespace-nowrap">
                             {t(language, {
                               fil: 'Aksyon ng Senado',
+                              pag: 'Aramid na Senado',
                               ceb: 'Aksyon sa Senado',
                               ilo: 'Aramid ti Senado',
                               en: 'Senate Action',
@@ -1727,6 +1789,7 @@ export function DistrictProjectsView({
                           <th className="px-3 py-3 text-right whitespace-nowrap">
                             {t(language, {
                               fil: '2027 NEP',
+                              pag: '2027 NEP',
                               ceb: '2027 NEP',
                               ilo: '2027 NEP',
                               en: 'FY27 NEP',
@@ -1735,6 +1798,7 @@ export function DistrictProjectsView({
                           <th className="px-3 py-3 text-right whitespace-nowrap">
                             {t(language, {
                               fil: 'House Bill 10858',
+                              pag: 'House Bill 10858',
                               ceb: 'House Bill 10858',
                               ilo: 'House Bill 10858',
                               en: 'FY27 House',
@@ -1743,6 +1807,7 @@ export function DistrictProjectsView({
                           <th className="px-3 py-3 text-right whitespace-nowrap">
                             {t(language, {
                               fil: 'Senado (CR)',
+                              pag: 'Senado (CR)',
                               ceb: 'Senado (CR)',
                               ilo: 'Senado (CR)',
                               en: 'FY27 Senate CR',
@@ -1751,6 +1816,7 @@ export function DistrictProjectsView({
                           <th className="py-3 pr-5 pl-3 text-right whitespace-nowrap">
                             {t(language, {
                               fil: 'Binago ng Senado',
+                              pag: 'Inuman na Senado',
                               ceb: 'Giusab sa Senado',
                               ilo: 'Binaliwan ti Senado',
                               en: 'Senate Change',
@@ -1778,6 +1844,7 @@ export function DistrictProjectsView({
                                     <span className="inline-flex items-center rounded border border-blue-200 bg-blue-50 px-1.5 py-0.5 text-[11px] font-medium text-blue-800">
                                       {t(language, {
                                         fil: 'Idinagdag ng Kongreso',
+                                        pag: 'Inyarum na Kongreso',
                                         ceb: 'Gidugang sa Kongreso',
                                         ilo: 'Innayon ti Kongreso',
                                         en: 'House insertion',
@@ -1797,7 +1864,13 @@ export function DistrictProjectsView({
                                         aria-hidden="true"
                                       />
                                       <span>
-                                        Senate PDF
+                                        {t(language, {
+                                          fil: 'PDF ng Senado',
+                                          pag: 'PDF na Senado',
+                                          ceb: 'PDF sa Senado',
+                                          ilo: 'PDF ti Senado',
+                                          en: 'Senate PDF',
+                                        })}
                                         {row.senatePage ? ` p.${row.senatePage}` : ''}
                                       </span>
                                     </a>
@@ -1819,6 +1892,7 @@ export function DistrictProjectsView({
                                   <span className="font-sans text-slate-400">
                                     {t(language, {
                                       fil: 'Wala sa NEP',
+                                      pag: 'Anggapod NEP',
                                       ceb: 'Wala sa NEP',
                                       ilo: 'Awan iti NEP',
                                       en: 'Not in NEP',

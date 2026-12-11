@@ -121,21 +121,19 @@ export function LayoutHeader({
     },
     {
       key: 'districts',
-      label: simple
-        ? t(language, {
-            fil: 'Buong Pilipinas (318)',
-            pag: 'Amin ya Distrito (318)',
-            ceb: 'Tibuok Pilipinas (318)',
-            ilo: 'Intero a Pagilian (318)',
-            en: 'All PH Districts (318)',
-          })
-        : 'All 318 Districts',
+      label: t(language, {
+        fil: '318 Distrito',
+        pag: '318 Distrito',
+        ceb: '318 ka Distrito',
+        ilo: '318 a Distrito',
+        en: '318 Districts',
+      }),
       desc: t(language, {
-        fil: 'Lahat ng distrito, DPWH DEO, at boto',
-        pag: 'Amin a distrito, DPWH DEO, tan botos',
-        ceb: 'Tanang distrito, DPWH DEO, ug boto',
-        ilo: 'Amin a distrito, DPWH DEO, ken butos',
-        en: 'All 318 PH seats, DPWH DEOs & votes',
+        fil: '318 distrito, DPWH DEO, at boto',
+        pag: '318 distrito, DPWH DEO, tan botos',
+        ceb: '318 ka distrito, DPWH DEO, ug boto',
+        ilo: '318 a distrito, DPWH DEO, ken butos',
+        en: '318 PH seats, DPWH DEOs & votes',
       }),
       active: activeView === 'impeachment',
       onClick: () => {

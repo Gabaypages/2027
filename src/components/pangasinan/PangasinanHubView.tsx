@@ -298,7 +298,7 @@ export function PangasinanHubView({
           label: t(language, {
             fil: 'Tinanggal (₱0)',
             pag: 'Inikkat (₱0)',
-            ceb: 'Giputol (₱0)',
+            ceb: 'Gikuha (₱0)',
             ilo: 'Naikkat (₱0)',
             en: 'Cut to ₱0',
           }),
@@ -352,10 +352,10 @@ export function PangasinanHubView({
       case 'nep_only':
         return {
           label: t(language, {
-            fil: 'Tinanggal sa House',
-            pag: 'Inikkat ed House',
-            ceb: 'Gikuha sa House',
-            ilo: 'Naikkat iti House',
+            fil: 'Tinanggal ng Kongreso',
+            pag: 'Inikkat na Kongreso',
+            ceb: 'Gikuha sa Kongreso',
+            ilo: 'Inikkat ti Kongreso',
             en: 'Dropped in House',
           }),
           className: 'border-slate-200 bg-slate-100 text-slate-700',
@@ -429,7 +429,7 @@ export function PangasinanHubView({
                 <div className="min-w-0">
                   <div className="text-[10px] leading-tight font-medium text-[#e3ecf8]/85">
                     {t(language, {
-                      fil: 'Panukala (NEP)',
+                      fil: 'Plano (NEP)',
                       pag: 'Plano (NEP)',
                       ceb: 'Plano (NEP)',
                       ilo: 'Plano (NEP)',
@@ -505,7 +505,7 @@ export function PangasinanHubView({
                 <div className="min-w-0">
                   <div className="text-[10px] leading-tight font-medium text-[#e3ecf8]/85">
                     {t(language, {
-                      fil: 'Panukala (NEP)',
+                      fil: 'Plano (NEP)',
                       pag: 'Plano (NEP)',
                       ceb: 'Plano (NEP)',
                       ilo: 'Plano (NEP)',
@@ -737,17 +737,17 @@ export function PangasinanHubView({
                     >
                       {meta.sharedWithDistrictId
                         ? t(language, {
-                            fil: 'Shared DEO',
-                            pag: 'Shared DEO',
-                            ceb: 'Shared DEO',
-                            ilo: 'Shared DEO',
+                            fil: 'Magkahating DEO',
+                            pag: 'Mankabingay ya DEO',
+                            ceb: 'Nagbahin nga DEO',
+                            ilo: 'Agbinningay a DEO',
                             en: 'Shared DEO',
                           })
                         : t(language, {
-                            fil: 'Lone DEO',
-                            pag: 'Lone DEO',
-                            ceb: 'Lone DEO',
-                            ilo: 'Lone DEO',
+                            fil: 'Sariling DEO',
+                            pag: 'Bukor ya DEO',
+                            ceb: 'Kaugalingong DEO',
+                            ilo: 'Bukod a DEO',
                             en: 'Lone DEO',
                           })}
                     </span>
@@ -763,7 +763,7 @@ export function PangasinanHubView({
                     <div className="min-w-0">
                       <div className="text-[10px] leading-tight font-semibold text-slate-500">
                         {t(language, {
-                          fil: 'Panukala (NEP)',
+                          fil: 'Plano (NEP)',
                           pag: 'Plano (NEP)',
                           ceb: 'Plano (NEP)',
                           ilo: 'Plano (NEP)',
@@ -865,10 +865,10 @@ export function PangasinanHubView({
                 className="font-display text-lg font-bold text-slate-950 sm:text-xl"
               >
                 {t(language, {
-                  fil: '2. Lahat ng Proyekto sa Pangasinan (2027 NEP → House → Senado)',
-                  pag: '2. Amin ya Proyekto ed Pangasinan (2027 NEP → House → Senado)',
-                  ceb: '2. Tanang Proyekto sa Pangasinan (2027 NEP → House → Senado)',
-                  ilo: '2. Amin a Proyekto iti Pangasinan (2027 NEP → House → Senado)',
+                  fil: '2. Lahat ng Proyekto sa Pangasinan (2027 NEP → Kongreso → Senado)',
+                  pag: '2. Amin ya Proyekto ed Pangasinan (2027 NEP → Kongreso → Senado)',
+                  ceb: '2. Tanang Proyekto sa Pangasinan (2027 NEP → Kongreso → Senado)',
+                  ilo: '2. Amin a Proyekto iti Pangasinan (2027 NEP → Kongreso → Senado)',
                   en: '2. All Pangasinan FY2027 Projects (NEP → House → Senate CR)',
                 })}
               </h2>
@@ -966,7 +966,7 @@ export function PangasinanHubView({
                   fil: 'Tinanggal ng Senado (₱0)',
                   pag: 'Inikkat na Senado (₱0)',
                   ceb: 'Gikuha sa Senado (₱0)',
-                  ilo: 'Naikkat ti Senado (₱0)',
+                  ilo: 'Inikkat ti Senado (₱0)',
                   en: 'Cut to ₱0',
                 }),
               },
@@ -1079,7 +1079,13 @@ export function PangasinanHubView({
               setSortBy(e.target.value as ProjectSortKey);
               setPage(1);
             }}
-            aria-label="Sort projects"
+            aria-label={t(language, {
+              fil: 'Ayusin ang mga proyekto',
+              pag: 'Urnosen iray proyekto',
+              ceb: 'Han-ayon ang mga proyekto',
+              ilo: 'Urnosen dagiti proyekto',
+              en: 'Sort projects',
+            })}
             className="h-10 w-full rounded-xl border border-slate-200 bg-slate-50 px-3 text-xs font-semibold text-slate-800 focus:border-[#1a6fd1] focus:bg-white focus:outline-none sm:w-auto"
           >
             <option value="house">
@@ -1138,10 +1144,24 @@ export function PangasinanHubView({
                 NEP: <strong className="text-slate-900">{formatPhpSpoken(filteredSums.nep, language)}</strong>
               </span>
               <span className="text-[#1a6fd1]">
-                House: <strong className="text-slate-950">{formatPhpSpoken(filteredSums.house, language)}</strong>
+                {t(language, {
+                  fil: 'Kongreso:',
+                  pag: 'Kongreso:',
+                  ceb: 'Kongreso:',
+                  ilo: 'Kongreso:',
+                  en: 'House:',
+                })}{' '}
+                <strong className="text-slate-950">{formatPhpSpoken(filteredSums.house, language)}</strong>
               </span>
               <span className="text-[#01407f]">
-                Senado: <strong className="text-[#01407f]">{formatPhpSpoken(filteredSums.senate, language)}</strong>
+                {t(language, {
+                  fil: 'Senado:',
+                  pag: 'Senado:',
+                  ceb: 'Senado:',
+                  ilo: 'Senado:',
+                  en: 'Senate:',
+                })}{' '}
+                <strong className="text-[#01407f]">{formatPhpSpoken(filteredSums.senate, language)}</strong>
               </span>
             </div>
           </div>
@@ -1166,7 +1186,15 @@ export function PangasinanHubView({
               className="mt-3 inline-flex min-h-9 items-center gap-1.5 rounded-lg bg-[#01407f] px-4 py-1.5 text-xs font-semibold text-white hover:bg-[#1a6fd1]"
             >
               <RefreshCw className="h-3.5 w-3.5" aria-hidden="true" />
-              <span>Retry</span>
+              <span>
+                {t(language, {
+                  fil: 'Subukan muli',
+                  pag: 'Salien lamet',
+                  ceb: 'Sulayi pag-usab',
+                  ilo: 'Padasen manen',
+                  en: 'Retry',
+                })}
+              </span>
             </button>
           </div>
         ) : paginatedProjects.length === 0 ? (
@@ -1224,10 +1252,10 @@ export function PangasinanHubView({
                       {proj.isHouseInsertion && (
                         <span className="rounded-md border border-blue-200 bg-blue-50 px-2 py-0.5 text-[11px] font-semibold text-blue-800">
                           {t(language, {
-                            fil: 'Idinagdag ng House',
-                            pag: 'Inyarum na House',
-                            ceb: 'Gidugang sa House',
-                            ilo: 'Innayon ti House',
+                            fil: 'Idinagdag ng Kongreso',
+                            pag: 'Inyarum na Kongreso',
+                            ceb: 'Gidugang sa Kongreso',
+                            ilo: 'Innayon ti Kongreso',
                             en: 'House insertion',
                           })}
                         </span>
@@ -1250,7 +1278,7 @@ export function PangasinanHubView({
                         aria-hidden="true"
                       />
                       <div className="min-w-0">
-                        <div className="text-[10px] text-[#1a6fd1]">House</div>
+                        <div className="text-[10px] text-[#1a6fd1]">House Bill</div>
                         <div className="font-mono font-semibold tabular-nums text-slate-950">
                           {proj.housePhp === null ? '—' : formatPhpCompact(proj.housePhp)}
                         </div>
@@ -1260,7 +1288,15 @@ export function PangasinanHubView({
                         aria-hidden="true"
                       />
                       <div className="min-w-0">
-                        <div className="text-[10px] text-[#01407f]">Senado CR</div>
+                        <div className="text-[10px] text-[#01407f]">
+                          {t(language, {
+                            fil: 'Senado CR',
+                            pag: 'Senado CR',
+                            ceb: 'Senado CR',
+                            ilo: 'Senado CR',
+                            en: 'Senate CR',
+                          })}
+                        </div>
                         <div className="font-mono font-bold tabular-nums text-[#01407f]">
                           {proj.senatePhp === null ? '—' : formatPhpCompact(proj.senatePhp)}
                         </div>
@@ -1276,10 +1312,10 @@ export function PangasinanHubView({
                             }`}
                           >
                             {t(language, {
-                              fil: 'Senado Δ:',
-                              pag: 'Senado Δ:',
-                              ceb: 'Senado Δ:',
-                              ilo: 'Senado Δ:',
+                              fil: 'Pagbabago:',
+                              pag: 'Panag-uman:',
+                              ceb: 'Kausaban:',
+                              ilo: 'Nagbaliw:',
                               en: 'Senate Δ:',
                             })}{' '}
                             {formatPhpCompact(delta, { signed: true })}
@@ -1296,7 +1332,14 @@ export function PangasinanHubView({
                             className="inline-flex min-h-9 items-center gap-1 text-xs font-semibold text-[#1a6fd1] hover:underline"
                           >
                             <span>
-                              Senate PDF{proj.senatePage ? ` (p.${proj.senatePage})` : ''}
+                              {t(language, {
+                                fil: 'PDF ng Senado',
+                                pag: 'PDF na Senado',
+                                ceb: 'PDF sa Senado',
+                                ilo: 'PDF ti Senado',
+                                en: 'Senate PDF',
+                              })}
+                              {proj.senatePage ? ` (p.${proj.senatePage})` : ''}
                             </span>
                             <ExternalLink className="h-3 w-3" aria-hidden="true" />
                           </a>
@@ -1333,7 +1376,15 @@ export function PangasinanHubView({
                     </th>
                     <th className="px-3 py-3 text-right whitespace-nowrap">2027 NEP</th>
                     <th className="px-3 py-3 text-right whitespace-nowrap">House Bill</th>
-                    <th className="px-3 py-3 text-right whitespace-nowrap">Senado CR</th>
+                    <th className="px-3 py-3 text-right whitespace-nowrap">
+                      {t(language, {
+                        fil: 'Senado CR',
+                        pag: 'Senado CR',
+                        ceb: 'Senado CR',
+                        ilo: 'Senado CR',
+                        en: 'Senate CR',
+                      })}
+                    </th>
                     <th className="px-3 py-3 text-right whitespace-nowrap">
                       {t(language, {
                         fil: 'Pagbabago',
@@ -1368,10 +1419,10 @@ export function PangasinanHubView({
                             {proj.isHouseInsertion && (
                               <span className="rounded border border-blue-200 bg-blue-50 px-1.5 py-0.5 font-semibold text-blue-800">
                                 {t(language, {
-                                  fil: 'Idinagdag ng House',
-                                  pag: 'Inyarum na House',
-                                  ceb: 'Gidugang sa House',
-                                  ilo: 'Innayon ti House',
+                                  fil: 'Idinagdag ng Kongreso',
+                                  pag: 'Inyarum na Kongreso',
+                                  ceb: 'Gidugang sa Kongreso',
+                                  ilo: 'Innayon ti Kongreso',
                                   en: 'House insertion',
                                 })}
                               </span>
@@ -1384,7 +1435,14 @@ export function PangasinanHubView({
                                 className="inline-flex items-center gap-1 font-semibold text-[#1a6fd1] hover:underline"
                               >
                                 <span>
-                                  Senate PDF{proj.senatePage ? ` p.${proj.senatePage}` : ''}
+                                  {t(language, {
+                                    fil: 'PDF ng Senado',
+                                    pag: 'PDF na Senado',
+                                    ceb: 'PDF sa Senado',
+                                    ilo: 'PDF ti Senado',
+                                    en: 'Senate PDF',
+                                  })}
+                                  {proj.senatePage ? ` p.${proj.senatePage}` : ''}
                                 </span>
                                 <ExternalLink className="h-3 w-3" aria-hidden="true" />
                               </a>
@@ -1520,11 +1578,11 @@ export function PangasinanHubView({
             </h2>
             <p className="mt-1.5 text-sm text-[#e3ecf8]">
               {t(language, {
-                fil: 'Buksan ang Nasyonal na view anumang oras para suriin ang ₱6.9T Pambansang Badyet, epekto sa bawat nagbabayad ng buwis, sektor ng DOH/DA/NIA, at lahat ng 318 distrito sa bansa.',
-                pag: 'Lukatan so Nasyonal ya view ed anton oras pian nengnengen so ₱6.9T Nasyonal ya Badyet, epekto ed balang manbabayar na buis, sektor na DOH/DA/NIA, tan amin ya 318 distrito ed bansa.',
+                fil: 'Buksan ang Nasyonal na view anumang oras para suriin ang ₱6.9T Pambansang Badyet, epekto sa bawat nagbabayad ng buwis, sektor ng DOH/DA/NIA, at 318 distrito sa bansa.',
+                pag: 'Lukatan so Nasyonal ya view ed anton oras pian nengnengen so ₱6.9T Nasyonal ya Badyet, epekto ed balang manbabayar na buis, sektor na DOH/DA/NIA, tan 318 distrito ed bansa.',
                 ceb: 'Ablihi ang Nasudnong view bisan unsang orasa aron makita ang ₱6.9T Nasudnong Badyet, epekto sa buhis, DOH/DA/NIA, ug 318 ka distrito.',
                 ilo: 'Lukatan ti Nasional a view iti aniaman nga oras tapno makita ti ₱6.9T Nasional a Badyet, epekto iti buis, DOH/DA/NIA, ken 318 a distrito.',
-                en: 'Switch to the National view anytime to explore the ₱6.9T budget, everyday taxpayer impact, DOH/DA/NIA sectors, and all 318 districts nationwide.',
+                en: 'Switch to the National view anytime to explore the ₱6.9T budget, everyday taxpayer impact, DOH/DA/NIA sectors, and 318 districts nationwide.',
               })}
             </p>
           </div>

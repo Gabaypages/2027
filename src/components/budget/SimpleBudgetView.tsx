@@ -88,6 +88,7 @@ export function SimpleBudgetView({
         id: 'department-of-education',
         label: {
           fil: 'Eskwelahan',
+          pag: 'Eskuelaan',
           ceb: 'Mga eskwelahan',
           ilo: 'Pagadalan',
           en: 'Public schools',
@@ -95,6 +96,7 @@ export function SimpleBudgetView({
         code: 'DepEd',
         explain: {
           fil: 'Sahod ng mga guro, silid-aralan, at gamit sa pampublikong paaralan.',
+          pag: 'Sueldo na saray bumabangat, kuarto ed eskuelaan, tan kagawaan ed pampublikon eskuelaan.',
           ceb: 'Sweldo sa mga magtutudlo, klasehanan, ug gamit sa pampublikong eskwelahan.',
           ilo: 'Sueldo dagiti mannursuro, kuarto a pagadalan, ken libro iti pampubliko a pagadalan.',
           en: 'Teacher salaries, classrooms, and books for public schools.',
@@ -106,6 +108,7 @@ export function SimpleBudgetView({
         id: 'department-of-public-works-and-highways',
         label: {
           fil: 'Kalsada at tulay',
+          pag: 'Dalan tan taytay',
           ceb: 'Mga dalan ug taytayan',
           ilo: 'Kalsada ken rangtay',
           en: 'Roads & bridges',
@@ -113,6 +116,7 @@ export function SimpleBudgetView({
         code: 'DPWH',
         explain: {
           fil: 'Pagpapagawa ng mga kalsada, tulay, at flood control sa buong bansa.',
+          pag: 'Panagpagawa na saray dalan, taytay, tan flood control ed intiron bansa.',
           ceb: 'Pagpahimo og mga dalan, taytayan, ug flood control sa tibuok nasud.',
           ilo: 'Panagaramid kadagiti kalsada, rangtay, ken flood control iti intero a pagilian.',
           en: 'National roads, bridges, and flood control infrastructure.',
@@ -124,6 +128,7 @@ export function SimpleBudgetView({
         id: 'department-of-the-interior-and-local-government',
         label: {
           fil: 'Lokal na gobyerno at pulis',
+          pag: 'Lokal ya gobyerno tan pulis',
           ceb: 'Lokal nga gobyerno ug pulis',
           ilo: 'Lokal a gobierno ken pulis',
           en: 'Local gov & police',
@@ -131,6 +136,7 @@ export function SimpleBudgetView({
         code: 'DILG',
         explain: {
           fil: 'Pulis (PNP), bumbero (BFP), kulungan, at suporta sa barangay at munisipyo.',
+          pag: 'Pulis (PNP), bombero (BFP), prisohan, tan suporta ed barangay tan baley.',
           ceb: 'Pulis (PNP), bombero (BFP), prisohan, ug suporta sa barangay ug lungsod.',
           ilo: 'Pulis (PNP), bombero (BFP), pagbaludan, ken suporta iti barangay ken ili.',
           en: 'Police, firefighters, jails, and local government support.',
@@ -142,6 +148,7 @@ export function SimpleBudgetView({
         id: 'department-of-national-defense',
         label: {
           fil: 'Sundalo at seguridad',
+          pag: 'Sundalo tan seguridad',
           ceb: 'Sundalo ug seguridad',
           ilo: 'Soldado ken seguridad',
           en: 'Military & defense',
@@ -149,6 +156,7 @@ export function SimpleBudgetView({
         code: 'DND',
         explain: {
           fil: 'Sandatahang Lakas (AFP) at pagbabantay sa seguridad ng bansa.',
+          pag: 'Sandatahang Lakas (AFP) tan panagbantay ed seguridad na bansa.',
           ceb: 'Sandatahang Lakas (AFP) ug pagbantay sa seguridad sa nasud.',
           ilo: 'Sandatahang Lakas (AFP) ken panagsalaknib iti seguridad ti pagilian.',
           en: 'Armed Forces and national defense operations.',
@@ -160,6 +168,7 @@ export function SimpleBudgetView({
         id: 'department-of-transportation',
         label: {
           fil: 'Transportasyon',
+          pag: 'Transportasyon',
           ceb: 'Transportasyon',
           ilo: 'Transportasion',
           en: 'Public transport',
@@ -167,6 +176,7 @@ export function SimpleBudgetView({
         code: 'DOTr',
         explain: {
           fil: 'Mga tren, paliparan, pantalan, at programa sa pampublikong sakayan.',
+          pag: 'Saray tren, eropuerto, pantalan, tan programa ed pampublikon luganan.',
           ceb: 'Mga tren, tugpahanan, pantalan, ug pampublikong transportasyon.',
           ilo: 'Dagiti tren, eropuerto, sangladan, ken pampubliko a lugan.',
           en: 'Railways, airports, seaports, and public transit systems.',
@@ -178,6 +188,7 @@ export function SimpleBudgetView({
         id: 'department-of-health',
         label: {
           fil: 'Ospital at kalusugan',
+          pag: 'Ospital tan abig na laman',
           ceb: 'Ospital ug panglawas',
           ilo: 'Ospital ken salun-at',
           en: 'Hospitals & health',
@@ -185,6 +196,7 @@ export function SimpleBudgetView({
         code: 'DOH',
         explain: {
           fil: 'Pampublikong ospital, health center, bakuna, at libreng gamot.',
+          pag: 'Pampublikon ospital, health center, bakuna, tan libren tambal.',
           ceb: 'Pampublikong ospital, health center, bakuna, ug libreng tambal.',
           ilo: 'Pampubliko nga ospital, health center, bakuna, ken libre nga agas.',
           en: 'Public hospitals, community health centers, vaccines, and medicines.',
@@ -196,6 +208,7 @@ export function SimpleBudgetView({
         id: 'department-of-social-welfare-and-development',
         label: {
           fil: 'Ayuda at tulong',
+          pag: 'Ayuda tan tulong',
           ceb: 'Ayuda ug tabang',
           ilo: 'Ayuda ken tulong',
           en: 'Social aid & welfare',
@@ -203,6 +216,7 @@ export function SimpleBudgetView({
         code: 'DSWD',
         explain: {
           fil: '4Ps, tulong sa senior citizen, at ayuda tuwing may sakuna o krisis.',
+          pag: '4Ps, tulong ed senior citizen, tan ayuda no walay kalamidad o krisis.',
           ceb: '4Ps, tabang sa senior citizen, ug ayuda kung naay katalagman o krisis.',
           ilo: '4Ps, tulong kadagiti senior citizen, ken ayuda no adda didigra wenno krisis.',
           en: '4Ps cash grants, senior pensions, and disaster relief assistance.',
@@ -214,6 +228,7 @@ export function SimpleBudgetView({
         id: 'budgetary-support-to-government-corporations',
         label: {
           fil: 'Pera para sa mga kumpanya ng gobyerno (PhilHealth, NIA, atbp.)',
+          pag: 'Kuarta parad saray kompanya na gobyerno (PhilHealth, NIA, tan arum)',
           ceb: 'Kwarta para sa mga kompanya sa gobyerno (PhilHealth, NIA, ug uban pa)',
           ilo: 'Pondo para kadagiti kompania ti gobierno (PhilHealth, NIA, kdp.)',
           en: 'Money for gov corporations (PhilHealth, NIA, etc.)',
@@ -221,6 +236,7 @@ export function SimpleBudgetView({
         code: 'BSGC',
         explain: {
           fil: 'Suporta sa mga kumpanya ng gobyerno gaya ng PhilHealth, NIA (patubig), NHA (pabahay), at mga specialty hospital.',
+          pag: 'Suporta ed saray kompanya na gobyerno singa PhilHealth, NIA (panagparanum), NHA (panag-ayaman), tan saray specialty hospital.',
           ceb: 'Suporta sa mga kompanya sa gobyerno sama sa PhilHealth, NIA (patubig), NHA (pabalay), ug mga specialty hospital.',
           ilo: 'Suporta kadagiti kompania ti gobierno kas iti PhilHealth, NIA (padanum), NHA (pabalay), ken specialty hospitals.',
           en: 'Funding for state corporations such as PhilHealth, NIA (irrigation), NHA (housing), and specialty hospitals.',
@@ -232,6 +248,7 @@ export function SimpleBudgetView({
         id: 'department-of-agriculture',
         label: {
           fil: 'Magsasaka at pagkain',
+          pag: 'Dumaralos tan tagano',
           ceb: 'Mag-uuma ug pagkaon',
           ilo: 'Mannalon ken taraon',
           en: 'Farmers & food',
@@ -239,6 +256,7 @@ export function SimpleBudgetView({
         code: 'DA',
         explain: {
           fil: 'Tulong sa magsasaka at mangingisda, binhi, abono, at farm-to-market roads.',
+          pag: 'Tulong ed dumaralos tan managkalap, bin-i, abono, tan farm-to-market roads.',
           ceb: 'Tabang sa mag-uuma ug mangingisda, binhi, abono, ug farm-to-market roads.',
           ilo: 'Tulong kadagiti mannalon ken mangngalap, bin-i, abono, ken farm-to-market roads.',
           en: 'Support for farmers and fisherfolk, seeds, fertilizer, and farm roads.',
@@ -250,6 +268,7 @@ export function SimpleBudgetView({
         id: 'state-universities-and-colleges',
         label: {
           fil: 'State universities',
+          pag: 'Saray state university',
           ceb: 'Mga state university',
           ilo: 'State universities',
           en: 'State universities',
@@ -257,6 +276,7 @@ export function SimpleBudgetView({
         code: 'SUCs',
         explain: {
           fil: 'Libreng kolehiyo at operasyon ng UP at mga pampublikong unibersidad.',
+          pag: 'Libren kolehio tan panagandar na UP tan saray pampublikon unibersidad.',
           ceb: 'Libreng kolehiyo ug operasyon sa UP ug mga pampublikong unibersidad.',
           ilo: 'Libre a kolehio ken panagpataray ti UP ken dagiti pampubliko nga unibersidad.',
           en: 'Free public college tuition and operations of state universities.',
@@ -268,6 +288,7 @@ export function SimpleBudgetView({
         id: 'automatic-appropriations',
         label: {
           fil: 'Awtomatikong gastos (utang at hati ng LGU)',
+          pag: 'Awtomatikon gastos (utang tan parte na LGU)',
           ceb: 'Awtomatikong gasto (utang ug bahin sa LGU)',
           ilo: 'Awtomatiko a gastos (utang ken bingay ti LGU)',
           en: 'Automatic spending (debt & LGU shares)',
@@ -275,6 +296,7 @@ export function SimpleBudgetView({
         code: 'AUTO',
         explain: {
           fil: 'Bayad-utang ng bansa at awtomatikong hati ng mga lungsod, bayan, at barangay.',
+          pag: 'Bayar ed utang na bansa tan awtomatikon parte na saray syudad, baley, tan barangay.',
           ceb: 'Bayad sa utang sa nasud ug awtomatikong bahin sa mga siyudad, lungsod, ug barangay.',
           ilo: 'Bayad ti utang ti pagilian ken awtomatiko a bingay dagiti siudad, ili, ken barangay.',
           en: 'National debt interest payments and mandatory tax shares for local governments.',
@@ -298,6 +320,7 @@ export function SimpleBudgetView({
       id: 'other-agencies',
       label: {
         fil: 'Iba pang ahensya at korte',
+        pag: 'Arum ya ahensya tan korte',
         ceb: 'Ubang mga ahensya ug korte',
         ilo: 'Sabali nga ahensia ken korte',
         en: 'All other agencies & courts',
@@ -305,6 +328,7 @@ export function SimpleBudgetView({
       code: '',
       explain: {
         fil: 'Mga korte, Comelec, DFA, DOST, pensyon ng retirado, at iba pang opisina.',
+        pag: 'Saray korte, Comelec, DFA, DOST, pensyon na retirado, tan arum ya opisina.',
         ceb: 'Mga korte, Comelec, DFA, DOST, pensyon sa retirado, ug ubang opisina.',
         ilo: 'Dagiti korte, Comelec, DFA, DOST, pension dagiti retirado, ken sabali nga opisina.',
         en: 'Courts, elections, foreign affairs, science, retiree pensions, and smaller offices.',
@@ -352,6 +376,7 @@ export function SimpleBudgetView({
       dpwh: {
         title: {
           fil: 'Kalsada, tulay at flood control',
+          pag: 'Dalan, taytay tan flood control',
           ceb: 'Mga dalan, taytayan ug flood control',
           ilo: 'Kalsada, rangtay ken flood control',
           en: 'Roads, bridges & flood control',
@@ -359,6 +384,7 @@ export function SimpleBudgetView({
         acronym: '(DPWH projects)',
         actionLabel: {
           fil: 'Hanapin ang lugar mo',
+          pag: 'Anapen so lugar mo',
           ceb: 'Pangitaa ang imong lugar',
           ilo: 'Biroken ti lugarmo',
           en: 'Find your district',
@@ -368,6 +394,7 @@ export function SimpleBudgetView({
       fmr: {
         title: {
           fil: 'Daan mula bukid hanggang palengke',
+          pag: 'Dalan manlapud uma anggad tindaan',
           ceb: 'Dalan gikan sa uma paingon sa merkado',
           ilo: 'Kalsada manipud talon agingga tiendaan',
           en: 'Farm-to-market roads',
@@ -375,6 +402,7 @@ export function SimpleBudgetView({
         acronym: '(DA · FMR)',
         actionLabel: {
           fil: 'Tingnan ang pahina ng Agrikultura',
+          pag: 'Nengnengen so pahina na Agrikultura',
           ceb: 'Tan-awa ang pahina sa Agrikultura',
           ilo: 'Kitaen ti panid ti Agrikultura',
           en: 'Open Agriculture details',
@@ -384,6 +412,7 @@ export function SimpleBudgetView({
       hfep: {
         title: {
           fil: 'Health center at ospital',
+          pag: 'Health center tan ospital',
           ceb: 'Health center ug ospital',
           ilo: 'Health center ken ospital',
           en: 'Health centers & hospitals',
@@ -391,6 +420,7 @@ export function SimpleBudgetView({
         acronym: '(DOH · HFEP)',
         actionLabel: {
           fil: 'Tingnan ang pahina ng DOH',
+          pag: 'Nengnengen so pahina na DOH',
           ceb: 'Tan-awa ang pahina sa DOH',
           ilo: 'Kitaen ti panid ti DOH',
           en: 'Open DOH details',
@@ -400,6 +430,7 @@ export function SimpleBudgetView({
       nia: {
         title: {
           fil: 'Patubig sa bukid',
+          pag: 'Panagparanum ed uma',
           ceb: 'Patubig sa uma',
           ilo: 'Padanum iti talon',
           en: 'Farm irrigation',
@@ -407,6 +438,7 @@ export function SimpleBudgetView({
         acronym: '(NIA)',
         actionLabel: {
           fil: 'Tingnan ang pahina ng Patubig',
+          pag: 'Nengnengen so pahina na Panagparanum',
           ceb: 'Tan-awa ang pahina sa Patubig',
           ilo: 'Kitaen ti panid ti Padanum',
           en: 'Open Irrigation (NIA) details',
@@ -426,6 +458,7 @@ export function SimpleBudgetView({
         const pctCut = Math.max(1, Math.round((Math.abs(netVsNep) / p.nep_php) * 10));
         resultText = t(language, {
           fil: `Sa bawat ₱10 na plano ng Pangulo, halos ₱${pctCut} ang tinanggal.`,
+          pag: `Ed balang ₱10 ya plano na Presidente, dandani ₱${pctCut} so inikkat.`,
           ceb: `Sa matag ₱10 nga plano sa Presidente, halos ₱${pctCut} ang gikuha.`,
           ilo: `Iti tunggal ₱10 a plano ti Presidente, dandani ₱${pctCut} ti naikkat.`,
           en: `For every ₱10 the President planned, roughly ₱${pctCut} was cut.`,
@@ -433,6 +466,7 @@ export function SimpleBudgetView({
       } else if (Math.abs(netVsNep) < 1_000_000) {
         resultText = t(language, {
           fil: 'Pareho lang sa plano ng Pangulo. Walang dagdag, walang bawas.',
+          pag: 'Pareho labat ed plano na Presidente. Anggapoy arum, anggapoy bawas.',
           ceb: 'Pareho ra sa plano sa Presidente. Walay dugang, walay kuha.',
           ilo: 'Agpada laeng iti plano ti Presidente. Awan ti nainayon, awan ti nakissay.',
           en: "Exactly the same as the President's plan — no net addition or cut.",
@@ -441,6 +475,7 @@ export function SimpleBudgetView({
         const amt = formatPhpSpoken(netVsNep, language, { decimals: 0 });
         resultText = t(language, {
           fil: `${amt} na mas malaki kaysa sa plano ng Pangulo.`,
+          pag: `${amt} ya mas baleg nen say plano na Presidente.`,
           ceb: `${amt} nga mas dako kaysa plano sa Presidente.`,
           ilo: `${amt} a dakdakkel ngem iti plano ti Presidente.`,
           en: `${amt} higher than the President's original plan.`,
@@ -449,6 +484,7 @@ export function SimpleBudgetView({
         const amt = formatPhpSpoken(netVsNep, language, { decimals: 0 });
         resultText = t(language, {
           fil: `Halos walang nagbago. ${amt} lang ang dagdag.`,
+          pag: `Dandani anggapoy nauman. ${amt} labat so inyarum.`,
           ceb: `Halos walay nausab. ${amt} ra ang dugang.`,
           ilo: `Dandani awan ti nagbaliw. ${amt} laeng ti nainayon.`,
           en: `Barely changed — only ${amt} higher than the original plan.`,
@@ -457,6 +493,7 @@ export function SimpleBudgetView({
         const amt = formatPhpSpoken(Math.abs(netVsNep), language);
         resultText = t(language, {
           fil: `${amt} na mas mababa kaysa sa plano ng Pangulo.`,
+          pag: `${amt} ya mas melag nen say plano na Presidente.`,
           ceb: `${amt} nga mas ubos kaysa plano sa Presidente.`,
           ilo: `${amt} a nababbaba ngem iti plano ti Presidente.`,
           en: `${amt} lower than the President's original plan.`,
@@ -481,12 +518,14 @@ export function SimpleBudgetView({
       {
         num: t(language, {
           fil: '1. Pangulo',
+          pag: '1. Presidente',
           ceb: '1. Presidente',
           ilo: '1. Presidente',
           en: '1. President',
         }),
         desc: t(language, {
           fil: 'Gumawa ng unang plano (NEP)',
+          pag: 'Nanggawa na unonan plano (NEP)',
           ceb: 'Naghimo sa unang plano (NEP)',
           ilo: 'Nagaramid ti umuna a plano (NEP)',
           en: 'Wrote the first plan (NEP)',
@@ -496,12 +535,14 @@ export function SimpleBudgetView({
       {
         num: t(language, {
           fil: '2. Kongreso',
+          pag: '2. Kongreso',
           ceb: '2. Kongreso',
           ilo: '2. Kongreso',
           en: '2. House',
         }),
         desc: t(language, {
           fil: 'Binago (HB 10858)',
+          pag: 'Inuman (HB 10858)',
           ceb: 'Giusab (HB 10858)',
           ilo: 'Binaliwan (HB 10858)',
           en: 'Changed it (HB 10858)',
@@ -511,12 +552,14 @@ export function SimpleBudgetView({
       {
         num: t(language, {
           fil: '3. Senado',
+          pag: '3. Senado',
           ceb: '3. Senado',
           ilo: '3. Senado',
           en: '3. Senate',
         }),
         desc: t(language, {
           fil: 'Binago ulit (Committee Report)',
+          pag: 'Inuman lamet (Committee Report)',
           ceb: 'Giusab pag-usab (Committee Report)',
           ilo: 'Binaliwan manen (Committee Report)',
           en: 'Changed it again (Committee Report)',
@@ -527,12 +570,14 @@ export function SimpleBudgetView({
         num: '4. Bicam',
         desc: t(language, {
           fil: 'Magkakasundo ang Kongreso at Senado',
+          pag: 'Pantunosan na Kongreso tan Senado',
           ceb: 'Magkasabot ang Kongreso ug Senado',
           ilo: 'Agtutunos ti Kongreso ken Senado',
           en: 'House & Senate agree on one version',
         }),
         tag: t(language, {
           fil: 'SUSUNOD',
+          pag: 'ONTUMBOK',
           ceb: 'SUNOD',
           ilo: 'SUMARUNO',
           en: 'NEXT',
@@ -542,18 +587,21 @@ export function SimpleBudgetView({
       {
         num: t(language, {
           fil: '5. Pirma',
+          pag: '5. Pirma',
           ceb: '5. Pirma',
           ilo: '5. Pirma',
           en: '5. Signing',
         }),
         desc: t(language, {
           fil: 'Pipirmahan ng Pangulo para maging batas',
+          pag: 'Pirmaan na Presidente pian magmaliw a ganggan',
           ceb: 'Pirmahan sa Presidente aron mahimong balaod',
           ilo: 'Pirmaan ti Presidente tapno agbalin a linteg',
           en: 'President signs into law',
         }),
         tag: t(language, {
           fil: 'HULI',
+          pag: 'SAMPUT',
           ceb: 'ULAHI',
           ilo: 'MAUDI',
           en: 'FINAL',
@@ -575,6 +623,7 @@ export function SimpleBudgetView({
           <span>
             {t(language, {
               fil: 'Ibinalik sa dati',
+              pag: 'Impasubli ed dati',
               ceb: 'Gibalik sa dati',
               ilo: 'Insubli iti dati',
               en: 'Restored',
@@ -608,6 +657,7 @@ export function SimpleBudgetView({
         <span>
           {t(language, {
             fil: 'Pareho',
+            pag: 'Pareho',
             ceb: 'Pareho',
             ilo: 'Agpada',
             en: 'Unchanged',
@@ -740,6 +790,7 @@ export function SimpleBudgetView({
           >
             {t(language, {
               fil: 'Isipin na ₱1,000 lang ang buong badyet',
+              pag: 'Isipen ya ₱1,000 labat so intiron badyet',
               ceb: 'Hunahunaa nga ₱1,000 ra ang tibuok badyet',
               ilo: 'Panunotem a ₱1,000 laeng ti intero a badyet',
               en: 'Imagine the whole budget is just ₱1,000',
@@ -748,6 +799,7 @@ export function SimpleBudgetView({
           <p className="mt-1.5 text-base text-slate-600">
             {t(language, {
               fil: `Ang totoong badyet ay ${formatPhpSpoken(recon.obligationTotal, 'fil')}. Kung gagawin nating ₱1,000, ganito ang hati (pindutin ang bawat bahagi para makita kung saan ito napupunta):`,
+              pag: `Say tuan badyet et ${formatPhpSpoken(recon.obligationTotal, 'pag')}. No gawaen tayon ₱1,000, onia so bingay (pinduten so balang parte pian nanengneng no iner so laen to):`,
               ceb: `Ang tinuod nga badyet kay ${formatPhpSpoken(recon.obligationTotal, 'ceb')}. Kung himoon nato og ₱1,000, ingon ani ang bahin (pindota ang matag bahin aron makita asa kini moadto):`,
               ilo: `Ti pudno a badyet ket ${formatPhpSpoken(recon.obligationTotal, 'ilo')}. No aramidentayo a ₱1,000, kastoy ti bingay (pindutem ti tunggal paset tapno makitam no sadino a mapan):`,
               en: `The real budget is ${formatPhpSpoken(recon.obligationTotal, 'en')}. If we shrink it down to ₱1,000, here is how it is split (tap any slice to see what it pays for):`,
@@ -761,6 +813,7 @@ export function SimpleBudgetView({
             role="group"
             aria-label={t(language, {
               fil: 'Hati ng ₱1,000 badyet',
+              pag: 'Bingay na ₱1,000 badyet',
               ceb: 'Bahin sa ₱1,000 badyet',
               ilo: 'Bingay ti ₱1,000 a badyet',
               en: 'Breakdown of ₱1,000 budget',
@@ -807,6 +860,7 @@ export function SimpleBudgetView({
                 <span className="font-mono text-sm font-semibold tabular-nums text-slate-900">
                   {t(language, {
                     fil: `mga ₱${activeSlice.pesosPerThousand}`,
+                    pag: `ngalngali ₱${activeSlice.pesosPerThousand}`,
                     ceb: `mga ₱${activeSlice.pesosPerThousand}`,
                     ilo: `agarup ₱${activeSlice.pesosPerThousand}`,
                     en: `about ₱${activeSlice.pesosPerThousand}`,
@@ -866,6 +920,7 @@ export function SimpleBudgetView({
             <p className="text-sm leading-relaxed text-slate-700 sm:text-base">
               {t(language, {
                 fil: `Sa ₱1,000 na ito, ang kabuuang binawas ng Senado ay mga ${centavosOutOf1000} sentimo lang (${formatPhpSpoken(Math.abs(netTotalCut), 'fil')} sa totoong pera, galing sa standby funds). Kaya halos pareho pa rin ang laki ng badyet — ang nagbago ay kung saan napupunta.`,
+                pag: `Ed sayan ₱1,000, say pakabuklan ya inbawas na Senado et ngalngali ${centavosOutOf1000} sentimo labat (${formatPhpSpoken(Math.abs(netTotalCut), 'pag')} ed tuan kuarta, manlapud standby funds). Kanyan dandani pareho nin siansia so kabaleg na badyet — say nauman et no iner so laen to.`,
                 ceb: `Sa ₱1,000 niini, ang kinatibuk-ang gikunhod sa Senado kay mga ${centavosOutOf1000} sentimo ra (${formatPhpSpoken(Math.abs(netTotalCut), 'ceb')} sa tinuod nga kwarta, gikan sa standby funds). Busa halos pareho ra ang gidak-on sa badyet — ang nausab mao kung asa kini moadto.`,
                 ilo: `Iti daytoy a ₱1,000, ti dagup a kinissay ti Senado ket agarup ${centavosOutOf1000} sentimo laeng (${formatPhpSpoken(Math.abs(netTotalCut), 'ilo')} iti pudno a kuarta, manipud iti standby funds). Isu a dandani agpada latta ti kadakkel ti badyet — ti nagbaliw ket no sadino a mapan.`,
                 en: `Out of this ₱1,000, the total net reduction by the Senate is only about ${centavosOutOf1000} centavos (${formatPhpSpoken(Math.abs(netTotalCut), 'en')} in real money, from standby funds). So the overall budget stayed almost the same size — what changed is where the money goes.`,
@@ -884,6 +939,7 @@ export function SimpleBudgetView({
           >
             {t(language, {
               fil: 'Apat na programang binabantayan namin',
+              pag: 'Apatiran programan babantayan mi',
               ceb: 'Upat ka programa nga among gibantayan',
               ilo: 'Uppat a programa a banbantayantayo',
               en: 'Four programs that directly affect daily life',
@@ -892,6 +948,7 @@ export function SimpleBudgetView({
           <p className="mt-1 text-base text-slate-600">
             {t(language, {
               fil: 'Sundan ang tatlong hakbang mula sa Pangulo, Kongreso, hanggang Senado — gamit ang malinaw na salita at palaso.',
+              pag: 'Tumboken iray taloran takbang manlapud Presidente, Kongreso, anggad Senado — usaren iray malinew a salita tan pana.',
               ceb: 'Sunda ang tulo ka lakang gikan sa Presidente, Kongreso, hangtod sa Senado — gamit ang klaro nga pulong ug pana.',
               ilo: 'Surotem dagiti tallo a tukad manipud iti Presidente, Kongreso, agingga iti Senado — babaen ti nalawag a sao ken pana.',
               en: 'Follow the 3-step path from the President, to the House, to the Senate with plain words and arrows.',
@@ -927,6 +984,7 @@ export function SimpleBudgetView({
                         1.{' '}
                         {t(language, {
                           fil: 'Pangulo',
+                          pag: 'Presidente',
                           ceb: 'Presidente',
                           ilo: 'Presidente',
                           en: 'President',
@@ -941,6 +999,7 @@ export function SimpleBudgetView({
                       <span className="mt-1.5 inline-flex items-center rounded-md bg-white px-2 py-0.5 text-[11px] font-medium text-slate-600 border border-slate-200">
                         {t(language, {
                           fil: 'Unang plano',
+                          pag: 'Unonan plano',
                           ceb: 'Unang plano',
                           ilo: 'Umuna a plano',
                           en: 'Original plan',
@@ -956,6 +1015,7 @@ export function SimpleBudgetView({
                           2.{' '}
                           {t(language, {
                             fil: 'Kongreso',
+                            pag: 'Kongreso',
                             ceb: 'Kongreso',
                             ilo: 'Kongreso',
                             en: 'House',
@@ -979,6 +1039,7 @@ export function SimpleBudgetView({
                           3.{' '}
                           {t(language, {
                             fil: 'Senado',
+                            pag: 'Senado',
                             ceb: 'Senado',
                             ilo: 'Senado',
                             en: 'Senate',
@@ -1005,6 +1066,7 @@ export function SimpleBudgetView({
                     <span className="font-semibold">
                       {t(language, {
                         fil: 'Resulta: ',
+                        pag: 'Resulta: ',
                         ceb: 'Resulta: ',
                         ilo: 'Resulta: ',
                         en: 'Bottom line: ',
@@ -1036,6 +1098,7 @@ export function SimpleBudgetView({
           >
             {t(language, {
               fil: 'Saan dinagdagan, saan binawasan ng Senado?',
+              pag: 'Iner so inaruman, iner so inbawasan na Senado?',
               ceb: 'Asa gidugangan, asa gikunhoran sa Senado?',
               ilo: 'Sadino ti nainayonan, sadino ti nakissayan ti Senado?',
               en: 'Where did the Senate add money, and where did it cut?',
@@ -1044,6 +1107,7 @@ export function SimpleBudgetView({
           <p className="mt-1 text-base text-slate-600">
             {t(language, {
               fil: 'Kumpara sa bersyon ng Kongreso. Ito ang walong ahensyang may pinakamalaking pagbabago.',
+              pag: 'No ikompara ed bersion na Kongreso. Saraya iray walon ahensyang walaan na sankabalgan ya panag-uman.',
               ceb: 'Kumpara sa bersyon sa Kongreso. Mao kini ang walo ka ahensya nga adunay pinakadakong kausaban.',
               ilo: 'No idilig iti bersion ti Kongreso. Dagitoy dagiti walo nga ahensia nga addaan iti kadakkelan a panagbaliw.',
               en: 'Compared with the House version. These eight agencies saw the biggest changes.',
@@ -1059,6 +1123,7 @@ export function SimpleBudgetView({
               <h3 className="font-display text-base font-bold">
                 {t(language, {
                   fil: 'Dinagdagan ng Senado',
+                  pag: 'Inaruman na Senado',
                   ceb: 'Gidugangan sa Senado',
                   ilo: 'Nainayonan ti Senado',
                   en: 'Added by the Senate',
@@ -1103,6 +1168,7 @@ export function SimpleBudgetView({
                 <h3 className="font-display text-base font-bold">
                   {t(language, {
                     fil: 'Binawasan ng Senado',
+                    pag: 'Inbawasan na Senado',
                     ceb: 'Gikunhoran sa Senado',
                     ilo: 'Nakissayan ti Senado',
                     en: 'Cut by the Senate',
@@ -1142,6 +1208,7 @@ export function SimpleBudgetView({
             <p className="mt-4 rounded-xl bg-slate-50 px-3.5 py-2.5 text-xs leading-relaxed text-slate-600">
               {t(language, {
                 fil: 'Paliwanag: Ang BSGC ay pera para sa mga kumpanyang pag-aari ng gobyerno, tulad ng PhilHealth, NIA (patubig), NHA (pabahay), at mga specialty hospital.',
+                pag: 'Paliwawa: Say BSGC et kuarta parad saray kompanyan kien na gobyerno, singa PhilHealth, NIA (panagparanum), NHA (panag-ayaman), tan saray specialty hospital.',
                 ceb: 'Pasabot: Ang BSGC kay kwarta para sa mga kompanya nga gipanag-iya sa gobyerno, sama sa PhilHealth, NIA (patubig), NHA (pabalay), ug mga specialty hospital.',
                 ilo: 'Palawag: Ti BSGC ket pondo para kadagiti kompania a kukua ti gobierno, kas iti PhilHealth, NIA (padanum), NHA (pabalay), ken specialty hospitals.',
                 en: 'Note: BSGC stands for funding given to government-owned corporations such as PhilHealth, NIA (irrigation), NHA (housing), and specialty hospitals.',
@@ -1158,6 +1225,7 @@ export function SimpleBudgetView({
             <p className="font-display text-xs font-bold tracking-wide text-[#01407f]">
               {t(language, {
                 fil: 'Bagong pahina · Epekto ng Badyet',
+                pag: 'Balon pahina · Epekto na Badyet',
                 ceb: 'Bag-ong pahina · Epekto sa Badyet',
                 ilo: 'Baro a panid · Epekto ti Badyet',
                 en: 'Dedicated guide · Budget Impact',
@@ -1169,6 +1237,7 @@ export function SimpleBudgetView({
             >
               {t(language, {
                 fil: 'Paano ito nakakaapekto sa pang-araw-araw mo?',
+                pag: 'Panon iyan makaapekto ed inagew-agew mo?',
                 ceb: 'Giunsa kini makaapekto sa imong adlaw-adlaw?',
                 ilo: 'Kasano a makaapekto daytoy iti inaldawmo?',
                 en: 'How does this affect your daily life?',
@@ -1177,6 +1246,7 @@ export function SimpleBudgetView({
             <p className="mt-1.5 max-w-2xl text-sm leading-relaxed text-[#334556] sm:text-base">
               {t(language, {
                 fil: 'Basahin ang epekto para sa mga nagko-commute, magulang, estudyante ng SUC, tumatanggap ng ayuda, miyembro ng PhilHealth, magsasaka, at bawat nagbabayad ng VAT.',
+                pag: 'Basaen so epekto parad saray manbiabiahe, ateng, estudyante na SUC, umaawat na ayuda, miyembro na PhilHealth, dumaralos, tan balang manbabayar na VAT.',
                 ceb: 'Basaha ang epekto para sa mga tig-commute, ginikanan, estudyante sa SUC, nakadawat og ayuda, miyembro sa PhilHealth, mag-uuma, ug tanang nagbayad og VAT.',
                 ilo: 'Basaem ti epekto para kadagiti agbiahe, nagannak, estudiante ti SUC, umaw-awat iti ayuda, kameng ti PhilHealth, mannalon, ken amin nga agbaybayad iti VAT.',
                 en: 'See how the Senate changes affect commuters, parents, state university students, ayuda recipients, PhilHealth members, farmers, and every VAT taxpayer.',
@@ -1192,6 +1262,7 @@ export function SimpleBudgetView({
             <span>
               {t(language, {
                 fil: 'Buksan ang Epekto ng Badyet',
+                pag: 'Lukatan so Epekto na Badyet',
                 ceb: 'Ablihi ang Epekto sa Badyet',
                 ilo: 'Lukatan ti Epekto ti Badyet',
                 en: 'Open Budget Impact',
@@ -1210,6 +1281,7 @@ export function SimpleBudgetView({
         >
           {t(language, {
             fil: 'Nasaan na tayo?',
+            pag: 'Iner tayo la?',
             ceb: 'Asa na ta dapit?',
             ilo: 'Sadinon ti ayan ti proseso?',
             en: 'Where are we in the process?',
@@ -1235,6 +1307,7 @@ export function SimpleBudgetView({
                       <Check className="h-3.5 w-3.5" aria-hidden="true" />
                       {t(language, {
                         fil: 'Tapos na',
+                        pag: 'Asumpal la',
                         ceb: 'Nahuman na',
                         ilo: 'Nalpasen',
                         en: 'Done',
@@ -1274,6 +1347,7 @@ export function SimpleBudgetView({
               <h2 className="font-display text-base font-bold text-slate-950">
                 {t(language, {
                   fil: 'Ano ang ibig sabihin ng mga salitang ito? (Gabay sa madaling salita)',
+                  pag: 'Anto so labay ya ibaga na sarayan salita? (Giya ed mainomay a salita)',
                   ceb: 'Unsa ang pasabot niining mga pulonga? (Giya sa sayon nga pinulongan)',
                   ilo: 'Ania ti kayat a sawen dagitoy a sao? (Nalaka a pagbasaan)',
                   en: 'What do these government words mean? (Plain-word guide)',
@@ -1282,6 +1356,7 @@ export function SimpleBudgetView({
               <p className="mt-0.5 text-xs text-slate-500">
                 {t(language, {
                   fil: 'Pindutin para makita ang simpleng paliwanag ng Badyet, NEP, Bicam, DPWH, at Impeachment.',
+                  pag: 'Pinduten pian nanengneng so simplen paliwawa na Badyet, NEP, Bicam, DPWH, tan Impeachment.',
                   ceb: 'Pindota aron makita ang simpleng pasabot sa Badyet, NEP, Bicam, DPWH, ug Impeachment.',
                   ilo: 'Pindutem tapno makita ti simple a palawag ti Badyet, NEP, Bicam, DPWH, ken Impeachment.',
                   en: 'Tap to read 1-sentence explanations of Budget, NEP, Bicam, DPWH, and Impeachment.',
@@ -1319,6 +1394,7 @@ export function SimpleBudgetView({
           <h2 className="font-display text-xl font-extrabold tracking-tight">
             {t(language, {
               fil: "Pera natin 'yan, galing sa buwis natin.",
+              pag: 'Kuarta tayo ya, manlapud buis tayo.',
               ceb: 'Kwarta nato ni, gikan sa atong buhis.',
               ilo: 'Kuartatayo dayta, aggapu iti buistayo.',
               en: 'This is our money — paid by our taxes.',
@@ -1327,6 +1403,7 @@ export function SimpleBudgetView({
           <p className="mt-1.5 text-sm text-[#e3ecf8] sm:text-base">
             {t(language, {
               fil: 'Gusto mo ng buong numero para sa lahat ng 44 na ahensya? Buksan ang detalyadong view.',
+              pag: 'Labay moy kompletun numero parad amin ya 44 ahensya? Lukatan so detalyadon view.',
               ceb: 'Gusto ka makakita sa tibuok numero sa tanang 44 ka ahensya? Ablihi ang detalyadong view.',
               ilo: 'Kayatmo kadi a makita ti sibubukel a numero para iti amin nga 44 nga ahensia? Lukatam ti detalyado a view.',
               en: 'Want the exact peso tables for all 44 government departments? Switch to the detailed view.',
@@ -1342,6 +1419,7 @@ export function SimpleBudgetView({
           <span>
             {t(language, {
               fil: 'Detalyadong view',
+              pag: 'Detalyadon view',
               ceb: 'Detalyadong view',
               ilo: 'Detalyado a view',
               en: 'Detailed view',

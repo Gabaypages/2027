@@ -212,7 +212,7 @@ export function MembersTable({ records, onOpenDistrict }: MembersTableProps) {
               id="members-table-heading"
               className="font-display text-lg font-semibold tracking-tight text-slate-900"
             >
-              All 318 House Members &amp; District DEO Allocations
+              318 House Members &amp; District DEO Allocations
             </h2>
             <p className="mt-1 text-sm text-slate-600">
               Showing {filteredAndSorted.length} of {records.length} House seats. Click any district
