@@ -209,7 +209,7 @@ export function DepartmentsTable({ departments, jumpTarget }: DepartmentsTablePr
               onChange={(e) => setQuery(e.target.value)}
               placeholder="Search department or agency..."
               aria-label="Search department or agency"
-              className="h-10 w-full rounded-lg border border-slate-200 bg-slate-50 pr-9 pl-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:bg-white focus:outline-none"
+              className="h-11 w-full rounded-lg border border-slate-200 bg-slate-50 pr-9 pl-9 text-base text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:bg-white focus:outline-none md:h-10 md:text-sm"
             />
             {query && (
               <button
@@ -257,7 +257,7 @@ export function DepartmentsTable({ departments, jumpTarget }: DepartmentsTablePr
             <select
               value={sortKey}
               onChange={(e) => handleSort(e.target.value as SortKey)}
-              className="h-10 min-w-0 flex-1 rounded-lg border border-slate-200 bg-white px-3 text-xs font-medium text-slate-800 focus:border-blue-500 focus:outline-none"
+              className="h-10 min-w-0 flex-1 rounded-lg border border-slate-200 bg-white px-3 text-base font-medium text-slate-800 focus:border-blue-500 focus:outline-none md:text-xs"
             >
               <option value="senate">Senate CR</option>
               <option value="senateVsHouse">Senate vs HB</option>

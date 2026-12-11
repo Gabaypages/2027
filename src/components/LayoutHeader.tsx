@@ -346,7 +346,7 @@ export function LayoutHeader({
                       ilo: 'Pagsasao',
                       en: 'Language',
                     })}
-                    className="h-9 rounded-lg border border-[#dbe3ec] bg-[#e8eef4] pr-7 pl-8 text-xs font-semibold text-[#13202c] transition-colors hover:bg-[#e9eff7] focus:border-[#1a6fd1] focus:bg-white focus:outline-none"
+                    className="h-9 rounded-lg border border-[#dbe3ec] bg-[#e8eef4] pr-7 pl-8 text-base font-semibold text-[#13202c] transition-colors hover:bg-[#e9eff7] focus:border-[#1a6fd1] focus:bg-white focus:outline-none md:text-xs"
                   >
                     {LANGUAGE_OPTIONS.map((opt) => (
                       <option key={opt.code} value={opt.code}>
@@ -627,7 +627,7 @@ export function LayoutHeader({
                   id="mobile-language-select"
                   value={language}
                   onChange={(e) => onChangeLanguage(e.target.value as Language)}
-                  className="h-10 w-full rounded-lg border border-[#dbe3ec] bg-white pr-8 pl-9 text-xs font-semibold text-[#13202c] transition-colors focus:border-[#1a6fd1] focus:outline-none"
+                  className="h-10 w-full rounded-lg border border-[#dbe3ec] bg-white pr-8 pl-9 text-base font-semibold text-[#13202c] transition-colors focus:border-[#1a6fd1] focus:outline-none md:text-xs"
                 >
                   {LANGUAGE_OPTIONS.map((opt) => (
                     <option key={opt.code} value={opt.code}>

@@ -1341,7 +1341,7 @@ export function DistrictProjectsView({
                         ilo: 'Biroken ti proyekto',
                         en: 'Search district projects',
                       })}
-                      className="h-10 w-full rounded-lg border border-slate-200 bg-slate-50 pr-9 pl-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:bg-white focus:outline-none"
+                      className="h-11 w-full rounded-lg border border-slate-200 bg-slate-50 pr-9 pl-9 text-base text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:bg-white focus:outline-none md:h-10 md:text-sm"
                     />
                     {searchInput && (
                       <button
@@ -1425,7 +1425,7 @@ export function DistrictProjectsView({
                         setSortBy(e.target.value as ProjectSortKey);
                         setPage(1);
                       }}
-                      className="h-10 min-w-0 flex-1 rounded-lg border border-slate-200 bg-white px-3 text-xs font-medium text-slate-800 focus:border-blue-500 focus:outline-none md:h-9 md:flex-none md:px-2.5"
+                      className="h-10 min-w-0 flex-1 rounded-lg border border-slate-200 bg-white px-3 text-base font-medium text-slate-800 focus:border-blue-500 focus:outline-none md:h-9 md:flex-none md:px-2.5 md:text-xs"
                     >
                       <option value="senate">
                         {t(language, {

@@ -234,7 +234,7 @@ export function MembersTable({ records, onOpenDistrict }: MembersTableProps) {
               }}
               placeholder="Search representative, district, party..."
               aria-label="Search representative, district, or party"
-              className="h-10 w-full rounded-lg border border-slate-200 bg-slate-50 pr-9 pl-9 text-sm text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:bg-white focus:outline-none"
+              className="h-11 w-full rounded-lg border border-slate-200 bg-slate-50 pr-9 pl-9 text-base text-slate-900 placeholder:text-slate-400 focus:border-blue-500 focus:bg-white focus:outline-none md:h-10 md:text-sm"
             />
             {query && (
               <button
@@ -301,7 +301,7 @@ export function MembersTable({ records, onOpenDistrict }: MembersTableProps) {
                   setSeatFilter(e.target.value as SeatTypeFilter);
                   setPage(1);
                 }}
-                className="h-10 min-w-0 flex-1 rounded-lg border border-slate-200 bg-white px-3 text-xs font-medium text-slate-800 focus:border-blue-500 focus:outline-none md:h-9 md:flex-none md:px-2.5"
+                className="h-10 min-w-0 flex-1 rounded-lg border border-slate-200 bg-white px-3 text-base font-medium text-slate-800 focus:border-blue-500 focus:outline-none md:h-9 md:flex-none md:px-2.5 md:text-xs"
               >
                 {seatTypeOptions.map((opt) => (
                   <option key={opt.key} value={opt.key}>
@@ -321,7 +321,7 @@ export function MembersTable({ records, onOpenDistrict }: MembersTableProps) {
                   setRegionFilter(e.target.value);
                   setPage(1);
                 }}
-                className="h-10 min-w-0 flex-1 rounded-lg border border-slate-200 bg-white px-3 text-xs font-medium text-slate-800 focus:border-blue-500 focus:outline-none md:h-9 md:max-w-[200px] md:flex-none md:px-2.5"
+                className="h-10 min-w-0 flex-1 rounded-lg border border-slate-200 bg-white px-3 text-base font-medium text-slate-800 focus:border-blue-500 focus:outline-none md:h-9 md:max-w-[200px] md:flex-none md:px-2.5 md:text-xs"
               >
                 <option value="all">All Regions</option>
                 {regions.map((region) => (
@@ -337,7 +337,7 @@ export function MembersTable({ records, onOpenDistrict }: MembersTableProps) {
               <select
                 value={sortKey}
                 onChange={(e) => handleSort(e.target.value as SortKey)}
-                className="h-10 min-w-0 flex-1 rounded-lg border border-slate-200 bg-white px-3 text-xs font-medium text-slate-800 focus:border-blue-500 focus:outline-none"
+                className="h-10 min-w-0 flex-1 rounded-lg border border-slate-200 bg-white px-3 text-base font-medium text-slate-800 focus:border-blue-500 focus:outline-none md:text-xs"
               >
                 <option value="fy2027House">FY27 House Bill</option>
                 <option value="fy2027Senate">FY27 Senate CR</option>

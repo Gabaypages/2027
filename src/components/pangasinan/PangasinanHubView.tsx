@@ -1069,7 +1069,7 @@ export function PangasinanHubView({
                 ilo: 'Agbirok iti barangay, kalsada, rangtay, wenno dike iti Pangasinan...',
                 en: 'Search any barangay, road, bridge, or flood control in Pangasinan...',
               })}
-              className="h-10 w-full rounded-xl border border-slate-200 bg-slate-50 pr-4 pl-10 text-sm text-slate-900 placeholder:text-slate-400 focus:border-[#1a6fd1] focus:bg-white focus:outline-none"
+              className="h-11 w-full rounded-xl border border-slate-200 bg-slate-50 pr-4 pl-10 text-base text-slate-900 placeholder:text-slate-400 focus:border-[#1a6fd1] focus:bg-white focus:outline-none md:h-10 md:text-sm"
             />
           </div>
 
@@ -1086,7 +1086,7 @@ export function PangasinanHubView({
               ilo: 'Urnosen dagiti proyekto',
               en: 'Sort projects',
             })}
-            className="h-10 w-full rounded-xl border border-slate-200 bg-slate-50 px-3 text-xs font-semibold text-slate-800 focus:border-[#1a6fd1] focus:bg-white focus:outline-none sm:w-auto"
+            className="h-11 w-full rounded-xl border border-slate-200 bg-slate-50 px-3 text-base font-semibold text-slate-800 focus:border-[#1a6fd1] focus:bg-white focus:outline-none sm:w-auto md:h-10 md:text-xs"
           >
             <option value="house">
               {t(language, {
